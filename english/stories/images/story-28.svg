@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Alur cerita The Cask of Amontillado dalam empat adegan</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="176" rx="12" fill="#ffffff"/>
+<rect x="8" y="10" width="144" height="156" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<g transform="translate(49 31) scale(2.58333)" fill="#3f51b5"><path d="M8.11 19.45a6.95 6.95 0 0 1-4.4-5.1L2.05 6.54c-.24-1.08.45-2.14 1.53-2.37l9.77-2.07.03-.01c1.07-.21 2.12.48 2.34 1.54l.35 1.67 4.35.93h.03c1.05.24 1.73 1.3 1.51 2.36l-1.66 7.82a6.993 6.993 0 0 1-8.3 5.38 6.9 6.9 0 0 1-3.89-2.34M20 8.18 10.23 6.1l-1.66 7.82v.03c-.57 2.68 1.16 5.32 3.85 5.89s5.35-1.15 5.92-3.84zm-4 8.32a2.96 2.96 0 0 1-3.17 1.39 2.97 2.97 0 0 1-2.33-2.55zM8.47 5.17 4 6.13l1.66 7.81.01.03c.15.71.45 1.35.86 1.9-.1-.77-.08-1.57.09-2.37l.43-2c-.45-.08-.84-.33-1.05-.69.06-.61.56-1.15 1.25-1.31h.25l.78-3.81c.04-.19.1-.36.19-.52m6.56 7.06c.32-.53 1-.81 1.69-.66.69.14 1.19.67 1.28 1.29-.33.52-1 .8-1.7.64-.69-.13-1.19-.66-1.27-1.27m-4.88-1.04c.32-.53.99-.81 1.68-.66.67.14 1.2.68 1.28 1.29-.33.52-1 .81-1.69.68-.69-.17-1.19-.7-1.27-1.31m1.82-6.76 1.96.42-.16-.8z"/></g>
+<text x="80" y="116" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">carnival</text>
+<text x="80" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">karnaval</text>
+<line x1="154" y1="88" x2="165" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="168" y="10" width="144" height="156" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(209 31) scale(2.58333)" fill="#c2620a"><path d="M20 13c.55 0 1-.45 1-1s-.45-1-1-1h-1V5h1c.55 0 1-.45 1-1s-.45-1-1-1H4c-.55 0-1 .45-1 1s.45 1 1 1h1v6H4c-.55 0-1 .45-1 1s.45 1 1 1h1v6H4c-.55 0-1 .45-1 1s.45 1 1 1h16c.55 0 1-.45 1-1s-.45-1-1-1h-1v-6zm-8 3c-1.66 0-3-1.32-3-2.95 0-1.3.5-1.67 3-4.55 2.47 2.86 3 3.24 3 4.55 0 1.63-1.34 2.95-3 2.95"/></g>
+<text x="240" y="116" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">cask</text>
+<text x="240" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">tong anggur</text>
+<line x1="314" y1="88" x2="325" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="328" y="10" width="144" height="156" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<g transform="translate(369 31) scale(2.58333)" fill="#2e7d32"><path d="M15 6h7v3h-4v4h-4v4h-4v4H3v-3h4v-4h4v-4h4zM4.83 8.34l5.51-5.51 1.83 1.83-5.51 5.51L8.5 12H3V6.5z"/></g>
+<text x="400" y="116" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">catacombs</text>
+<text x="400" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">makam bawah tanah</text>
+<line x1="474" y1="88" x2="485" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="488" y="10" width="144" height="156" rx="12" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<g transform="translate(529 31) scale(2.58333)" fill="#7b3fa0"><path d="M3 16h9v5H3zm-1-6h6v5H2zm7 0h6v5H9zm7 0h6v5h-6zm-3 6h8v5h-8zM3 4h8v5H3zm9 0h9v5h-9z"/></g>
+<text x="560" y="116" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">brick wall</text>
+<text x="560" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">dinding bata</text>
+</svg>

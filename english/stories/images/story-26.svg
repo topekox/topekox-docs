@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Alur cerita A Visit to Newgate dalam empat adegan</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="176" rx="12" fill="#ffffff"/>
+<rect x="8" y="10" width="144" height="156" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<g transform="translate(49 31) scale(2.58333)" fill="#3f51b5"><path d="M14.12 10H19V8.2h-3.62l-2-3.33c-.3-.5-.84-.84-1.46-.84-.18 0-.34.03-.5.08L6 5.8V11h1.8V7.33l2.11-.66L6 22h1.8l2.87-8.11L13 17v5h1.8v-6.41l-2.49-4.54.73-2.87M14 3.8c1 0 1.8-.8 1.8-1.8S15 .2 14 .2 12.2 1 12.2 2 13 3.8 14 3.8"/></g>
+<text x="80" y="116" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">walk past</text>
+<text x="80" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">orang lewat</text>
+<line x1="154" y1="88" x2="165" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="168" y="10" width="144" height="156" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(209 31) scale(2.58333)" fill="#c2620a"><path d="M3 16h9v5H3zm-1-6h6v5H2zm7 0h6v5H9zm7 0h6v5h-6zm-3 6h8v5h-8zM3 4h8v5H3zm9 0h9v5h-9z"/></g>
+<text x="240" y="116" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">thick wall</text>
+<text x="240" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">tembok tebal</text>
+<line x1="314" y1="88" x2="325" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="328" y="10" width="144" height="156" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<g transform="translate(369 31) scale(2.58333)" fill="#2e7d32"><path d="M12 5.5A3.5 3.5 0 0 1 15.5 9a3.5 3.5 0 0 1-3.5 3.5A3.5 3.5 0 0 1 8.5 9 3.5 3.5 0 0 1 12 5.5M5 8c.56 0 1.08.15 1.53.42-.15 1.43.27 2.85 1.13 3.96C7.16 13.34 6.16 14 5 14a3 3 0 0 1-3-3 3 3 0 0 1 3-3m14 0a3 3 0 0 1 3 3 3 3 0 0 1-3 3c-1.16 0-2.16-.66-2.66-1.62a5.54 5.54 0 0 0 1.13-3.96c.45-.27.97-.42 1.53-.42M5.5 18.25c0-2.07 2.91-3.75 6.5-3.75s6.5 1.68 6.5 3.75V20h-13zM0 20v-1.5c0-1.39 1.89-2.56 4.45-2.9-.59.68-.95 1.62-.95 2.65V20zm24 0h-3.5v-1.75c0-1.03-.36-1.97-.95-2.65 2.56.34 4.45 1.51 4.45 2.9z"/></g>
+<text x="400" y="116" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">prisoners</text>
+<text x="400" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">para tahanan</text>
+<line x1="474" y1="88" x2="485" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="488" y="10" width="144" height="156" rx="12" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<g transform="translate(529 31) scale(2.58333)" fill="#7b3fa0"><path d="M20 12h2v6h-2zm0 8h2v2h-2zM12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c2.3 0 4.3-.8 6-2V10h3.8c-.9-4.6-5-8-9.8-8m4.2 14.2L11 13V7h1.5v5.2l4.5 2.7z"/></g>
+<text x="560" y="116" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">last night</text>
+<text x="560" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">malam terakhir</text>
+</svg>

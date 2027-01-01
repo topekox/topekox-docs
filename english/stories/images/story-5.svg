@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Alur cerita A New Car dalam empat adegan</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="176" rx="12" fill="#ffffff"/>
+<rect x="8" y="10" width="144" height="156" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<g transform="translate(49 31) scale(2.58333)" fill="#3f51b5"><path d="m5 11 1.5-4.5h11L19 11m-1.5 5a1.5 1.5 0 0 1-1.5-1.5 1.5 1.5 0 0 1 1.5-1.5 1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5m-11 0A1.5 1.5 0 0 1 5 14.5 1.5 1.5 0 0 1 6.5 13 1.5 1.5 0 0 1 8 14.5 1.5 1.5 0 0 1 6.5 16M18.92 6c-.2-.58-.76-1-1.42-1h-11c-.66 0-1.22.42-1.42 1L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-8z"/></g>
+<text x="80" y="116" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">new car</text>
+<text x="80" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">mobil baru</text>
+<line x1="154" y1="88" x2="165" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="168" y="10" width="144" height="156" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(209 31) scale(2.58333)" fill="#c2620a"><path d="M12 16a3 3 0 0 1-3-3c0-1.12.61-2.1 1.5-2.61l9.71-5.62-5.53 9.58c-.5.98-1.51 1.65-2.68 1.65m0-13c1.81 0 3.5.5 4.97 1.32l-2.1 1.21C14 5.19 13 5 12 5a8 8 0 0 0-8 8c0 2.21.89 4.21 2.34 5.65h.01c.39.39.39 1.02 0 1.41s-1.03.39-1.42.01A9.97 9.97 0 0 1 2 13 10 10 0 0 1 12 3m10 10c0 2.76-1.12 5.26-2.93 7.07-.39.38-1.02.38-1.41-.01a.996.996 0 0 1 0-1.41A7.95 7.95 0 0 0 20 13c0-1-.19-2-.54-2.9L20.67 8C21.5 9.5 22 11.18 22 13"/></g>
+<text x="240" y="116" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">too fast</text>
+<text x="240" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">terlalu cepat</text>
+<line x1="314" y1="88" x2="325" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="328" y="10" width="144" height="156" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<g transform="translate(369 31) scale(2.58333)" fill="#2e7d32"><path d="M14 1v2h-4V1H8v21h2v-2h4v2h2V1zm0 4v3h-4V5zm0 5v3h-4v-3zm-4 8v-3h4v3z"/></g>
+<text x="400" y="116" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">accidents</text>
+<text x="400" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">orang celaka</text>
+<line x1="474" y1="88" x2="485" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="488" y="10" width="144" height="156" rx="12" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<g transform="translate(529 31) scale(2.58333)" fill="#7b3fa0"><path d="M20 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33m0-6h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2V6h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0C17.22 5.53 18.61 6 20 6m0 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33"/></g>
+<text x="560" y="116" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">river</text>
+<text x="560" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">masuk sungai</text>
+</svg>

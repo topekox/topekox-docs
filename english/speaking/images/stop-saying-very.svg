@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Kata yang lebih kuat daripada very</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="250" rx="12" fill="#ffffff"/>
+<text x="12" y="62" font-size="19" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600" text-decoration="line-through">very happy</text>
+<rect x="150" y="34" width="152" height="56" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="226" y="62" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">thrilled</text>
+<rect x="312" y="34" width="152" height="56" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="2.5"/>
+<text x="388" y="62" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">overjoyed</text>
+<rect x="474" y="34" width="152" height="56" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="3.5"/>
+<text x="550" y="62" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">ecstatic</text>
+<text x="12" y="132" font-size="19" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600" text-decoration="line-through">very sad</text>
+<rect x="150" y="104" width="152" height="56" rx="10" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="226" y="132" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">dejected</text>
+<rect x="312" y="104" width="152" height="56" rx="10" fill="#ffe3c2" stroke="#c2620a" stroke-width="2.5"/>
+<text x="388" y="132" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">miserable</text>
+<rect x="474" y="104" width="152" height="56" rx="10" fill="#ffe3c2" stroke="#c2620a" stroke-width="3.5"/>
+<text x="550" y="132" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">devastated</text>
+<text x="12" y="202" font-size="19" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600" text-decoration="line-through">very scared</text>
+<rect x="150" y="174" width="152" height="56" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="226" y="202" font-size="20" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">frightened</text>
+<rect x="312" y="174" width="152" height="56" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="2.5"/>
+<text x="388" y="202" font-size="20" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">terrified</text>
+<rect x="474" y="174" width="152" height="56" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="3.5"/>
+<text x="550" y="202" font-size="20" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">petrified</text>
+<text x="226" y="18" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kuat</text>
+<text x="550" y="18" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">paling kuat</text>
+<line x1="260" y1="18" x2="490" y2="18" stroke="#5b6270" stroke-width="2" stroke-linecap="round" marker-end="url(#m)"/>
+</svg>
