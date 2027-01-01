@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Wish memundurkan tense dari kenyataan</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="260" rx="12" fill="#ffffff"/>
+<text x="150" y="26" font-size="18" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">kenyataan</text>
+<text x="480" y="26" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">wish</text>
+<rect x="12" y="46" width="276" height="54" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="150" y="73" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I don't have a ticket.</text>
+<line x1="294" y1="73" x2="334" y2="73" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="340" y="46" width="288" height="54" rx="8" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="484" y="73" font-size="19" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">I wish I had a ticket.</text>
+<text x="320" y="122" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sekarang: present menjadi past</text>
+<rect x="12" y="152" width="276" height="54" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="150" y="179" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I didn't buy a ticket.</text>
+<line x1="294" y1="179" x2="334" y2="179" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="340" y="152" width="288" height="54" rx="8" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="484" y="179" font-size="19" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">I wish I had bought a ticket.</text>
+<text x="320" y="228" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">masa lalu: past menjadi past perfect</text>
+</svg>

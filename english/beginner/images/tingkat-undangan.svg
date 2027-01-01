@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Tingkat kesopanan undangan dari formal sampai santai</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="320" rx="12" fill="#ffffff"/>
+<rect x="12" y="14" width="616" height="66" rx="10" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="28" y="36" font-size="20" fill="#7b3fa0" text-anchor="start" dominant-baseline="central" font-weight="600">Would you care to join me for dinner?</text>
+<text x="28" y="62" font-size="16" fill="#2b303b" text-anchor="start" dominant-baseline="central">formal — atasan, tamu resmi</text>
+<rect x="12" y="89" width="566" height="66" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="28" y="111" font-size="20" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">Would you like to go to the cinema?</text>
+<text x="28" y="137" font-size="16" fill="#2b303b" text-anchor="start" dominant-baseline="central">sopan — siapa saja</text>
+<rect x="12" y="164" width="516" height="66" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="28" y="186" font-size="20" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">Do you want to have coffee?</text>
+<text x="28" y="212" font-size="16" fill="#2b303b" text-anchor="start" dominant-baseline="central">santai — teman</text>
+<rect x="12" y="239" width="466" height="66" rx="10" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="28" y="261" font-size="20" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">Let's go!</text>
+<text x="28" y="287" font-size="16" fill="#2b303b" text-anchor="start" dominant-baseline="central">sangat santai — teman dekat</text>
+</svg>

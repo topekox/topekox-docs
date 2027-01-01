@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Jenis rambut dan ciri wajah: straight, curly, long, short, bald, mustache, beard</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="400" rx="12" fill="#ffffff"/>
+<path d="M42 134V64a42 44 0 0 1 84 0V134z" fill="#4a2f1d" />
+<ellipse cx="84" cy="72" rx="32" ry="36" fill="#f6cfa8"/>
+<path d="M51 66a33 34 0 0 1 66 0q-20 -4 -34 -16q-10 14 -32 16z" fill="#4a2f1d" />
+<ellipse cx="72" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="96" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M74 90q10 8 20 0" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="84" y="158" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">long</text>
+<text x="84" y="182" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">panjang</text>
+<path d="M199 100V64a42 44 0 0 1 84 0V100z" fill="#8a4b20" />
+<ellipse cx="241" cy="72" rx="32" ry="36" fill="#f6cfa8"/>
+<path d="M208 66a33 34 0 0 1 66 0q-20 -4 -34 -16q-10 14 -32 16z" fill="#8a4b20" />
+<ellipse cx="229" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="253" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M231 90q10 8 20 0" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="241" y="158" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">medium-length</text>
+<text x="241" y="182" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sedang</text>
+<ellipse cx="398" cy="72" rx="32" ry="36" fill="#f6cfa8"/>
+<path d="M365 66a33 34 0 0 1 66 0q-20 -4 -34 -16q-10 14 -32 16z" fill="#222" />
+<ellipse cx="386" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="410" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M388 90q10 8 20 0" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="398" y="158" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">short</text>
+<text x="398" y="182" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">pendek</text>
+<path d="M513 134V64a42 44 0 0 1 84 0V134z" fill="#d9a93a" />
+<ellipse cx="555" cy="72" rx="32" ry="36" fill="#f6cfa8"/>
+<path d="M522 66a33 34 0 0 1 66 0q-20 -4 -34 -16q-10 14 -32 16z" fill="#d9a93a" />
+<ellipse cx="543" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="567" cy="70" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M545 90q10 8 20 0" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="555" y="158" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">straight</text>
+<text x="555" y="182" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">lurus</text>
+<ellipse cx="51.091" cy="283" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="46.2082" cy="267.972" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="47.8599" cy="252.257" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="55.7605" cy="238.573" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="68.544" cy="229.285" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="84" cy="226" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="99.456" cy="229.285" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="112.24" cy="238.573" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="120.14" cy="252.257" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="121.792" cy="267.972" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="116.909" cy="283" rx="14" ry="14" fill="#4a2f1d"/>
+<ellipse cx="84" cy="268" rx="32" ry="36" fill="#f6cfa8"/>
+<ellipse cx="62" cy="240" rx="11" ry="11" fill="#4a2f1d"/>
+<ellipse cx="76" cy="240" rx="11" ry="11" fill="#4a2f1d"/>
+<ellipse cx="92" cy="240" rx="11" ry="11" fill="#4a2f1d"/>
+<ellipse cx="106" cy="240" rx="11" ry="11" fill="#4a2f1d"/>
+<ellipse cx="72" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="96" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M74 286q10 8 20 0" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="84" y="354" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">curly</text>
+<text x="84" y="378" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">keriting</text>
+<ellipse cx="241" cy="268" rx="32" ry="36" fill="#f6cfa8"/>
+<ellipse cx="229" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="253" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M231 286q10 8 20 0" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="241" y="354" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">bald</text>
+<text x="241" y="378" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">botak</text>
+<ellipse cx="398" cy="268" rx="32" ry="36" fill="#f6cfa8"/>
+<path d="M365 262a33 34 0 0 1 66 0q-20 -4 -34 -16q-10 14 -32 16z" fill="#222" />
+<ellipse cx="386" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="410" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M388 286q10 8 20 0" fill="none" stroke="#a33" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M398 277q-10 -4 -19 5q12 3 19 -1q7 4 19 1q-9 -9 -19 -5z" fill="#222" />
+<text x="398" y="354" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">mustache</text>
+<text x="398" y="378" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kumis</text>
+<ellipse cx="555" cy="268" rx="32" ry="36" fill="#f6cfa8"/>
+<path d="M522 262a33 34 0 0 1 66 0q-20 -4 -34 -16q-10 14 -32 16z" fill="#7a7f88" />
+<path d="M524 274q4 14 14 8h34q10 6 14 -8q2 40 -31 40q-33 0 -31 -40z" fill="#7a7f88" />
+<ellipse cx="543" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<ellipse cx="567" cy="266" rx="3.4" ry="3.4" fill="#2b303b"/>
+<path d="M545 286q10 8 20 0" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="555" y="354" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">beard</text>
+<text x="555" y="378" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">jenggot</text>
+</svg>

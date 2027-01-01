@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Ordinal numbers pada podium: first, second, third</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="230" y="120" width="180" height="150" rx="4" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="320" y="150" font-size="28" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">1st</text>
+<text x="320" y="178" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">first</text>
+<g transform="translate(278 36) scale(3.5)" fill="#c2620a"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 5h3a2 2 0 0 1 2 2v5.5H14V22h-4v-7.5H8.5V9a2 2 0 0 1 2-2"/></g>
+<rect x="50" y="160" width="180" height="110" rx="4" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="140" y="190" font-size="28" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">2nd</text>
+<text x="140" y="218" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">second</text>
+<g transform="translate(98 76) scale(3.5)" fill="#3f51b5"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<rect x="410" y="190" width="180" height="80" rx="4" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="500" y="220" font-size="28" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">3rd</text>
+<text x="500" y="248" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">third</text>
+<g transform="translate(458 106) scale(3.5)" fill="#2e7d32"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 5h3a2 2 0 0 1 2 2v5.5H14V22h-4v-7.5H8.5V9a2 2 0 0 1 2-2"/></g>
+</svg>

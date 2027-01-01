@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Look like menanyakan penampilan, be like menanyakan sifat</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="270" rx="12" fill="#ffffff"/>
+<rect x="16" y="14" width="296" height="242" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<g transform="translate(132 30) scale(2.66667)" fill="#3f51b5"><path d="M12 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0 8a5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5 5 5 0 0 1-5 5m0-12.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5"/></g>
+<text x="164" y="122" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">What does she look like?</text>
+<line x1="164" y1="142" x2="164" y2="166" stroke="#5b6270" stroke-width="2" stroke-linecap="round" marker-end="url(#m)"/>
+<text x="164" y="188" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">tall · slim · long hair</text>
+<text x="164" y="226" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central">penampilan (terlihat)</text>
+<rect x="328" y="14" width="296" height="242" rx="12" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<g transform="translate(444 30) scale(2.66667)" fill="#7b3fa0"><path d="m12 21.35-1.45-1.32C5.4 15.36 2 12.27 2 8.5 2 5.41 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.08C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.41 22 8.5c0 3.77-3.4 6.86-8.55 11.53z"/></g>
+<text x="476" y="122" font-size="20" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">What is she like?</text>
+<line x1="476" y1="142" x2="476" y2="166" stroke="#5b6270" stroke-width="2" stroke-linecap="round" marker-end="url(#m)"/>
+<text x="476" y="188" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">kind · funny · shy</text>
+<text x="476" y="226" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central">sifat (tidak terlihat)</text>
+</svg>

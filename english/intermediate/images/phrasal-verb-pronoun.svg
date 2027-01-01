@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Pronoun harus berada di tengah phrasal verb yang dapat dipisah</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="290" rx="12" fill="#ffffff"/>
+<rect x="16" y="12" width="84" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="58.0" y="37" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">wake</text>
+<rect x="108" y="12" width="70" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="143.0" y="37" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">up</text>
+<rect x="186" y="12" width="120" height="50" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="246.0" y="37" font-size="21" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">the baby</text>
+<g transform="translate(333 20) scale(1.41667)" fill="#2e7d32"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></g>
+<text x="380" y="37" font-size="18" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">noun di akhir</text>
+<rect x="16" y="80" width="84" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="58.0" y="105" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">wake</text>
+<rect x="108" y="80" width="120" height="50" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="168.0" y="105" font-size="21" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">the baby</text>
+<rect x="236" y="80" width="70" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="271.0" y="105" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">up</text>
+<g transform="translate(333 88) scale(1.41667)" fill="#2e7d32"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></g>
+<text x="380" y="105" font-size="18" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">noun di tengah</text>
+<rect x="16" y="148" width="84" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="58.0" y="173" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">wake</text>
+<rect x="108" y="148" width="84" height="50" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="150.0" y="173" font-size="21" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">him</text>
+<rect x="200" y="148" width="70" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="235.0" y="173" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">up</text>
+<g transform="translate(333 156) scale(1.41667)" fill="#2e7d32"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></g>
+<text x="380" y="173" font-size="18" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">pronoun di tengah</text>
+<rect x="16" y="216" width="84" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="58.0" y="241" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">wake</text>
+<rect x="108" y="216" width="70" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="143.0" y="241" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">up</text>
+<rect x="186" y="216" width="84" height="50" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="228.0" y="241" font-size="21" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">him</text>
+<g transform="translate(333 224) scale(1.41667)" fill="#b3261e"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></g>
+<text x="380" y="241" font-size="18" fill="#b3261e" text-anchor="start" dominant-baseline="central" font-weight="600">pronoun di akhir: salah</text>
+</svg>

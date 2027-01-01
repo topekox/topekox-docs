@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Delapan question words dan informasi yang dicari</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(60 33) scale(2.16667)" fill="#3f51b5"><path d="M12 4a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c4.42 0 8 1.79 8 4v2H4v-2c0-2.21 3.58-4 8-4"/></g>
+<text x="86.0" y="109.4" font-size="22" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">who</text>
+<text x="86.0" y="133" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">orang</text>
+<rect x="168" y="12" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(216 33) scale(2.16667)" fill="#c2620a"><path d="M21 16.5c0 .38-.21.71-.53.88l-7.9 4.44c-.16.12-.36.18-.57.18s-.41-.06-.57-.18l-7.9-4.44A.99.99 0 0 1 3 16.5v-9c0-.38.21-.71.53-.88l7.9-4.44c.16-.12.36-.18.57-.18s.41.06.57.18l7.9 4.44c.32.17.53.5.53.88zM12 4.15 6.04 7.5 12 10.85l5.96-3.35zM5 15.91l6 3.38v-6.71L5 9.21zm14 0v-6.7l-6 3.37v6.71z"/></g>
+<text x="242.0" y="109.4" font-size="22" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">what</text>
+<text x="242.0" y="133" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">benda / tindakan</text>
+<rect x="324" y="12" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(372 33) scale(2.16667)" fill="#2e7d32"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></g>
+<text x="398.0" y="109.4" font-size="22" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">when</text>
+<text x="398.0" y="133" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">waktu</text>
+<rect x="480" y="12" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(528 33) scale(2.16667)" fill="#b3261e"><path d="M12 11.5A2.5 2.5 0 0 1 9.5 9 2.5 2.5 0 0 1 12 6.5 2.5 2.5 0 0 1 14.5 9a2.5 2.5 0 0 1-2.5 2.5M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7"/></g>
+<text x="554.0" y="109.4" font-size="22" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">where</text>
+<text x="554.0" y="133" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">tempat</text>
+<rect x="12" y="154" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(60 175) scale(2.16667)" fill="#7b3fa0"><path d="M13 14c-3.36 0-4.46 1.35-4.82 2.24C9.25 16.7 10 17.76 10 19a3 3 0 0 1-3 3 3 3 0 0 1-3-3c0-1.31.83-2.42 2-2.83V7.83A2.99 2.99 0 0 1 4 5a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.31-.83 2.42-2 2.83v5.29c.88-.65 2.16-1.12 4-1.12 2.67 0 3.56-1.34 3.85-2.23A3.01 3.01 0 0 1 14 7a3 3 0 0 1 3-3 3 3 0 0 1 3 3c0 1.34-.88 2.5-2.09 2.86C17.65 11.29 16.68 14 13 14m-6 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1M7 4a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1m10 2a1 1 0 0 0-1 1 1 1 0 0 0 1 1 1 1 0 0 0 1-1 1 1 0 0 0-1-1"/></g>
+<text x="86.0" y="251.4" font-size="22" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">which</text>
+<text x="86.0" y="275" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">pilihan</text>
+<rect x="168" y="154" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(216 175) scale(2.16667)" fill="#9a5a12"><path d="M7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2m5.6-4c-.8-2.3-3-4-5.6-4-3.3 0-6 2.7-6 6s2.7 6 6 6c2.6 0 4.8-1.7 5.6-4H16v4h4v-4h3v-4z"/></g>
+<text x="242.0" y="251.4" font-size="22" fill="#9a5a12" text-anchor="middle" dominant-baseline="central" font-weight="600">whose</text>
+<text x="242.0" y="275" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">pemilik</text>
+<rect x="324" y="154" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(372 175) scale(2.16667)" fill="#a06a00"><path d="M12 6a6 6 0 0 1 6 6c0 2.22-1.21 4.16-3 5.2V19a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-1.8c-1.79-1.04-3-2.98-3-5.2a6 6 0 0 1 6-6m2 15v1a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1v-1zm6-10h3v2h-3zM1 11h3v2H1zM13 1v3h-2V1zM4.92 3.5l2.13 2.14-1.42 1.41L3.5 4.93zm12.03 2.13 2.12-2.13 1.43 1.43-2.13 2.12z"/></g>
+<text x="398.0" y="251.4" font-size="22" fill="#a06a00" text-anchor="middle" dominant-baseline="central" font-weight="600">why</text>
+<text x="398.0" y="275" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">alasan</text>
+<rect x="480" y="154" width="148" height="134" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(528 175) scale(2.16667)" fill="#5b6270"><path d="M12 15.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1s.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64z"/></g>
+<text x="554.0" y="251.4" font-size="22" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">how</text>
+<text x="554.0" y="275" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">cara / keadaan</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Because diikuti clause, because of diikuti noun</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="230" rx="12" fill="#ffffff"/>
+<rect x="12" y="14" width="190" height="64" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="107" y="46" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">We went home</text>
+<rect x="212" y="14" width="170" height="64" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="297" y="46" font-size="24" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">because</text>
+<rect x="392" y="14" width="236" height="64" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="510" y="46" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">it rained</text>
+<text x="510" y="96" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">subject + verb</text>
+<rect x="12" y="122" width="190" height="64" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="107" y="154" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">We went home</text>
+<rect x="212" y="122" width="170" height="64" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="297" y="154" font-size="24" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">because of</text>
+<rect x="392" y="122" width="236" height="64" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="510" y="154" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">the rain</text>
+<text x="510" y="204" font-size="16" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">noun</text>
+</svg>

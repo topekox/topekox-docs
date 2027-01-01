@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Along, through, over, dan around</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="10" y="14" width="144" height="272" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<text x="82" y="232" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">along</text>
+<text x="82" y="260" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sepanjang</text>
+<rect x="60" y="34" width="44" height="166" rx="4" fill="#c9ced8"/>
+<line x1="82" y1="40" x2="82" y2="192" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="122" y1="190" x2="122" y2="46" stroke="#c2620a" stroke-width="4" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="168" y="14" width="144" height="272" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<text x="240" y="232" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">through</text>
+<text x="240" y="260" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">menembus</text>
+<path d="M182 180Q240 -10 298 180z" fill="#8cc47c" stroke="#4f8a45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M216 180V150a24 24 0 0 1 48 0V180z" fill="#3a3f4a" />
+<line x1="178" y1="168" x2="302" y2="168" stroke="#c2620a" stroke-width="4" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="326" y="14" width="144" height="272" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<text x="398" y="232" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">over</text>
+<text x="398" y="260" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">melewati atas</text>
+<rect x="334" y="160" width="128" height="24" rx="4" fill="#4f9fe0"/>
+<path d="M338 160Q398 78 458 160" fill="none" stroke="#7a4630" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M342 136Q398 48 448 128" fill="none" stroke="#c2620a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)"/>
+<rect x="484" y="14" width="144" height="272" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<text x="556" y="232" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">around</text>
+<text x="556" y="260" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">mengitari</text>
+<g transform="translate(521 77) scale(2.91667)" fill="#2e7d32"><path d="m14 6-3.75 5 2.85 3.8-1.6 1.2C9.81 13.75 7 10 7 10l-6 8h22z"/></g>
+<path d="M506 168C482 60 534 46 556 48C618 48 618 120 608 164" fill="none" stroke="#c2620a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)"/>
+</svg>

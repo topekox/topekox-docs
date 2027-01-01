@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Mustn’t berarti dilarang, don’t have to berarti tidak perlu</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="276" rx="12" fill="#fbdcda" stroke="#b3261e" stroke-width="1.5"/>
+<g transform="translate(90 38) scale(3.5)" fill="#5b6270"><path d="M19 19c0 1.11-.89 2-2 2H7a2 2 0 0 1-2-2v-7H3v-2h18v2h-2M8 1.5a3.35 3.35 0 0 0 0 6.7h1.53c.39 0 .76.1 1.08.3h2.02c-.58-1.05-1.77-1.75-3.1-1.75H8c-1 0-1.85-.98-1.85-2S7 3 8 3m4.85-1c0 1-.85 1.85-1.85 1.85v1.5c1.92 0 3.5 1.35 3.89 3.15h1.53a5.54 5.54 0 0 0-3.07-4.12c.62-.61 1-1.45 1-2.38Z"/></g>
+<g transform="translate(184 74) scale(2)" fill="#b3261e"><path d="M12 2c5.53 0 10 4.47 10 10s-4.47 10-10 10S2 17.53 2 12 6.47 2 12 2m3.59 5L12 10.59 8.41 7 7 8.41 10.59 12 7 15.59 8.41 17 12 13.41 15.59 17 17 15.59 13.41 12 17 8.41z"/></g>
+<text x="163" y="154" font-size="25" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">mustn't</text>
+<text x="163" y="184" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">dilarang, jangan</text>
+<text x="163" y="226" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">You mustn't touch it.</text>
+<text x="163" y="254" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central">It's hot!</text>
+<rect x="326" y="12" width="302" height="276" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<g transform="translate(404 38) scale(3.5)" fill="#5b6270"><path d="M11 9H9V2H7v7H5V2H3v7c0 2.12 1.66 3.84 3.75 3.97V22h2.5v-9.03C11.34 12.84 13 11.12 13 9V2h-2zm5-3v8h2.5v8H21V2c-2.76 0-5 2.24-5 4"/></g>
+<g transform="translate(498 74) scale(2)" fill="#2e7d32"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z"/></g>
+<text x="477" y="154" font-size="25" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">don't have to</text>
+<text x="477" y="184" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">tidak perlu, boleh tidak</text>
+<text x="477" y="226" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">You don't have to cook.</text>
+<text x="477" y="254" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central">We can eat out.</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Tell membutuhkan pendengar, say tidak</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="280" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="256" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="163" y="42" font-size="28" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">say</text>
+<g transform="translate(121 74) scale(3.5)" fill="#3f51b5"><path d="M9 5a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c2.67 0 8 1.34 8 4v2H1v-2c0-2.66 5.33-4 8-4m7.76-9.64c2.02 2.2 2.02 5.25 0 7.27l-1.68-1.69c.84-1.18.84-2.71 0-3.89zM20.07 2c3.93 4.05 3.9 10.11 0 14l-1.63-1.63c2.77-3.18 2.77-7.72 0-10.74z"/></g>
+<text x="163" y="196" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">She said she was busy.</text>
+<text x="163" y="234" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">say + informasi</text>
+<rect x="326" y="12" width="302" height="256" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="477" y="42" font-size="28" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">tell</text>
+<g transform="translate(376 74) scale(3.5)" fill="#c2620a"><path d="M9 5a4 4 0 0 1 4 4 4 4 0 0 1-4 4 4 4 0 0 1-4-4 4 4 0 0 1 4-4m0 10c2.67 0 8 1.34 8 4v2H1v-2c0-2.66 5.33-4 8-4m7.76-9.64c2.02 2.2 2.02 5.25 0 7.27l-1.68-1.69c.84-1.18.84-2.71 0-3.89zM20.07 2c3.93 4.05 3.9 10.11 0 14l-1.63-1.63c2.77-3.18 2.77-7.72 0-10.74z"/></g>
+<g transform="translate(513 79) scale(2.75)" fill="#5b6270"><path d="M17 20c-.29 0-.56-.06-.76-.15-.71-.35-1.21-.88-1.71-2.38-.53-1.56-1.47-2.29-2.39-3-.79-.61-1.61-1.24-2.32-2.53C9.29 11 9 9.93 9 9c0-2.8 2.2-5 5-5s5 2.2 5 5h2c0-3.93-3.07-7-7-7S7 5.07 7 9c0 1.26.38 2.65 1.07 3.9.93 1.65 1.98 2.48 2.85 3.15.81.62 1.39 1.07 1.71 2.05.6 1.82 1.37 2.84 2.73 3.55.51.23 1.07.35 1.64.35a4 4 0 0 0 4-4h-2a2 2 0 0 1-2 2M7.64 2.64 6.22 1.22A10.97 10.97 0 0 0 3 9c0 3.04 1.23 5.79 3.22 7.78l1.41-1.41A8.95 8.95 0 0 1 5 9c0-2.5 1-4.74 2.64-6.36M11.5 9a2.5 2.5 0 0 0 2.5 2.5A2.5 2.5 0 0 0 16.5 9 2.5 2.5 0 0 0 14 6.5 2.5 2.5 0 0 0 11.5 9"/></g>
+<line x1="466" y1="108" x2="508" y2="108" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<text x="546" y="160" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">me</text>
+<text x="477" y="196" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">She told me she was busy.</text>
+<text x="477" y="234" font-size="17" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">tell + orang + informasi</text>
+</svg>

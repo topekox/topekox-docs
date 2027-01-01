@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Been to berarti sudah kembali, gone to berarti belum kembali</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="290" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="266" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<g transform="translate(39 41) scale(2.91667)" fill="#5b6270"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></g>
+<g transform="translate(217 41) scale(2.91667)" fill="#7b3fa0"><path d="M4 15h2a2 2 0 0 1 2 2v2h1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2h1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2h1v3H1v-3h1v-2a2 2 0 0 1 2-2m7-8 4 3-4 3zM4 2h16a2 2 0 0 1 2 2v9.54a3.9 3.9 0 0 0-2-.54V4H4v9c-.73 0-1.41.19-2 .54V4a2 2 0 0 1 2-2"/></g>
+<text x="74" y="124" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">home</text>
+<text x="252" y="124" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">theater</text>
+<line x1="116" y1="66" x2="208" y2="66" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<line x1="208" y1="92" x2="116" y2="92" stroke="#2e7d32" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<g transform="translate(44 140) scale(2.5)" fill="#2e7d32"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<text x="163" y="222" font-size="19" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">She has been to the theater.</text>
+<text x="163" y="250" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">pernah ke sana, sudah kembali</text>
+<rect x="326" y="12" width="302" height="266" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<g transform="translate(353 41) scale(2.91667)" fill="#5b6270"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></g>
+<g transform="translate(531 41) scale(2.91667)" fill="#7b3fa0"><path d="M4 15h2a2 2 0 0 1 2 2v2h1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2h1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2h1v3H1v-3h1v-2a2 2 0 0 1 2-2m7-8 4 3-4 3zM4 2h16a2 2 0 0 1 2 2v9.54a3.9 3.9 0 0 0-2-.54V4H4v9c-.73 0-1.41.19-2 .54V4a2 2 0 0 1 2-2"/></g>
+<text x="388" y="124" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">home</text>
+<text x="566" y="124" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">theater</text>
+<line x1="430" y1="66" x2="522" y2="66" stroke="#c2620a" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<g transform="translate(536 140) scale(2.5)" fill="#c2620a"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<text x="477" y="222" font-size="19" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">She has gone to the theater.</text>
+<text x="477" y="250" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">pergi ke sana, belum kembali</text>
+</svg>

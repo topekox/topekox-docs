@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Pemandangan pantai: dune, lifeguard, wave, sand castle, bucket, dan sailboat</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="360" rx="12" fill="#ffffff"/>
+<rect x="0" y="0" width="640" height="360" rx="12" fill="#dff1fd"/>
+<ellipse cx="570" cy="54" rx="30" ry="30" fill="#ffcf4d"/>
+<rect x="0" y="130" width="640" height="120" rx="0" fill="#4f9fe0"/>
+<path d="M0 228Q40 204 80 228T160 228T240 228T320 228T400 228T480 228T560 228T640 228V348a12 12 0 0 1 -12 12H12a12 12 0 0 1 -12 -12z" fill="#f5dfa8" />
+<path d="M0 250Q90 130 210 262V300H0z" fill="#e9c983" />
+<g transform="translate(402 80) scale(3.16667)" fill="#ffffff"><path d="m3 13.5 8-11.47V13.5zm9.5 0c1.35-3.75 1.17-8.79 0-12.5 4.76 1.54 8.4 7.4 8.46 12.5zm8.6 3.58c-.41.64-.89 1.19-1.45 1.66-.65-.29-1.23-.74-1.69-1.24-1.49 1.93-4.5 1.93-5.99 0-1.47 1.93-4.5 1.93-5.97 0-.5.5-1.05.95-1.7 1.24-1.14-.94-2-2.28-2.3-3.74h19.94a6.4 6.4 0 0 1-.84 2.08M20.96 23q-1.59 0-3-.75c-1.84 1-4.15 1-5.99 0-1.84 1-4.15 1-5.97 0-1.23.69-2.64.8-4 .75v-2c1.41.05 2.77-.1 4-1 1.74 1.25 4.21 1.25 5.97 0 1.77 1.25 4.23 1.25 5.99 0 1.21.9 2.58 1.05 3.98 1v2z"/></g>
+<g transform="translate(265 131) scale(2.91667)" fill="#ffffff"><path d="M22 23v-2c-1.41.05-2.78-.1-4-1-1.76 1.25-4.23 1.25-6 0-1.77 1.25-4.24 1.25-6 0-1.22.9-2.59 1.05-4 1v2c1.37.05 2.78-.06 4-.75 1.84 1 4.15 1 6 0 1.85 1 4.16 1 6 0 1.22.69 2.63.8 4 .75m-1.5-11.03V9.95c-1.76.01-3.5-.95-4.32-2.54l-.89-1.55c-.29-.46-.74-.75-1.22-.89L8.5 3.94 5 6.38 6.13 8l2.82-1.9 2.02.33-2.16 1.45C8.21 8.29 7.88 9 8 9.71l.53 3.1C7.12 12.26 3.21 11 3 13.23c.36 2.44 3.07 4.09 5.06 5.59 1.44.47 3-.24 3.94-1.36 1.32 1.7 3.89 2 5.5.54-.47-.42-1-.85-1.5-1.2v-3.85l-3.81-3 2.25-1.51C15.62 10.59 18 12 20.5 11.97M14 14v1.47c0-.04-2.34-1.31-2.19-1.23l-1.08-.54-.42-2.62zm5-10.5c0 1.11-.89 2-2 2s-2-.89-2-2 .9-2 2-2 2 .9 2 2"/></g>
+<g transform="translate(286 228) scale(3.66667)" fill="#b3261e"><path d="m13.13 14.56 1.43-1.43L21 19.57 19.57 21zm4.29-5.73 2.86-2.86C16.33 2 9.93 2 6 5.95c3.91-1.3 8.29-.25 11.42 2.88M5.95 6C2 9.93 2 16.33 5.97 20.28l2.86-2.86C5.7 14.29 4.65 9.91 5.95 6m.02-.04-.01.01C5.58 9 7.13 12.85 10.26 16L16 10.26c-3.14-3.13-7-4.68-10.03-4.3"/></g>
+<g transform="translate(537 277) scale(1.91667)" fill="#3f51b5"><path d="M3 4h18v3h-1l-2.5 14h-11L4 7H3z"/></g>
+<path d="M424 318V282h12v10h10v-10h12v10h10v-10h12v36z" fill="#c99a4a" stroke="#8f6a2a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="55.9903" y="202" width="72.0194" height="35" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="92" y="213" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">dune</text>
+<text x="92" y="229" font-size="13" fill="#2b303b" text-anchor="middle" dominant-baseline="central">bukit pasir</text>
+<rect x="263.493" y="204" width="73.0147" height="35" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="300" y="215" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">surfer</text>
+<text x="300" y="231" font-size="13" fill="#2b303b" text-anchor="middle" dominant-baseline="central">peselancar</text>
+<rect x="488.482" y="108" width="83.0369" height="35" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="530" y="119" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">sailboat</text>
+<text x="530" y="135" font-size="13" fill="#2b303b" text-anchor="middle" dominant-baseline="central">perahu layar</text>
+<rect x="268.066" y="316" width="123.868" height="35" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="330" y="327" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">beach umbrella</text>
+<text x="330" y="343" font-size="13" fill="#2b303b" text-anchor="middle" dominant-baseline="central">payung pantai</text>
+<rect x="406.071" y="322" width="91.8575" height="35" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="452" y="333" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">sand castle</text>
+<text x="452" y="349" font-size="13" fill="#2b303b" text-anchor="middle" dominant-baseline="central">istana pasir</text>
+<rect x="529.551" y="322" width="60.8975" height="35" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="560" y="333" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">bucket</text>
+<text x="560" y="349" font-size="13" fill="#2b303b" text-anchor="middle" dominant-baseline="central">ember</text>
+<rect x="124.233" y="148" width="51.5342" height="35" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="150" y="159" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">wave</text>
+<text x="150" y="175" font-size="13" fill="#2b303b" text-anchor="middle" dominant-baseline="central">ombak</text>
+</svg>

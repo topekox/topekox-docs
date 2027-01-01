@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Kapan memakai gerund dan kapan memakai infinitive</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="276" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="163" y="42" font-size="26" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">gerund</text>
+<text x="163" y="72" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central">V-ing</text>
+<rect x="26" y="94" width="274" height="54" rx="8" fill="#ffffff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="163" y="112" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">Swimming is fun.</text>
+<text x="163" y="134" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sebagai subject</text>
+<rect x="26" y="156" width="274" height="54" rx="8" fill="#ffffff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="163" y="174" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">good at swimming</text>
+<text x="163" y="196" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">setelah preposition</text>
+<rect x="26" y="218" width="274" height="54" rx="8" fill="#ffffff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="163" y="236" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">enjoy swimming</text>
+<text x="163" y="258" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">setelah enjoy, avoid, finish</text>
+<rect x="326" y="12" width="302" height="276" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="477" y="42" font-size="26" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">infinitive</text>
+<text x="477" y="72" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central">to + V1</text>
+<rect x="340" y="94" width="274" height="54" rx="8" fill="#ffffff" stroke="#c2620a" stroke-width="1.5"/>
+<text x="477" y="112" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">It is fun to swim.</text>
+<text x="477" y="134" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">setelah it is + adjective</text>
+<rect x="340" y="156" width="274" height="54" rx="8" fill="#ffffff" stroke="#c2620a" stroke-width="1.5"/>
+<text x="477" y="174" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">want to swim</text>
+<text x="477" y="196" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">setelah want, decide, hope</text>
+<rect x="340" y="218" width="274" height="54" rx="8" fill="#ffffff" stroke="#c2620a" stroke-width="1.5"/>
+<text x="477" y="236" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">ready to swim</text>
+<text x="477" y="258" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">setelah adjective</text>
+</svg>

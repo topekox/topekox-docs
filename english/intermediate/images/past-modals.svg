@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Should have, would have, could have, dan might have</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="134" rx="10" fill="#fbdcda" stroke="#b3261e" stroke-width="1.5"/>
+<text x="163" y="44" font-size="24" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">should have</text>
+<text x="163" y="74" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">seharusnya, tetapi tidak</text>
+<text x="163" y="114" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">You should have rested.</text>
+<rect x="326" y="12" width="302" height="134" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="477" y="44" font-size="24" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">would have</text>
+<text x="477" y="74" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">niat yang batal</text>
+<text x="477" y="114" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I would have called you.</text>
+<rect x="12" y="154" width="302" height="134" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="163" y="186" font-size="24" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">could have</text>
+<text x="163" y="216" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">pilihan yang tidak diambil</text>
+<text x="163" y="256" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">We could have taken a taxi.</text>
+<rect x="326" y="154" width="302" height="134" rx="10" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="477" y="186" font-size="24" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">might have</text>
+<text x="477" y="216" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">dugaan, tidak yakin</text>
+<text x="477" y="256" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">He might have gone home.</text>
+</svg>

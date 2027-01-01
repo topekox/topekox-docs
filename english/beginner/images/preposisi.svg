@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Delapan kata depan tempat dengan bola dan kotak</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="400" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<rect x="42" y="76" width="88" height="9" rx="2" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<rect x="48" y="85" width="7" height="44" rx="0" fill="#a9c1f5" stroke="#3f51b5" stroke-width="1.5"/>
+<rect x="117" y="85" width="7" height="44" rx="0" fill="#a9c1f5" stroke="#3f51b5" stroke-width="1.5"/>
+<ellipse cx="86" cy="60" rx="15" ry="15" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<text x="86" y="150" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">on</text>
+<text x="86" y="176" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di atas (menempel)</text>
+<rect x="168" y="12" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<rect x="198" y="80" width="88" height="9" rx="2" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<rect x="204" y="89" width="7" height="44" rx="0" fill="#a9c1f5" stroke="#3f51b5" stroke-width="1.5"/>
+<rect x="273" y="89" width="7" height="44" rx="0" fill="#a9c1f5" stroke="#3f51b5" stroke-width="1.5"/>
+<ellipse cx="242" cy="38" rx="15" ry="15" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<line x1="242" y1="58" x2="242" y2="74" stroke="#5b6270" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 4"/>
+<text x="242" y="150" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">above</text>
+<text x="242" y="176" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di atas (terpisah)</text>
+<rect x="324" y="12" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<rect x="354" y="66" width="88" height="9" rx="2" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<rect x="360" y="75" width="7" height="44" rx="0" fill="#a9c1f5" stroke="#3f51b5" stroke-width="1.5"/>
+<rect x="429" y="75" width="7" height="44" rx="0" fill="#a9c1f5" stroke="#3f51b5" stroke-width="1.5"/>
+<ellipse cx="398" cy="104" rx="15" ry="15" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<text x="398" y="150" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">under</text>
+<text x="398" y="176" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di bawah</text>
+<rect x="480" y="12" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<ellipse cx="554" cy="68" rx="17" ry="17" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<path d="M518 68V122H590V68" fill="#dbe7ff" stroke="#3f51b5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill-opacity="0.85"/>
+<text x="554" y="150" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">in</text>
+<text x="554" y="176" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di dalam</text>
+<rect x="12" y="204" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<rect x="51" y="236" width="70" height="60" rx="4" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<ellipse cx="92" cy="296" rx="19" ry="19" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<text x="86" y="342" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">in front of</text>
+<text x="86" y="368" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di depan</text>
+<rect x="168" y="204" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<ellipse cx="268" cy="248" rx="19" ry="19" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<rect x="207" y="252" width="70" height="60" rx="4" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<text x="242" y="342" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">behind</text>
+<text x="242" y="368" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di belakang</text>
+<rect x="324" y="204" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<rect x="345" y="265" width="62" height="46" rx="4" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<ellipse cx="430" cy="296" rx="15" ry="15" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<text x="398" y="342" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">next to</text>
+<text x="398" y="368" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di samping</text>
+<rect x="480" y="204" width="148" height="184" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<rect x="487" y="265" width="42" height="46" rx="4" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<ellipse cx="554" cy="296" rx="15" ry="15" fill="#f59a3c" stroke="#c2620a" stroke-width="2"/>
+<rect x="579" y="265" width="42" height="46" rx="4" fill="#a9c1f5" stroke="#3f51b5" stroke-width="2"/>
+<text x="554" y="342" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">between</text>
+<text x="554" y="368" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di antara</text>
+</svg>

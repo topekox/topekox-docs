@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 190" width="640" height="190" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Yesterday, today, dan tomorrow</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="190" rx="12" fill="#ffffff"/>
+<rect x="14" y="14" width="192" height="160" rx="10" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="110" y="42" font-size="22" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">yesterday</text>
+<text x="110" y="68" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kemarin</text>
+<g transform="translate(90 84) scale(1.66667)" fill="#5b6270"><path d="M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1"/></g>
+<text x="110" y="148" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">It was Monday.</text>
+<line x1="208" y1="94" x2="222" y2="94" stroke="#5b6270" stroke-width="2" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="224" y="14" width="192" height="160" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="320" y="42" font-size="22" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">today</text>
+<text x="320" y="68" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">hari ini</text>
+<g transform="translate(300 84) scale(1.66667)" fill="#3f51b5"><path d="M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1"/></g>
+<text x="320" y="148" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">It is Tuesday.</text>
+<line x1="418" y1="94" x2="432" y2="94" stroke="#5b6270" stroke-width="2" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="434" y="14" width="192" height="160" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="530" y="42" font-size="22" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">tomorrow</text>
+<text x="530" y="68" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">besok</text>
+<g transform="translate(510 84) scale(1.66667)" fill="#2e7d32"><path d="M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1"/></g>
+<text x="530" y="148" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">It is Wednesday.</text>
+</svg>

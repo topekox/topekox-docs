@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Tingkat keyakinan will, may, might not, dan won’t</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="250" rx="12" fill="#ffffff"/>
+<text x="20" y="29" font-size="18" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">will</text>
+<text x="20" y="51" font-size="15" fill="#2b303b" text-anchor="start" dominant-baseline="central">pasti</text>
+<rect x="215" y="22" width="400" height="32" rx="6" fill="#eceef2"/>
+<rect x="215" y="22" width="400" height="32" rx="6" fill="#2e7d32"/>
+<text x="20" y="86" font-size="18" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">may / might</text>
+<text x="20" y="108" font-size="15" fill="#2b303b" text-anchor="start" dominant-baseline="central">mungkin</text>
+<rect x="215" y="79" width="400" height="32" rx="6" fill="#eceef2"/>
+<rect x="215" y="79" width="200" height="32" rx="6" fill="#3f51b5"/>
+<text x="20" y="143" font-size="18" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">may not / might not</text>
+<text x="20" y="165" font-size="15" fill="#2b303b" text-anchor="start" dominant-baseline="central">mungkin tidak</text>
+<rect x="215" y="136" width="400" height="32" rx="6" fill="#eceef2"/>
+<rect x="215" y="136" width="160" height="32" rx="6" fill="#c2620a"/>
+<text x="20" y="200" font-size="18" fill="#b3261e" text-anchor="start" dominant-baseline="central" font-weight="600">won't</text>
+<text x="20" y="222" font-size="15" fill="#2b303b" text-anchor="start" dominant-baseline="central">pasti tidak</text>
+<rect x="215" y="193" width="400" height="32" rx="6" fill="#eceef2"/>
+<rect x="215" y="193" width="8" height="32" rx="6" fill="#b3261e"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Noun clause, adjective clause, dan adverb clause</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="260" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="616" height="72" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<text x="28" y="36" font-size="20" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">noun clause</text>
+<text x="28" y="62" font-size="15" fill="#2b303b" text-anchor="start" dominant-baseline="central">dapat diganti dengan it</text>
+<text x="372" y="48" font-size="20" fill="#2b303b" text-anchor="end" dominant-baseline="central" font-weight="600">I know </text>
+<rect x="380" y="28" width="155.609" height="40" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="390" y="48" font-size="20" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">what he wants.</text>
+<rect x="12" y="92" width="616" height="72" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<text x="28" y="116" font-size="20" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">adjective clause</text>
+<text x="28" y="142" font-size="15" fill="#2b303b" text-anchor="start" dominant-baseline="central">menerangkan noun</text>
+<text x="372" y="128" font-size="20" fill="#2b303b" text-anchor="end" dominant-baseline="central" font-weight="600">I know the man </text>
+<rect x="380" y="108" width="122.003" height="40" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="390" y="128" font-size="20" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">who called.</text>
+<rect x="12" y="172" width="616" height="72" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<text x="28" y="196" font-size="20" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">adverb clause</text>
+<text x="28" y="222" font-size="15" fill="#2b303b" text-anchor="start" dominant-baseline="central">menjawab kapan atau mengapa</text>
+<text x="372" y="208" font-size="20" fill="#2b303b" text-anchor="end" dominant-baseline="central" font-weight="600">I smiled </text>
+<rect x="380" y="188" width="209.938" height="40" rx="8" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="390" y="208" font-size="20" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">because I was happy.</text>
+</svg>

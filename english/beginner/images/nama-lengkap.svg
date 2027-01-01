@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>First name dan last name pada nama Molly Stone</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="210" rx="12" fill="#ffffff"/>
+<text x="320" y="26" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central">full name — nama lengkap</text>
+<path d="M110 58V46H530V58" fill="none" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="110" y="68" width="200" height="62" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="210.0" y="99.0" font-size="30" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Molly</text>
+<rect x="330" y="68" width="200" height="62" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="430.0" y="99.0" font-size="30" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">Stone</text>
+<text x="210" y="154" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">first name</text>
+<text x="210" y="180" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">nama depan</text>
+<text x="430" y="154" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">last name</text>
+<text x="430" y="180" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">nama belakang / keluarga</text>
+</svg>

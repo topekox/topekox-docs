@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" width="640" height="340" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Kastel dongeng dengan moat dan drawbridge</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="340" rx="12" fill="#ffffff"/>
+<rect x="0" y="0" width="640" height="340" rx="12" fill="#e4f0fd"/>
+<rect x="0" y="236" width="640" height="104" rx="0" fill="#a9d3a0"/>
+<rect x="170" y="250" width="300" height="40" rx="0" fill="#4f9fe0"/>
+<g transform="translate(215 49) scale(8.75)" fill="#8b7fa8"><path d="M2 13h2v2h2v-2h2v2h2v-2h2v2h2v-5l3-3V1h2l4 2-4 2v2l3 3v12H11v-3a2 2 0 0 0-2-2 2 2 0 0 0-2 2v3H2zm16-3c-.55 0-1 .54-1 1.2V13h2v-1.8c0-.66-.45-1.2-1-1.2"/></g>
+<path d="M298 246H342L362 296H278z" fill="#9a6a3c" stroke="#6d4724" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(79.995 205.995) scale(0.000416667)" fill="#5b6270"><path d="M20 22H4v-2c0-2.2 3.6-4 8-4s8 1.8 8 4M8 9h8v1c0 2.2-1.8 4-4 4s-4-1.8-4-4m11-6c-.6 0-1 .4-1 1v1h-1.5l-1.4-3c-.1-.2-.2-.4-.4-.5-.5-.5-1.3-.6-2-.3l-.7.2-.7-.3c-.7-.3-1.5-.2-2 .3-.2.2-.3.4-.4.6L7.5 6H6V5c0-.6-.4-1-1-1s-1 .4-1 1v1c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V5c0-.5-.4-1-1-1"/></g>
+<g transform="translate(44 108) scale(3.5)" fill="#7b3fa0"><path d="M21 22H3v-2h18zm-2-3H5l6.1-16.4q.3-.6.9-.6l6 3h-4.1zM10 7.5l1.04.47L11.5 9l.47-1.03L13 7.5l-1.03-.47L11.5 6l-.46 1.03zm3 7.5-2.06-.93L10 12l-.93 2.07L7 15l2.07.93L10 18l.94-2.07zm.97-3.03L15 11.5l-1.03-.47L13.5 10l-.46 1.03-1.04.47 1.04.47.46 1.03zm2 4L17 15.5l-1.03-.47L15.5 14l-.46 1.03-1.04.47 1.04.47.46 1.03z"/></g>
+<g transform="translate(470 60) scale(7.5)" fill="#2e7d32"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 5h3a2 2 0 0 1 2 2v5.5H14V22h-4v-7.5H8.5V9a2 2 0 0 1 2-2"/></g>
+<g transform="translate(51 185) scale(2.91667)" fill="#7b3fa0"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<rect x="291.094" y="21" width="57.8122" height="37" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="320" y="33" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">castle</text>
+<text x="320" y="50" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kastel</text>
+<rect x="402.985" y="289" width="54.0297" height="37" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="430" y="301" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">moat</text>
+<text x="430" y="318" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">parit</text>
+<rect x="261.067" y="305" width="117.867" height="37" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="320" y="317" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">drawbridge</text>
+<text x="320" y="334" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">jembatan angkat</text>
+<rect x="54.0888" y="267" width="63.8225" height="37" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="86" y="279" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">witch</text>
+<text x="86" y="296" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">penyihir</text>
+<rect x="530.462" y="253" width="59.0756" height="37" rx="6" fill="#ffffff" stroke="#c9d3df" stroke-width="1"/>
+<text x="560" y="265" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">giant</text>
+<text x="560" y="282" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">raksasa</text>
+</svg>
