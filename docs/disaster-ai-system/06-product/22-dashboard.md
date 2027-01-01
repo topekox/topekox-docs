@@ -405,7 +405,7 @@ Koreksi petugas dapat menjadi data training berikutnya setelah diperiksa. Namun,
 
 | Prototipe | Produk |
 |---|---|
-| CSV | Database seperti PostgreSQL |
+| CSV | Database seperti PostgreSQL (lihat [REST API, Bagian 10.1](21-rest-api.md#101-menyimpan-prediksi-ke-database)) |
 | Terbuka tanpa login | Autentikasi dan hak akses |
 | Dimuat ulang manual | Pembaruan berkala |
 | Satu komputer | Server dengan pemantauan dan cadangan data |

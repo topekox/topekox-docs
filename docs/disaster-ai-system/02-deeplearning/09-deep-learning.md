@@ -981,3 +981,8 @@ IndoBERT Fine-Tuning
 ```
 
 Tahap berikutnya setelah materi ini adalah **Attention Mechanism**, lalu **Transformer**. Ketika memulai penelitian, bandingkan model Deep Learning dengan baseline TF-IDF + Logistic Regression/SVM dan lakukan evaluasi pada data uji yang benar-benar terpisah.
+
+## Referensi
+
+- Goodfellow, I., Bengio, Y., & Courville, A. (2016). *Deep Learning*. MIT Press.
+- Dokumentasi PyTorch: *Learn the Basics*.

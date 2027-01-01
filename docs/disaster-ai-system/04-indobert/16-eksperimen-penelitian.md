@@ -404,6 +404,66 @@ Pada data ini, menambahkan bigram tidak membantu. Selisihnya kecil, jadi belum d
 
 Ide ablation untuk IndoBERT: dengan dan tanpa normalisasi slang, `max_length` 64 dan 128, atau varian `p1` dan `p2`.
 
+### 11.1 Uji robustness
+
+Ablation mengubah **model**, sedangkan uji robustness mengubah **input**. Tujuannya memeriksa apakah prediksi tetap benar saat tweet ditulis dengan singkatan, salah ketik, atau huruf kapital. Model dilatih pada teks asli, lalu diuji pada teks yang diubah.
+
+```python
+import random
+
+SLANG = {"tolong": "tlg", "tidak": "ga", "kami": "kmi", "bantuan": "bntuan",
+         "yang": "yg", "sudah": "udh", "butuh": "bth", "rumah": "rmh",
+         "segera": "sgera", "banjir": "bnjir", "belum": "blm"}
+
+def ke_slang(t):
+    return " ".join(SLANG.get(k.lower().strip(",."), k) for k in t.split())
+
+def salah_ketik(t, seed=42):
+    """Tukar dua huruf bersebelahan pada sebagian kata panjang."""
+    acak, hasil = random.Random(seed), []
+    for k in t.split():
+        if len(k) > 4 and acak.random() < 0.5:
+            i = acak.randrange(1, len(k) - 2)
+            k = k[:i] + k[i + 1] + k[i] + k[i + 2:]
+        hasil.append(k)
+    return " ".join(hasil)
+
+gangguan = {"asli": lambda t: t, "KAPITAL": str.upper,
+            "slang": ke_slang, "salah ketik": salah_ketik}
+
+model_uji = {
+    "kata": lambda: make_pipeline(tfidf(), LinearSVC(random_state=42)),
+    "karakter": lambda: make_pipeline(
+        TfidfVectorizer(analyzer="char_wb", ngram_range=(2, 4), sublinear_tf=True),
+        LinearSVC(random_state=42)),
+}
+
+print(f"{'gangguan':12s} {'fitur kata':>11s} {'fitur karakter':>15s}   (recall Emergency)")
+for nama, ubah in gangguan.items():
+    teks_uji = np.array([ubah(t) for t in teks], dtype=object)
+    skor = []
+    for buat in model_uji.values():
+        p = np.zeros(len(y), dtype=int)
+        for tr, te in folds:
+            p[te] = buat().fit(teks[tr], y[tr]).predict(teks_uji[te])
+        skor.append(recall_score(y, p))
+    print(f"{nama:12s} {skor[0]:11.3f} {skor[1]:15.3f}")
+```
+
+Output:
+
+```text
+gangguan      fitur kata  fitur karakter   (recall Emergency)
+asli               0.950           0.925
+KAPITAL            0.950           0.925
+slang              0.750           0.700
+salah ketik        0.925           0.900
+```
+
+Huruf kapital tidak berpengaruh karena `TfidfVectorizer` mengubah teks menjadi huruf kecil. Singkatan paling merusak: recall fitur kata turun dari 0,950 menjadi 0,750. Fitur karakter sering dianggap lebih tahan salah ketik, tetapi pada data kecil ini tidak lebih baik. Itulah alasan dugaan perlu diuji.
+
+Uji IndoBERT dengan cara yang sama: panggil model hasil training pada `teks_uji`. Laporkan selisih terhadap teks asli, bukan hanya skor akhirnya. Periksa juga beberapa teks hasil gangguan secara manual untuk memastikan labelnya tidak berubah.
+
 ## 12. Mencatat Eksperimen
 
 Simpan prediksi dan konfigurasi, bukan hanya angka akhirnya:

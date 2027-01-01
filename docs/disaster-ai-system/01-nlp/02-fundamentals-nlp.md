@@ -1333,3 +1333,8 @@ Prediction
 Dengan memahami Fundamental NLP ini, Anda belum menjadi ahli NLP, dan memang belum perlu. Tujuan tahap ini adalah memastikan Anda memahami bahasa dan konsep dasar yang akan digunakan ketika mulai memproses dataset nyata.
 
 Tahap berikutnya adalah **Text Preprocessing**, yang akan menjadi bagian lebih praktis dan sangat relevan dengan karakteristik tweet: URL, mention, hashtag, emoji, slang, typo, repeated characters, stopword, stemming, dan normalisasi bahasa Indonesia.
+
+## Referensi
+
+- Jurafsky, D., & Martin, J. H. *Speech and Language Processing* (draf edisi ke-3).
+- Dokumentasi Hugging Face: *Tokenizers*.

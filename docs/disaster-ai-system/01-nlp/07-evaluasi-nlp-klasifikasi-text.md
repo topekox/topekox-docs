@@ -288,7 +288,7 @@ print("Recall   :", round(
 print("F1-score :", round(
     f1_score(y_true, y_pred, pos_label="Emergency"), 4
 ))
-print("\\nClassification Report:")
+print("\nClassification Report:")
 print(classification_report(y_true, y_pred, labels=labels, zero_division=0))
 ```
 
@@ -593,3 +593,8 @@ Jawab pertanyaan berikut:
 Evaluasi adalah bagian inti dari penelitian NLP, bukan sekadar langkah setelah training. Untuk klasifikasi teks, kuasai confusion matrix, precision, recall, F1-score, pembagian dataset, class imbalance, dan pencegahan data leakage.
 
 Dalam penelitian deteksi permintaan bantuan darurat, perhatikan terutama **Recall Emergency**, tetapi selalu laporkan precision, F1, macro F1, dan confusion matrix agar trade-off model terlihat. Gunakan TF-IDF + Logistic Regression/SVM sebagai baseline dan bandingkan dengan IndoBERT pada protokol evaluasi yang sama.
+
+## Referensi
+
+- Sokolova, M., & Lapalme, G. (2009). *A Systematic Analysis of Performance Measures for Classification Tasks*. Information Processing & Management.
+- Dokumentasi scikit-learn: *Metrics and scoring*.

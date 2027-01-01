@@ -653,3 +653,8 @@ Jangan menggunakan tensor acak sebagai bukti keberhasilan klasifikasi teks. Guna
 - Ketiga model memproses sequence secara berurutan.
 - Contoh kode di materi ini terutama memperlihatkan struktur model dan bentuk tensor, bukan performa klasifikasi.
 - Setelah konsep RNN → LSTM → GRU dipahami, langkah kurikulum berikutnya adalah **Attention Mechanism → Transformer → BERT → IndoBERT**.
+
+## Referensi
+
+- Hochreiter, S., & Schmidhuber, J. (1997). *Long Short-Term Memory*. Neural Computation.
+- Cho, K., dkk. (2014). *Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation*. EMNLP.

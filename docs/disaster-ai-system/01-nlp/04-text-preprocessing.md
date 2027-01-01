@@ -1732,3 +1732,8 @@ Untuk penelitian deteksi tweet permintaan bantuan darurat, prinsip utama yang pe
 10. Validasi keputusan preprocessing melalui eksperimen, bukan asumsi.
 
 Dengan prinsip tersebut, preprocessing Anda dapat menjadi bagian metodologi penelitian yang dapat dipertanggungjawabkan, bukan sekadar tahap cleaning sebelum training model.
+
+## Referensi
+
+- Jurafsky, D., & Martin, J. H. *Speech and Language Processing* (draf edisi ke-3).
+- Dokumentasi NLTK dan Sastrawi.

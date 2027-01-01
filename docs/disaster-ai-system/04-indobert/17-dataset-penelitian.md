@@ -70,12 +70,84 @@ Aturan platform dapat berubah. Baca ketentuan yang berlaku saat Anda mengumpulka
 ### 3.1 Contoh query pencarian
 
 ```text
-(banjir OR longsor OR gempa) (tolong OR bantuan OR evakuasi OR terjebak) lang:id -is:retweet
+(banjir OR longsor OR gempa) (tolong OR bantuan OR evakuasi OR terjebak) lang:in -is:retweet
 ```
+
+Kode bahasa Indonesia pada X adalah `in`, bukan `id`.
 
 !!! warning "Bias kata kunci"
 
     Jika Anda hanya mencari tweet dengan kata *tolong*, permintaan bantuan seperti “Air sudah sampai atap dan kami belum dijemput” tidak akan masuk. Model kemudian belajar bahwa semua permintaan bantuan memuat *tolong*. Kombinasikan beberapa kelompok kata kunci, dan ambil juga sampel tanpa kata permintaan.
+
+### 3.2 Mengambil data lewat API resmi
+
+Fungsi berikut memakai endpoint *recent search* X API v2. Hasil API datang per halaman, jadi kita terus meminta halaman berikutnya selama `next_token` tersedia.
+
+```python
+import time
+import httpx
+
+URL = "https://api.x.com/2/tweets/search/recent"
+
+def ambil_tweet(client, query, maks=200):
+    """Ambil tweet halaman demi halaman sampai jumlah maksimal tercapai."""
+    hasil, token = [], None
+    while len(hasil) < maks:
+        params = {"query": query, "max_results": 100,
+                  "tweet.fields": "created_at,author_id,lang"}
+        if token:
+            params["next_token"] = token
+        r = client.get(URL, params=params)
+        if r.status_code == 429:                    # kuota habis, tunggu dulu
+            reset = int(r.headers.get("x-rate-limit-reset", time.time() + 60))
+            time.sleep(max(reset - time.time(), 1))
+            continue
+        r.raise_for_status()
+        isi = r.json()
+        hasil += isi.get("data", [])
+        token = isi.get("meta", {}).get("next_token")
+        if token is None:
+            break
+    return hasil[:maks]
+```
+
+Kita uji dahulu memakai **server tiruan**, sehingga tidak memerlukan token dan tidak menghabiskan kuota:
+
+```python
+def server_tiruan(request):
+    halaman_2 = "next_token" in request.url.params
+    awal = 3 if halaman_2 else 1
+    data = [{"id": str(i), "author_id": f"u{i}", "lang": "in",
+             "created_at": "2026-01-10T06:00:00Z",
+             "text": f"Contoh tweet {i}"} for i in range(awal, awal + 2)]
+    return httpx.Response(200, json={
+        "data": data, "meta": {} if halaman_2 else {"next_token": "abc"}})
+
+with httpx.Client(transport=httpx.MockTransport(server_tiruan)) as client:
+    tweet = ambil_tweet(client, "banjir -is:retweet")
+
+print("Jumlah tweet:", len(tweet))
+print([t["text"] for t in tweet])
+```
+
+Output:
+
+```text
+Jumlah tweet: 4
+['Contoh tweet 1', 'Contoh tweet 2', 'Contoh tweet 3', 'Contoh tweet 4']
+```
+
+Untuk mengambil data sungguhan, simpan token di environment variable, lalu ganti client-nya:
+
+```python title="contoh_penggunaan.py"
+import os
+
+headers = {"Authorization": f"Bearer {os.environ['X_BEARER_TOKEN']}"}
+with httpx.Client(headers=headers, timeout=30) as client:
+    tweet = ambil_tweet(client, "(banjir OR longsor) lang:in -is:retweet")
+```
+
+Catat query, waktu pengambilan, dan jumlah hasilnya. Endpoint ini hanya menjangkau tweet beberapa hari terakhir, sehingga pengumpulan perlu dijadwalkan selama kejadian. Nama endpoint, kuota, dan biaya dapat berubah; periksa dokumentasi resmi sebelum memulai.
 
 ## 4. Skema Dataset
 
@@ -477,6 +549,7 @@ Dataset Anda berisi banjir tahun 2024, 2025, dan 2026. Bagaimana cara menguji ke
 
 - [ ] Saya menulis kriteria data sebelum pengumpulan.
 - [ ] Saya memeriksa ketentuan dan lisensi sumber data.
+- [ ] Saya dapat mengambil data per halaman dan menangani batas kuota.
 - [ ] Saya menyamarkan data pribadi.
 - [ ] Saya menghapus duplikat dan teks yang hampir sama.
 - [ ] Saya memilih strategi pembagian yang sesuai tujuan.

@@ -4,7 +4,6 @@ theme:
   name: material
   font: false
   features:
-    - navigation.sections
     - navigation.path
     - navigation.footer
     - navigation.top
@@ -80,6 +79,8 @@ nav:
       - "REST API": disaster-ai-system/06-product/21-rest-api.md
       - "Dashboard": disaster-ai-system/06-product/22-dashboard.md
       - "Jadikan Penelitian": disaster-ai-system/06-product/23-jadikan-penelitian.md
+    - Lanjutan:
+      - "Jenis Bantuan dan Lokasi": disaster-ai-system/07-lanjutan/24-jenis-bantuan-dan-lokasi.md
 
   - English:
     - Beginner:

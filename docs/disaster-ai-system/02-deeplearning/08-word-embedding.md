@@ -607,3 +607,8 @@ Hal-hal terpenting yang perlu diingat:
 - Dalam penelitian, TF-IDF + SVM tetap berguna sebagai baseline untuk dibandingkan dengan IndoBERT.
 
 **Tahap berikutnya dalam roadmap NLP:** pelajari dasar Deep Learning dan PyTorch, khususnya tensor, embedding layer, loss function, optimizer, dan training loop. Setelah itu, lanjutkan ke RNN/LSTM secara konseptual sebelum mendalami Attention dan Transformer.
+
+## Referensi
+
+- Mikolov, T., dkk. (2013). *Efficient Estimation of Word Representations in Vector Space*. arXiv:1301.3781.
+- Bojanowski, P., dkk. (2017). *Enriching Word Vectors with Subword Information*. TACL.

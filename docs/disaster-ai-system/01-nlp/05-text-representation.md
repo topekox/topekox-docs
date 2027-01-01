@@ -307,15 +307,15 @@ Output:
 
 ```text
 Vocabulary:
-['bantu' 'banjir' 'datang' 'korban']
+['banjir' 'bantu' 'datang' 'korban']
 
 Matriks BoW:
 [[1 1 0 1]
- [1 0 0 1]
- [0 1 1 0]]
+ [0 1 0 1]
+ [1 0 1 0]]
 ```
 
-**Mengapa urutannya berbeda dari contoh manual?** `CountVectorizer` mengurutkan nama fitur secara alfabetis pada output ini. Oleh karena itu, kolomnya adalah `bantu`, `banjir`, `datang`, dan `korban`.
+**Mengapa urutannya berbeda dari contoh manual?** `CountVectorizer` mengurutkan nama fitur secara alfabetis pada output ini. Oleh karena itu, kolomnya adalah `banjir`, `bantu`, `datang`, dan `korban`.
 
 ### 6.4 Memeriksa Vocabulary dan Vektor
 
@@ -331,11 +331,11 @@ Output:
 
 ```text
 Document 1: bantu korban banjir
-{'bantu': np.int64(1), 'banjir': np.int64(1), 'datang': np.int64(0), 'korban': np.int64(1)}
+{'banjir': np.int64(1), 'bantu': np.int64(1), 'datang': np.int64(0), 'korban': np.int64(1)}
 Document 2: bantu korban
-{'bantu': np.int64(1), 'banjir': np.int64(0), 'datang': np.int64(0), 'korban': np.int64(1)}
+{'banjir': np.int64(0), 'bantu': np.int64(1), 'datang': np.int64(0), 'korban': np.int64(1)}
 Document 3: banjir datang
-{'bantu': np.int64(0), 'banjir': np.int64(1), 'datang': np.int64(1), 'korban': np.int64(0)}
+{'banjir': np.int64(1), 'bantu': np.int64(0), 'datang': np.int64(1), 'korban': np.int64(0)}
 ```
 
 Catatan: tampilan nilai dapat berbeda antarversi NumPy. Secara konseptual, nilai-nilai tersebut adalah bilangan bulat.
@@ -372,9 +372,9 @@ print(X.toarray())
 Output:
 
 ```text
-['bantuan' 'bantuan segera' 'butuh' 'butuh bantuan'
- 'datang' 'segera' 'segera datang']
-[[0 0 1 1 0 1 0]
+['bantuan' 'bantuan segera' 'butuh' 'butuh bantuan' 'datang' 'segera'
+ 'segera datang']
+[[1 1 1 1 0 1 0]
  [1 1 0 0 1 1 1]]
 ```
 
@@ -569,12 +569,12 @@ Output:
 
 ```text
 Vocabulary:
-['bantuan' 'banjir' 'butuh' 'cerah' 'merendam' 'rumah' 'cuaca']
+['banjir' 'bantuan' 'butuh' 'cerah' 'cuaca' 'merendam' 'rumah']
 
 Matriks TF-IDF:
-[[0.629 0.449 0.629 0.    0.    0.    0.   ]
- [0.    0.449 0.    0.    0.631 0.631 0.   ]
- [0.    0.    0.    0.707 0.    0.    0.707]]
+[[0.474 0.623 0.623 0.    0.    0.    0.   ]
+ [0.474 0.    0.    0.    0.    0.623 0.623]
+ [0.    0.    0.    0.707 0.707 0.    0.   ]]
 ```
 
 Angka dapat sedikit berbeda akibat versi library atau pengaturan parameter. Pada konfigurasi default scikit-learn, IDF menggunakan smoothing dan vektor hasil akhirnya dinormalisasi. Karena itu, nilai tidak harus sama dengan perhitungan manual pada bagian sebelumnya.
@@ -636,12 +636,12 @@ print("Jumlah seluruh elemen:", X.shape[0] * X.shape[1])
 Output:
 
 ```text
-Shape: (3, 8)
-Jumlah nilai non-zero: 8
-Jumlah seluruh elemen: 24
+Shape: (3, 10)
+Jumlah nilai non-zero: 10
+Jumlah seluruh elemen: 30
 ```
 
-Artinya terdapat 3 document dan 8 fitur, atau 24 posisi dalam matriks padat. Hanya 8 posisi yang memiliki nilai non-zero. Jumlah persis fitur dan non-zero mengikuti corpus dan tokenisasi pada contoh.
+Artinya terdapat 3 document dan 10 fitur, atau 30 posisi dalam matriks padat. Hanya 10 posisi yang memiliki nilai non-zero. Jumlah persis fitur dan non-zero mengikuti corpus dan tokenisasi pada contoh.
 
 Gunakan `X.toarray()` untuk melihat matriks kecil saat belajar. Untuk dataset besar, hindari mengubah seluruh sparse matrix menjadi array padat karena bisa membutuhkan banyak memori.
 
@@ -764,17 +764,16 @@ print(classification_report(y_test, predictions, zero_division=0))
 Output:
 
 ```text
-Prediksi: ['non_emergency' 'emergency']
-Label aktual: ['non_emergency', 'emergency']
-
-              precision    recall  f1-score   support
+Prediksi: ['emergency' 'non_emergency']
+Label aktual: ['emergency', 'non_emergency']
+               precision    recall  f1-score   support
 
     emergency       1.00      1.00      1.00         1
 non_emergency       1.00      1.00      1.00         1
 
-    accuracy                           1.00         2
-   macro avg       1.00      1.00      1.00         2
-weighted avg       1.00      1.00      1.00         2
+     accuracy                           1.00         2
+    macro avg       1.00      1.00      1.00         2
+ weighted avg       1.00      1.00      1.00         2
 ```
 
 **Penting:** output metrik di atas hanya ilustrasi untuk dataset sangat kecil. Skor sempurna pada dua contoh uji tidak membuktikan model benar-benar baik. Penelitian memerlukan dataset representatif yang lebih besar, pembagian data yang tepat, dan evaluasi yang memadai.
@@ -976,3 +975,8 @@ Konsep inti:
 - **TF-IDF** menggabungkan frekuensi dan kelangkaan menjadi bobot fitur.
 - **Sparse matrix** menyimpan representasi yang banyak berisi nilai nol secara lebih efisien.
 - **TF-IDF + Logistic Regression/SVM** merupakan baseline yang layak untuk dibandingkan dengan IndoBERT dalam penelitian klasifikasi tweet.
+
+## Referensi
+
+- Manning, C. D., Raghavan, P., & Schütze, H. (2008). *Introduction to Information Retrieval*. Cambridge University Press.
+- Dokumentasi scikit-learn: *Text feature extraction*.

@@ -6,6 +6,7 @@ Sistem klasifikasi teks berbahasa Indonesia untuk membantu mengidentifikasi twee
 
 ## Daftar Isi
 
+- [Peta Materi](#peta-materi)
 - [Latar Belakang](#latar-belakang)
 - [Tujuan](#tujuan)
 - [Ruang Lingkup](#ruang-lingkup)
@@ -22,6 +23,37 @@ Sistem klasifikasi teks berbahasa Indonesia untuk membantu mengidentifikasi twee
 - [Etika dan Batasan](#etika-dan-batasan)
 - [Sitasi](#sitasi)
 - [Lisensi](#lisensi)
+
+## Peta Materi
+
+Pelajari secara berurutan. Materi 01–07 cukup untuk membuat baseline, sedangkan 11–17 membahas IndoBERT sampai eksperimen.
+
+| No. | Materi | Yang dipelajari |
+|---:|---|---|
+| 01 | [Python untuk NLP](01-nlp/01-python-untuk-nlp.md) | Mengolah string, file, dan pipeline sederhana |
+| 02 | [Fundamental NLP](01-nlp/02-fundamentals-nlp.md) | Istilah dan alur dasar NLP |
+| 03 | [Regex](01-nlp/03-regex.md) | Mencari dan membersihkan pola teks |
+| 04 | [Text Processing](01-nlp/04-text-preprocessing.md) | Membersihkan teks tanpa merusak makna |
+| 05 | [Text Representation & TF-IDF](01-nlp/05-text-representation.md) | Mengubah teks menjadi angka |
+| 06 | [Machine Learning untuk NLP](01-nlp/06-machine-learning-nlp.md) | Logistic Regression dan SVM |
+| 07 | [Evaluasi NLP Klasifikasi Text](01-nlp/07-evaluasi-nlp-klasifikasi-text.md) | Precision, recall, F1, dan kebocoran data |
+| 08 | [Word Embedding](02-deeplearning/08-word-embedding.md) | Word2Vec dan FastText |
+| 09 | [Deep Learning untuk NLP](02-deeplearning/09-deep-learning.md) | Neural network dan PyTorch |
+| 10 | [RNN - LSTM - GRU](02-deeplearning/10-RNN-LSTM-GRU.md) | Model untuk data berurutan |
+| 11 | [Attention Mechanism](03-transformer/11-attention-mechanism.md) | Query, key, value, dan self-attention |
+| 12 | [Transformer](03-transformer/12-transformer.md) | Encoder, decoder, dan posisi |
+| 13 | [BERT](03-transformer/13-BERT.md) | Pre-training dan contextual embedding |
+| 14 | [IndoBERT](04-indobert/14-IndoBERT.md) | Memilih dan memuat IndoBERT |
+| 15 | [Fine-Tuning IndoBERT](04-indobert/15-fine-tuning-IndoBERT.md) | Melatih IndoBERT untuk tweet darurat |
+| 16 | [Eksperimen Penelitian](04-indobert/16-eksperimen-penelitian.md) | Perbandingan adil, uji statistik, dan robustness |
+| 17 | [Dataset Penelitian](04-indobert/17-dataset-penelitian.md) | Pengumpulan, privasi, dan pembagian data |
+| 18 | [Data Annotation](05-research/18-data-annotation.md) | Pedoman label dan kappa |
+| 19 | [Imbalanced Dataset](05-research/19-imbalanced-dataset.md) | Class weight, augmentasi, ambang, dan kalibrasi |
+| 20 | [Explainable AI](05-research/20-explainable-AI.md) | LIME, SHAP, dan uji penjelasan |
+| 21 | [REST API](06-product/21-rest-api.md) | FastAPI, database, dan pemantauan |
+| 22 | [Dashboard](06-product/22-dashboard.md) | Dashboard Streamlit |
+| 23 | [Jadikan Penelitian](06-product/23-jadikan-penelitian.md) | Menulis karya ilmiah |
+| 24 | [Jenis Bantuan dan Lokasi](07-lanjutan/24-jenis-bantuan-dan-lokasi.md) | Multi-label dan ekstraksi lokasi |
 
 ## Latar Belakang
 
@@ -51,7 +83,7 @@ Keluaran model merupakan hasil prediksi otomatis dan harus ditinjau manusia sebe
 - **Produk:** REST API dan prototipe dashboard/website informasi bencana.
 - **Di luar cakupan awal:** pengiriman petugas otomatis, verifikasi lokasi secara pasti, serta klaim bahwa prediksi model merupakan laporan darurat yang telah terverifikasi.
 
-Klasifikasi jenis bantuan seperti makanan, air, medis, evakuasi, penyelamatan, dan tempat berlindung dapat dipertimbangkan sebagai pengembangan berikutnya, bukan bagian wajib dari klasifikasi biner awal.
+Klasifikasi jenis bantuan seperti makanan, air, medis, evakuasi, penyelamatan, dan tempat berlindung dapat dipertimbangkan sebagai pengembangan berikutnya, bukan bagian wajib dari klasifikasi biner awal. Dasarnya dibahas pada [Jenis Bantuan dan Lokasi](07-lanjutan/24-jenis-bantuan-dan-lokasi.md).
 
 ## Metodologi
 

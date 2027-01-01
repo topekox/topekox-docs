@@ -217,6 +217,65 @@ Skornya tampak luar biasa, tetapi palsu. Salinan kalimat yang sama ada di data t
 
 > **Aturan utama:** bagi data dahulu, lalu lakukan resampling **hanya pada data train**.
 
+### 5.2 Augmentasi teks
+
+Augmentasi membuat variasi kalimat baru, misalnya dengan mengganti kata menjadi bentuk informalnya. Berbeda dengan oversampling, kalimatnya tidak sama persis.
+
+```python
+GANTI = {"tolong": ["tlg", "mohon"], "tidak": ["ga", "nggak"],
+         "kami": ["kmi"], "butuh": ["perlu", "bth"], "segera": ["secepatnya"],
+         "bantuan": ["bantuannya"], "rumah": ["rmh"], "belum": ["blm"]}
+
+def augmentasi(teks, rng, peluang=0.7):
+    hasil = []
+    for kata in teks.split():
+        pilihan = GANTI.get(kata.lower().strip(",."))
+        ganti = pilihan and rng.random() < peluang
+        hasil.append(str(rng.choice(pilihan)) if ganti else kata)
+    return " ".join(hasil)
+
+rng = np.random.default_rng(42)
+asli = "Tolong, rumah kami terendam dan kami butuh perahu segera"
+for _ in range(3):
+    print(augmentasi(asli, rng))
+```
+
+Output:
+
+```text
+Tolong, rmh kami terendam dan kmi bth perahu segera
+Tolong, rmh kmi terendam dan kmi butuh perahu secepatnya
+Tolong, rmh kmi terendam dan kmi bth perahu segera
+```
+
+Lakukan augmentasi **hanya pada data train**, di dalam setiap fold:
+
+```python
+rng = np.random.default_rng(42)
+pred_aug = np.zeros(len(y), dtype=int)
+for tr, te in cv.split(X, y):
+    X_tr, y_tr = list(X.iloc[tr]), list(y.iloc[tr])
+    darurat = [t for t, label in zip(X_tr, y_tr) if label == 1]
+    for t in darurat:
+        for _ in range(3):                    # tiga variasi per kalimat
+            X_tr.append(augmentasi(t, rng))
+            y_tr.append(1)
+    m = make_pipeline(TfidfVectorizer(), LogisticRegression(max_iter=1000))
+    pred_aug[te] = m.fit(X_tr, y_tr).predict(X.iloc[te])
+
+laporkan("Augmentasi", y, pred_aug)
+```
+
+Output:
+
+```text
+Augmentasi             acc 0.80 | prec 0.50 | recall 0.20 | macro-F1 0.58 | FN 8 FP 2
+```
+
+Recall naik dari 0,00 menjadi 0,20, sama seperti class weight. Variasi kata tidak menambah **situasi** baru, sehingga manfaatnya terbatas. Mengumpulkan contoh `Emergency` asli tetap lebih berharga.
+
+Baca sebagian hasil augmentasi sebelum dipakai. Jangan mengganti atau menghapus kata yang menentukan label, misalnya mengubah “belum dievakuasi” menjadi “sudah dievakuasi”.
+
 ## 6. Menyesuaikan Ambang Keputusan
 
 Secara bawaan, probabilitas di atas 0,5 dianggap `Emergency`. Ambang ini boleh diubah. Menurunkannya biasanya menaikkan recall, tetapi menambah alarm palsu.
@@ -273,6 +332,40 @@ Output:
 Ambang terpilih: 0.204
 Target recall 0.9      acc 0.78 | prec 0.47 | recall 0.90 | macro-F1 0.73 | FN 1 FP 10
 ```
+
+### 6.2 Kalibrasi probabilitas
+
+Probabilitas disebut **terkalibrasi** jika sesuai dengan kenyataan: dari semua tweet yang diberi skor 0,8, sekitar 80% memang `Emergency`. Ini penting jika angka tersebut ditampilkan kepada petugas.
+
+Class weight menggeser probabilitas. Kita bandingkan rata-rata probabilitas dengan proporsi `Emergency` yang sebenarnya. **Brier score** adalah rata-rata kuadrat selisih antara probabilitas dan label; semakin kecil semakin baik.
+
+```python
+from sklearn.calibration import CalibratedClassifierCV
+from sklearn.metrics import brier_score_loss
+
+terkalibrasi = CalibratedClassifierCV(
+    berbobot, method="sigmoid", cv=3, ensemble=False)
+
+print(f"Proporsi Emergency sebenarnya: {y.mean():.2f}")
+for nama, m in [("Tanpa penanganan", biasa), ("Class weight", berbobot),
+                ("Class weight + kalibrasi", terkalibrasi)]:
+    p = cross_val_predict(m, X, y, cv=cv, method="predict_proba")[:, 1]
+    print(f"{nama:25s} rata-rata prob {p.mean():.2f} | "
+          f"Brier {brier_score_loss(y, p):.3f}")
+```
+
+Output:
+
+```text
+Proporsi Emergency sebenarnya: 0.20
+Tanpa penanganan          rata-rata prob 0.20 | Brier 0.151
+Class weight              rata-rata prob 0.42 | Brier 0.192
+Class weight + kalibrasi  rata-rata prob 0.22 | Brier 0.151
+```
+
+Dengan class weight, rata-rata probabilitas menjadi 0,42, padahal hanya 20% data yang `Emergency`. Setelah kalibrasi, rata-ratanya kembali mendekati kenyataan dan Brier score membaik. Dengan 10 contoh positif, angka ini hanya menggambarkan caranya.
+
+Ambang harus dipilih ulang setelah kalibrasi karena skala probabilitasnya berubah. Untuk IndoBERT, cara yang umum adalah **temperature scaling**: logits dibagi satu angka \(T\) yang dipilih memakai data validation. Jika \(T > 1\), model menjadi tidak terlalu yakin, tetapi urutan dan label prediksinya pada ambang 0,5 tetap sama.
 
 ## 7. PR-AUC
 
@@ -456,7 +549,9 @@ Seorang teman melakukan oversampling, lalu `train_test_split`, dan memperoleh F1
 - [ ] Saya tidak bergantung pada accuracy saja.
 - [ ] Saya dapat memakai class weight.
 - [ ] Saya hanya melakukan resampling pada data train.
+- [ ] Saya hanya melakukan augmentasi pada data train.
 - [ ] Saya memilih ambang memakai validation.
+- [ ] Saya memeriksa kalibrasi sebelum menampilkan probabilitas.
 - [ ] Saya mempertahankan distribusi asli data test.
 - [ ] Saya dapat menerapkan weighted loss untuk IndoBERT.
 
@@ -474,4 +569,5 @@ Seorang teman melakukan oversampling, lalu `train_test_split`, dan memperoleh F1
 - Chawla, N. V., dkk. (2002). *SMOTE: Synthetic Minority Over-sampling Technique*. JAIR.
 - Lin, T.-Y., dkk. (2017). *Focal Loss for Dense Object Detection*. ICCV.
 - Saito, T., & Rehmsmeier, M. (2015). *The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets*. PLOS ONE.
+- Guo, C., dkk. (2017). *On Calibration of Modern Neural Networks*. ICML.
 - Dokumentasi imbalanced-learn.

@@ -1177,3 +1177,8 @@ Materi berikutnya:
 
 Urutan ini akan menjadi fondasi sebelum masuk ke **Text Preprocessing →
 TF-IDF → Machine Learning → Transformer → BERT → IndoBERT**.
+
+## Referensi
+
+- Dokumentasi Python: *Text Sequence Type — str*, *re*, dan *json*.
+- Dokumentasi pandas: *read_csv*.

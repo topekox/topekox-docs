@@ -447,7 +447,7 @@ Tuliskan satu contoh untuk setiap jenis ancaman validitas pada penelitian Anda b
 - Tulis klaim sesuai kekuatan bukti.
 - API dan dashboard menunjukkan penerapan, sedangkan eksperimen menjadi inti penelitian.
 
-Selamat, Anda sudah menyelesaikan seluruh materi, mulai dari **Python untuk NLP** hingga **Jadikan Penelitian**. Langkah berikutnya adalah mengganti data latihan dengan data penelitian Anda, lalu mengulangi alurnya dengan teliti.
+Selamat, Anda sudah menyelesaikan seluruh materi, mulai dari **Python untuk NLP** hingga **Jadikan Penelitian**. Langkah berikutnya adalah mengganti data latihan dengan data penelitian Anda, lalu mengulangi alurnya dengan teliti. Untuk pengembangan berikutnya, lihat [Jenis Bantuan dan Lokasi](../07-lanjutan/24-jenis-bantuan-dan-lokasi.md).
 
 ## Referensi
 

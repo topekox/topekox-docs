@@ -120,24 +120,25 @@ data = {
 df = pd.DataFrame(data)
 
 print(df.head())
-print("\\nJumlah data:", len(df))
-print("\\nDistribusi label:")
+print("\nJumlah data:", len(df))
+print("\nDistribusi label:")
 print(df["label"].value_counts())
 ```
 
 Contoh output:
 
 ```text
-                                          text          label
+                                      text          label
 0  Tolong bantu kami rumah terendam banjir      Emergency
 1  Kami membutuhkan makanan di pengungsian      Emergency
-2  Mohon kirim air bersih ke desa kami          Emergency
-3  Ada warga terjebak dan butuh evakuasi        Emergency
-4  Hujan turun sejak pagi di kota               Non-Emergency
+2      Mohon kirim air bersih ke desa kami      Emergency
+3    Ada warga terjebak dan butuh evakuasi      Emergency
+4           Hujan turun sejak pagi di kota  Non-Emergency
 
 Jumlah data: 10
 
 Distribusi label:
+label
 Emergency        5
 Non-Emergency    5
 Name: count, dtype: int64
@@ -161,7 +162,7 @@ y = df["label"]
 print("Contoh X:")
 print(X.iloc[0])
 
-print("\\nContoh y:")
+print("\nContoh y:")
 print(y.iloc[0])
 ```
 
@@ -197,9 +198,9 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 print("Jumlah data latih:", len(X_train))
 print("Jumlah data uji:", len(X_test))
-print("\\nDistribusi label data latih:")
+print("\nDistribusi label data latih:")
 print(y_train.value_counts())
-print("\\nDistribusi label data uji:")
+print("\nDistribusi label data uji:")
 print(y_test.value_counts())
 ```
 
@@ -255,10 +256,10 @@ X_tfidf = vectorizer.fit_transform(contoh_teks)
 print("Vocabulary:")
 print(vectorizer.get_feature_names_out())
 
-print("\\nBentuk matriks TF-IDF:")
+print("\nBentuk matriks TF-IDF:")
 print(X_tfidf.shape)
 
-print("\\nMatriks TF-IDF:")
+print("\nMatriks TF-IDF:")
 print(X_tfidf.toarray().round(3))
 ```
 
@@ -266,15 +267,15 @@ Contoh output:
 
 ```text
 Vocabulary:
-['air' 'bantuan' 'banjir' 'bersih' 'butuh' 'cerah' 'cuaca' 'hari' 'ini']
+['air' 'banjir' 'bantuan' 'bersih' 'butuh' 'cerah' 'cuaca' 'hari' 'ini']
 
 Bentuk matriks TF-IDF:
 (3, 9)
 
 Matriks TF-IDF:
-[[0.    0.469 0.619 0.    0.619 0.    0.    0.    0.   ]
- [0.577 0.577 0.    0.577 0.    0.    0.    0.    0.   ]
- [0.    0.    0.    0.    0.    0.577 0.577 0.577 0.577]]
+[[0.    0.623 0.474 0.    0.623 0.    0.    0.    0.   ]
+ [0.623 0.    0.474 0.623 0.    0.    0.    0.    0.   ]
+ [0.    0.    0.    0.    0.    0.5   0.5   0.5   0.5  ]]
 ```
 
 **Catatan:** nilai TF-IDF bisa berbeda jika parameter atau versi library berbeda. Perhatikan bahwa matriks memiliki 3 baris (dokumen) dan 9 kolom (fitur kata). Dalam penggunaan sebenarnya, matriks TF-IDF biasanya berupa sparse matrix karena sebagian besar nilainya nol.
@@ -316,19 +317,19 @@ print("Label aktual:", y_test.tolist())
 print("Accuracy:", round(accuracy_score(y_test, y_pred), 3))
 ```
 
-Contoh output yang mungkin muncul pada dataset sintetis ini:
+Output pada dataset sintetis ini:
 
 ```text
-Prediksi: ['Emergency', 'Non-Emergency']
+Prediksi: ['Non-Emergency', 'Emergency']
 Label aktual: ['Emergency', 'Non-Emergency']
-Accuracy: 1.0
+Accuracy: 0.0
 ```
 
-Output prediksi dan accuracy dapat berubah jika dataset atau versi library berubah. Karena data contoh sangat kecil dan dibuat secara sederhana, hasil 1.0 **tidak menunjukkan bahwa model sudah bagus untuk tweet nyata**.
+Kedua prediksi salah. Ini wajar: model hanya belajar dari 8 kalimat, sehingga banyak kata pada data uji belum pernah dilihatnya. Hasil ini juga **tidak membuktikan bahwa metodenya buruk**; datanya terlalu sedikit untuk menyimpulkan apa pun.
 
 ### 6.2 Cara membaca hasil
 
-Jika accuracy adalah `1.0`, artinya model memprediksi dengan benar seluruh contoh pada test set yang sangat kecil ini. Jika test set hanya berisi dua data, satu prediksi yang salah saja akan mengubah accuracy secara drastis.
+Accuracy `0.0` berarti tidak ada contoh uji yang ditebak dengan benar, sedangkan `1.0` berarti semuanya benar. Karena test set hanya berisi dua data, nilai yang mungkin muncul hanya 0, 0,5, atau 1. Coba ubah `random_state`, dan hasilnya dapat langsung berubah.
 
 Karena itu, jangan menilai model hanya dari satu angka atau dataset kecil.
 
@@ -359,20 +360,20 @@ print(classification_report(
 ))
 ```
 
-Contoh format output:
+Output:
 
 ```text
                precision    recall  f1-score   support
 
-    Emergency       1.00      1.00      1.00         1
-Non-Emergency       1.00      1.00      1.00         1
+    Emergency       0.00      0.00      0.00       1.0
+Non-Emergency       0.00      0.00      0.00       1.0
 
-     accuracy                           1.00         2
-    macro avg       1.00      1.00      1.00         2
- weighted avg       1.00      1.00      1.00         2
+     accuracy                           0.00       2.0
+    macro avg       0.00      0.00      0.00       2.0
+ weighted avg       0.00      0.00      0.00       2.0
 ```
 
-Ini adalah contoh format output; angka sebenarnya mengikuti prediksi model yang dijalankan. Dengan satu contoh per kelas pada test set, precision, recall, dan F1-score sangat tidak stabil.
+SVM juga salah pada kedua contoh. Dengan satu contoh per kelas pada test set, precision, recall, dan F1-score sangat tidak stabil.
 
 ## 8. Evaluasi Model
 
@@ -398,14 +399,14 @@ plt.tight_layout()
 plt.show()
 ```
 
-Jika kedua prediksi benar, output matriksnya:
+Karena kedua prediksi salah, semua angka berada di luar diagonal:
 
 ```text
-[[1 0]
- [0 1]]
+[[0 1]
+ [1 0]]
 ```
 
-Urutan baris dan kolom mengikuti `labels` yang ditentukan. Baris mewakili label aktual dan kolom mewakili prediksi.
+Urutan baris dan kolom mengikuti `labels` yang ditentukan. Baris mewakili label aktual dan kolom mewakili prediksi. Jika semua prediksi benar, angkanya berada di diagonal: `[[1 0] [0 1]]`.
 
 ### 8.2 Accuracy
 
@@ -484,13 +485,13 @@ print(
 )
 ```
 
-Contoh output jika seluruh prediksi benar:
+Output:
 
 ```text
-Accuracy: 1.0
-Emergency precision: 1.0
-Emergency recall: 1.0
-Emergency F1: 1.0
+Accuracy: 0.0
+Emergency precision: 0.0
+Emergency recall: 0.0
+Emergency F1: 0.0
 ```
 
 Sekali lagi, hasil ini hanya ilustrasi pada dataset latihan yang sangat kecil.
@@ -526,7 +527,7 @@ print("Prediksi:", prediksi.tolist())
 Contoh output:
 
 ```text
-Prediksi: ['Emergency', 'Non-Emergency']
+Prediksi: ['Non-Emergency', 'Emergency']
 ```
 
 Prediksi aktual dapat berbeda. `ngram_range=(1, 2)` berarti vectorizer menggunakan unigram (satu kata) dan bigram (dua kata berurutan). Bigram dapat menangkap frasa seperti “air bersih” atau “butuh bantuan”.
@@ -590,7 +591,7 @@ cv_pipeline = Pipeline([
     ("model", LinearSVC(random_state=42))
 ])
 
-cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=42)
+cv = StratifiedKFold(n_splits=3, shuffle=True, random_state=42)
 
 scores = cross_val_score(
     cv_pipeline,
@@ -604,7 +605,14 @@ print("Skor setiap fold:", scores.round(3))
 print("Rata-rata macro F1:", round(scores.mean(), 3))
 ```
 
-**Penting:** contoh dataset 10 baris pada materi ini terlalu kecil untuk 5-fold cross-validation yang andal. Kode tersebut menunjukkan pola penggunaan; untuk menjalankannya, gunakan dataset yang lebih besar dengan jumlah contoh yang memadai pada setiap kelas. Jangan menganggap skor dari dataset mini sebagai hasil penelitian.
+Output:
+
+```text
+Skor setiap fold: [0.25  1.    0.333]
+Rata-rata macro F1: 0.528
+```
+
+**Penting:** contoh dataset 10 baris pada materi ini terlalu kecil untuk cross-validation yang andal; perhatikan betapa jauh perbedaan skor antar-fold. Contoh ini memakai 3 fold karena setiap kelas hanya memiliki 4 data latih, sedangkan jumlah fold tidak boleh melebihi jumlah data per kelas. Pada dataset yang lebih besar, 5 atau 10 fold lebih umum. Jangan menganggap skor dari dataset mini sebagai hasil penelitian.
 
 Dalam penelitian, pilih metrik sesuai tujuan. Macro F1 memberi bobot yang sama pada setiap kelas dan berguna ketika performa kelas minoritas penting.
 
@@ -753,3 +761,8 @@ Hal terpenting untuk diingat:
 4. Evaluasi jangan hanya berfokus pada accuracy; perhatikan recall kelas Emergency dan macro F1.
 5. Dataset sintetis pada materi ini hanya untuk belajar sintaks, bukan untuk membuktikan kemampuan model di dunia nyata.
 6. Baseline yang kuat membuat perbandingan dengan IndoBERT lebih bermakna.
+
+## Referensi
+
+- Joachims, T. (1998). *Text Categorization with Support Vector Machines: Learning with Many Relevant Features*. ECML.
+- Pedregosa, F., dkk. (2011). *Scikit-learn: Machine Learning in Python*. JMLR.

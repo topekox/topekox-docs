@@ -417,6 +417,112 @@ Log membantu pemantauan, tetapi teks laporan dapat memuat data pribadi. Catat se
 
 Jika teks memang perlu disimpan untuk perbaikan model, samarkan dahulu, batasi akses, dan tentukan masa penyimpanannya.
 
+### 10.1 Menyimpan prediksi ke database
+
+Database menyimpan riwayat prediksi dan hasil tinjauan petugas. Contoh ini memakai SQLite karena sudah tersedia di Python:
+
+```python title="src/api/penyimpanan.py"
+import sqlite3
+
+SKEMA = """
+CREATE TABLE IF NOT EXISTS prediksi (
+    id              INTEGER PRIMARY KEY,
+    dibuat_pada     TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    teks_tersamar   TEXT NOT NULL,
+    label           TEXT NOT NULL,
+    prob_emergency  REAL NOT NULL CHECK (prob_emergency BETWEEN 0 AND 1),
+    versi_model     TEXT NOT NULL,
+    label_petugas   TEXT
+)"""
+
+def simpan(db, teks_tersamar, hasil, versi_model):
+    # Tanda ? mencegah SQL injection; jangan menyusun query dengan f-string
+    cur = db.execute(
+        "INSERT INTO prediksi (teks_tersamar, label, prob_emergency, versi_model) "
+        "VALUES (?, ?, ?, ?)",
+        (teks_tersamar, hasil["label"], hasil["prob_emergency"], versi_model))
+    db.commit()
+    return cur.lastrowid
+
+def koreksi(db, id_prediksi, label_petugas):
+    db.execute("UPDATE prediksi SET label_petugas = ? WHERE id = ?",
+               (label_petugas, id_prediksi))
+    db.commit()
+```
+
+Coba dengan database sementara di memori:
+
+```python
+db = sqlite3.connect(":memory:")
+db.execute(SKEMA)
+
+a = simpan(db, "Tolong kirim perahu, hubungi [TELEPON]",
+           {"label": "Emergency", "prob_emergency": 0.91}, "v1")
+b = simpan(db, "Posko kami kehabisan air bersih",
+           {"label": "Non-Emergency", "prob_emergency": 0.36}, "v1")
+koreksi(db, a, "Emergency")
+koreksi(db, b, "Emergency")          # petugas menemukan false negative
+
+for baris in db.execute("SELECT id, label, label_petugas FROM prediksi"):
+    print(baris)
+salah = db.execute("SELECT COUNT(*) FROM prediksi "
+                   "WHERE label_petugas <> label").fetchone()[0]
+print("Prediksi yang dikoreksi:", salah)
+```
+
+Output:
+
+```text
+(1, 'Emergency', 'Emergency')
+(2, 'Non-Emergency', 'Emergency')
+Prediksi yang dikoreksi: 1
+```
+
+Untuk beberapa pengguna sekaligus, gunakan PostgreSQL. Polanya sama dengan driver `psycopg`, tetapi penanda parameternya `%s`, kolom `id` memakai `GENERATED ALWAYS AS IDENTITY`, dan waktu memakai `TIMESTAMPTZ`.
+
+### 10.2 Memantau perubahan data
+
+Setelah API dipakai, bahasa dan jenis kejadian dapat berbeda dari data training. Perubahan ini disebut **data drift**. Label asli biasanya belum tersedia, jadi pantau dahulu sebaran probabilitasnya dengan **Population Stability Index** (PSI):
+
+\[
+PSI = \sum_i (a_i - r_i)\,\ln\frac{a_i}{r_i}
+\]
+
+\(r_i\) adalah proporsi data acuan pada kelompok ke-\(i\), sedangkan \(a_i\) adalah proporsi data terbaru.
+
+```python
+import numpy as np
+
+def psi(acuan, terbaru, kelompok=5):
+    batas = np.linspace(0, 1, kelompok + 1)
+    r = np.histogram(acuan, batas)[0] / len(acuan)
+    a = np.histogram(terbaru, batas)[0] / len(terbaru)
+    r, a = np.clip(r, 1e-4, None), np.clip(a, 1e-4, None)   # hindari log(0)
+    return float(np.sum((a - r) * np.log(a / r)))
+
+rng = np.random.default_rng(42)          # probabilitas simulasi
+acuan = rng.beta(2, 5, 1000)
+print("Minggu normal  :", round(psi(acuan, rng.beta(2, 5, 500)), 3))
+print("Kejadian baru  :", round(psi(acuan, rng.beta(4, 3, 500)), 3))
+```
+
+Output:
+
+```text
+Minggu normal  : 0.019
+Kejadian baru  : 2.64
+```
+
+Patokan yang sering dipakai: di bawah 0,1 stabil, 0,1–0,25 perlu diperhatikan, dan di atas 0,25 berubah besar. Patokan ini hanya aturan praktis. PSI tinggi juga wajar saat bencana benar-benar terjadi, sehingga artinya adalah **periksa datanya**, bukan langsung latih ulang.
+
+| Yang dipantau | Tindakan jika berubah |
+|---|---|
+| PSI probabilitas | Baca sampel tweet terbaru |
+| Persentase koreksi petugas | Hitung recall dan precision pada sampel berlabel |
+| Waktu respons dan jumlah error | Periksa server |
+
+Ambil juga sampel acak prediksi `Non-Emergency` untuk ditinjau. Jika hanya `Emergency` yang diperiksa, false negative tidak akan pernah terlihat. Sebelum mengganti model, bandingkan model lama dan baru pada test set yang sama, lalu simpan model lama agar dapat dikembalikan.
+
 ## 11. Keamanan Dasar
 
 Sebelum API dapat diakses publik:
@@ -529,6 +635,8 @@ Kirim 33 teks ke `/predict/batch`. Status code apa yang muncul? Mengapa?
 - [ ] Saya dapat menguji API dengan TestClient.
 - [ ] Saya memiliki pengujian otomatis.
 - [ ] Saya mempertimbangkan privasi pada log.
+- [ ] Saya dapat menyimpan prediksi dan koreksi petugas.
+- [ ] Saya tahu cara memantau perubahan data.
 - [ ] Saya memahami dasar keamanan API.
 
 ## 16. Ringkasan
