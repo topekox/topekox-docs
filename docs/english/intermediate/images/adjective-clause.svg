@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Dua kalimat digabung dengan who</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="250" rx="12" fill="#ffffff"/>
+<rect x="12" y="14" width="300" height="50" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="162" y="39" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">I met a woman.</text>
+<rect x="328" y="14" width="300" height="50" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="478" y="39" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">She works here.</text>
+<line x1="162" y1="68" x2="210" y2="112" stroke="#5b6270" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<line x1="478" y1="68" x2="440" y2="112" stroke="#5b6270" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<text x="320" y="90" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">She menjadi who</text>
+<rect x="50" y="118" width="230" height="56" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="165" y="146" font-size="21" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">I met a woman</text>
+<rect x="288" y="118" width="302" height="56" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="439" y="146" font-size="21" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">who works here.</text>
+<text x="439" y="196" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">adjective clause, menerangkan woman</text>
+<path d="M400 218Q300 246 240 184" fill="none" stroke="#c2620a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m)"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Alamat disebut dari tempat kecil ke besar: street, city, country</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="270" rx="12" fill="#ffffff"/>
+<rect x="14" y="14" width="612" height="196" rx="14" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="540" y="112" font-size="20" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Indonesia</text>
+<text x="540" y="138" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">in + negara</text>
+<rect x="30" y="34" width="420" height="156" rx="14" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="362" y="104" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Bandung</text>
+<text x="362" y="130" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">in + kota</text>
+<rect x="46" y="58" width="232" height="108" rx="14" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(60 92) scale(1.66667)" fill="#c2620a"><path d="M12 3 2 12h3v8h14v-8h3zm0 4.7c2.1 0 3.8 1.7 3.8 3.8 0 3-3.8 6.5-3.8 6.5s-3.8-3.5-3.8-6.5c0-2.1 1.7-3.8 3.8-3.8m0 2.3a1.5 1.5 0 0 0-1.5 1.5A1.5 1.5 0 0 0 12 13a1.5 1.5 0 0 0 1.5-1.5A1.5 1.5 0 0 0 12 10"/></g>
+<text x="188" y="98" font-size="19" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">Sudirman Street</text>
+<text x="188" y="126" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">on + jalan</text>
+<text x="320" y="240" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I live on Sudirman Street in Bandung, Indonesia.</text>
+</svg>

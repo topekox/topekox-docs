@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Garis waktu kata keterangan lampau</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="230" rx="12" fill="#ffffff"/>
+<line x1="20" y1="110" x2="620" y2="110" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<ellipse cx="80" cy="110" rx="7" ry="7" fill="#c2620a"/>
+<line x1="80" y1="110" x2="80" y2="78" stroke="#c2620a" stroke-width="2" stroke-linecap="round"/>
+<text x="80" y="42" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">last year</text>
+<text x="80" y="64" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">tahun lalu</text>
+<ellipse cx="190" cy="110" rx="7" ry="7" fill="#c2620a"/>
+<line x1="190" y1="110" x2="190" y2="142" stroke="#c2620a" stroke-width="2" stroke-linecap="round"/>
+<text x="190" y="160" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">last month</text>
+<text x="190" y="184" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">bulan lalu</text>
+<ellipse cx="300" cy="110" rx="7" ry="7" fill="#c2620a"/>
+<line x1="300" y1="110" x2="300" y2="78" stroke="#c2620a" stroke-width="2" stroke-linecap="round"/>
+<text x="300" y="42" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">last week</text>
+<text x="300" y="64" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">minggu lalu</text>
+<ellipse cx="415" cy="110" rx="7" ry="7" fill="#c2620a"/>
+<line x1="415" y1="110" x2="415" y2="142" stroke="#c2620a" stroke-width="2" stroke-linecap="round"/>
+<text x="415" y="160" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">yesterday</text>
+<text x="415" y="184" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kemarin</text>
+<ellipse cx="505" cy="110" rx="7" ry="7" fill="#c2620a"/>
+<line x1="505" y1="110" x2="505" y2="78" stroke="#c2620a" stroke-width="2" stroke-linecap="round"/>
+<text x="505" y="42" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">last night</text>
+<text x="505" y="64" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">tadi malam</text>
+<ellipse cx="590" cy="110" rx="9" ry="9" fill="#3f51b5"/>
+<text x="590" y="142" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">now</text>
+<text x="590" y="164" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sekarang</text>
+<text x="250" y="214" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central">simple past: kejadian sudah selesai</text>
+</svg>

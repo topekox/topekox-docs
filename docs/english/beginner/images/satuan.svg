@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Satuan untuk menghitung benda non-countable</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="210" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="148" height="186" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(54 26) scale(2.66667)" fill="#3f51b5"><path d="M18.32 8H5.67l-.44-4h13.54M3 2l2 18.23c.13 1 .97 1.77 2 1.77h10c1 0 1.87-.77 2-1.77L21 2z"/></g>
+<text x="86" y="112" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">a glass of</text>
+<text x="86" y="138" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">milk</text>
+<text x="86" y="172" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">segelas susu</text>
+<rect x="168" y="12" width="148" height="186" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(210 26) scale(2.66667)" fill="#8a5a2b"><path d="M2 21h18v-2H2M20 8h-2V5h2m0-2H4v10a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4v-3h2a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2"/></g>
+<text x="242" y="112" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">a cup of</text>
+<text x="242" y="138" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">coffee</text>
+<text x="242" y="172" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">secangkir kopi</text>
+<rect x="324" y="12" width="148" height="186" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(366 26) scale(2.66667)" fill="#3c8dbc"><path d="M15 11v9a2 2 0 0 1-2 2h-2a2 2 0 0 1-2-2v-9a2 2 0 0 1 .6-1.42C11.1 7.89 11 4 11 4h-1V2h4v2h-1s-.1 3.89 1.4 5.58A2 2 0 0 1 15 11"/></g>
+<text x="398" y="112" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">a bottle of</text>
+<text x="398" y="138" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">water</text>
+<text x="398" y="172" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sebotol air</text>
+<rect x="480" y="12" width="148" height="186" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(522 26) scale(2.66667)" fill="#c2620a"><path d="M12 2c5.5 0 10 3.36 10 7.5 0 1.69-.74 3.25-2 4.5v8H4v-8c-1.26-1.25-2-2.81-2-4.5C2 5.36 6.5 2 12 2M8 18h4v-4H8z"/></g>
+<text x="554" y="112" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">a slice of</text>
+<text x="554" y="138" font-size="19" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">bread</text>
+<text x="554" y="172" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sepotong roti</text>
+</svg>

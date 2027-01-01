@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>This dan these untuk benda dekat, that dan those untuk benda jauh</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="400" rx="12" fill="#ffffff"/>
+<text x="210" y="24" font-size="20" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">dekat</text>
+<text x="480" y="24" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">jauh</text>
+<rect x="110" y="46" width="200" height="164" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="330" y="46" width="296" height="164" rx="10" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(6 92) scale(3.83333)" fill="#5b6270"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 5h3a2 2 0 0 1 2 2v5.5H14V22h-4v-7.5H8.5V9a2 2 0 0 1 2-2"/></g>
+<text x="52" y="70" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">satu</text>
+<g transform="translate(184 76) scale(2.16667)" fill="#2e7d32"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<g transform="translate(539 89) scale(1.41667)" fill="#c2620a"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<line x1="344" y1="106" x2="486" y2="106" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" marker-end="url(#m)"/>
+<text x="210" y="154" font-size="26" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">this</text>
+<text x="478" y="154" font-size="26" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">that</text>
+<text x="210" y="186" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central">This is a book.</text>
+<text x="478" y="186" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central">That is a book.</text>
+<rect x="110" y="222" width="200" height="164" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<rect x="330" y="222" width="296" height="164" rx="10" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(6 268) scale(3.83333)" fill="#5b6270"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 5h3a2 2 0 0 1 2 2v5.5H14V22h-4v-7.5H8.5V9a2 2 0 0 1 2-2"/></g>
+<text x="52" y="246" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">banyak</text>
+<g transform="translate(128 252) scale(2.16667)" fill="#2e7d32"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<g transform="translate(501 265) scale(1.41667)" fill="#c2620a"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<g transform="translate(184 252) scale(2.16667)" fill="#2e7d32"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<g transform="translate(539 265) scale(1.41667)" fill="#c2620a"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<g transform="translate(240 252) scale(2.16667)" fill="#2e7d32"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<g transform="translate(577 265) scale(1.41667)" fill="#c2620a"><path d="M18 22a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2h-6v7L9.5 7.5 7 9V2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2z"/></g>
+<line x1="344" y1="282" x2="486" y2="282" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5" marker-end="url(#m)"/>
+<text x="210" y="330" font-size="26" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">these</text>
+<text x="478" y="330" font-size="26" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">those</text>
+<text x="210" y="362" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central">These are books.</text>
+<text x="478" y="362" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central">Those are books.</text>
+</svg>

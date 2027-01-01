@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" width="640" height="292" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Penanda s berpindah dari kata kerja ke does</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="292" rx="12" fill="#ffffff"/>
+<text x="16" y="46" font-size="16" fill="#5b6270" text-anchor="start" dominant-baseline="central">positif</text>
+<text x="180.0" y="46" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">He speak</text>
+<rect x="285.981" y="22" width="15.2084" height="48" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="287.98125" y="46" font-size="26" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">s</text>
+<text x="306.335625" y="46" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">English.</text>
+<text x="16" y="122" font-size="16" fill="#5b6270" text-anchor="start" dominant-baseline="central">negatif</text>
+<text x="180.0" y="122" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">He doe</text>
+<rect x="263.081" y="98" width="15.2084" height="48" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="265.0809375" y="122" font-size="26" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">s</text>
+<text x="276.289375" y="122" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">n't speak English.</text>
+<text x="16" y="198" font-size="16" fill="#5b6270" text-anchor="start" dominant-baseline="central">pertanyaan</text>
+<text x="180.0" y="198" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">Doe</text>
+<rect x="225.99" y="174" width="15.2084" height="48" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="227.99031250000002" y="198" font-size="26" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">s</text>
+<text x="246.34468750000002" y="198" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">he speak English?</text>
+<text x="320" y="268" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central">Penanda -s hanya muncul satu kali dalam setiap kalimat.</text>
+</svg>

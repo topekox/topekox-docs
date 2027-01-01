@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Simbol petunjuk arah</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="290" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="200" height="128" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<path d="M112 90V36" fill="none" stroke="#3f51b5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(112 28) rotate(0)" d="M0 -16L15 8H-15z" fill="#3f51b5"/>
+<text x="112" y="108" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">go straight ahead</text>
+<text x="112" y="128" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">jalan lurus</text>
+<rect x="220" y="12" width="200" height="128" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<path d="M336 90V44H306" fill="none" stroke="#3f51b5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(296 44) rotate(-90)" d="M0 -16L15 8H-15z" fill="#3f51b5"/>
+<text x="320" y="108" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">turn left</text>
+<text x="320" y="128" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">belok kiri</text>
+<rect x="428" y="12" width="200" height="128" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<path d="M512 90V44H542" fill="none" stroke="#3f51b5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(552 44) rotate(90)" d="M0 -16L15 8H-15z" fill="#3f51b5"/>
+<text x="528" y="108" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">turn right</text>
+<text x="528" y="128" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">belok kanan</text>
+<rect x="12" y="148" width="200" height="128" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<path d="M130 226V184a18 18 0 0 0 -36 0V206" fill="none" stroke="#3f51b5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path transform="translate(94 214) rotate(180)" d="M0 -16L15 8H-15z" fill="#3f51b5"/>
+<text x="112" y="244" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">turn around</text>
+<text x="112" y="264" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">berbalik arah</text>
+<rect x="220" y="148" width="200" height="128" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<rect x="258" y="164" width="124" height="56" rx="3" fill="#c3c8d1"/>
+<rect x="266" y="168" width="12" height="48" rx="1" fill="#fff"/>
+<rect x="290" y="168" width="12" height="48" rx="1" fill="#fff"/>
+<rect x="314" y="168" width="12" height="48" rx="1" fill="#fff"/>
+<rect x="338" y="168" width="12" height="48" rx="1" fill="#fff"/>
+<rect x="362" y="168" width="12" height="48" rx="1" fill="#fff"/>
+<g transform="translate(295 165) scale(2.08333)" fill="#3f51b5"><path d="M14.12 10H19V8.2h-3.62l-2-3.33c-.3-.5-.84-.84-1.46-.84-.18 0-.34.03-.5.08L6 5.8V11h1.8V7.33l2.11-.66L6 22h1.8l2.87-8.11L13 17v5h1.8v-6.41l-2.49-4.54.73-2.87M14 3.8c1 0 1.8-.8 1.8-1.8S15 .2 14 .2 12.2 1 12.2 2 13 3.8 14 3.8"/></g>
+<text x="320" y="244" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">cross the street</text>
+<text x="320" y="264" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">menyeberang</text>
+<rect x="428" y="148" width="200" height="128" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<path d="M518 228V156" fill="none" stroke="#c3c8d1" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(537 167) scale(1.91667)" fill="#b3261e"><path d="M12 11.5A2.5 2.5 0 0 1 9.5 9 2.5 2.5 0 0 1 12 6.5 2.5 2.5 0 0 1 14.5 9a2.5 2.5 0 0 1-2.5 2.5M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7"/></g>
+<text x="528" y="244" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">it's on the right</text>
+<text x="528" y="264" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di sebelah kanan</text>
+</svg>

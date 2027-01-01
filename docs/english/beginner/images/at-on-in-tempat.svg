@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>In untuk ruang, on untuk garis atau permukaan, at untuk titik</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="290" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="200" height="266" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="112" y="40" font-size="30" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">in</text>
+<rect x="60" y="66" width="104" height="78" rx="6" fill="#fff" stroke="#3f51b5" stroke-width="3"/>
+<ellipse cx="112" cy="106" rx="13" ry="13" fill="#f59a3c" stroke="#c2620a" stroke-width="1.5"/>
+<text x="112" y="176" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">area / ruang</text>
+<text x="112" y="212" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">in Bandung</text>
+<text x="112" y="242" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">in the bag</text>
+<rect x="220" y="12" width="200" height="266" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="320" y="40" font-size="30" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">on</text>
+<line x1="256" y1="140" x2="384" y2="140" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="320" cy="122" rx="14" ry="14" fill="#f59a3c" stroke="#c2620a" stroke-width="1.5"/>
+<text x="320" y="176" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">permukaan / garis</text>
+<text x="320" y="212" font-size="19" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">on the table</text>
+<text x="320" y="242" font-size="19" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">on Main Street</text>
+<rect x="428" y="12" width="200" height="266" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="528" y="40" font-size="30" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">at</text>
+<line x1="468" y1="136" x2="588" y2="136" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="528" y1="72" x2="528" y2="144" stroke="#5b6270" stroke-width="2" stroke-linecap="round" stroke-dasharray="5 5"/>
+<g transform="translate(503 87) scale(2.08333)" fill="#c2620a"><path d="M12 11.5A2.5 2.5 0 0 1 9.5 9 2.5 2.5 0 0 1 12 6.5 2.5 2.5 0 0 1 14.5 9a2.5 2.5 0 0 1-2.5 2.5M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7"/></g>
+<text x="528" y="176" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">titik tertentu</text>
+<text x="528" y="212" font-size="19" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">at the corner</text>
+<text x="528" y="242" font-size="19" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">at the bus stop</text>
+</svg>

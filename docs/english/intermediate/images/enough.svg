@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Enough setelah adjective dan sebelum noun</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="200" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="176" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<rect x="28" y="48" width="130" height="58" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="93" y="77" font-size="23" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">warm</text>
+<rect x="168" y="48" width="130" height="58" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="233" y="77" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">enough</text>
+<text x="163" y="146" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">adjective + enough</text>
+<rect x="326" y="12" width="302" height="176" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<rect x="342" y="48" width="130" height="58" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="407" y="77" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">enough</text>
+<rect x="482" y="48" width="130" height="58" rx="8" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="547" y="77" font-size="23" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">towels</text>
+<text x="477" y="146" font-size="18" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">enough + noun</text>
+</svg>

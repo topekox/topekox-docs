@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>As tall as berarti sama, not as tall as berarti tidak setinggi</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="276" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<line x1="42" y1="188" x2="284" y2="188" stroke="#5b6270" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(42 63.2) scale(5.41667)" fill="#2e7d32"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<text x="107" y="206" font-size="17" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">A</text>
+<g transform="translate(154 63.2) scale(5.41667)" fill="#5b6270"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<text x="219" y="206" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">B</text>
+<text x="163" y="238" font-size="21" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">A is as tall as B.</text>
+<text x="163" y="266" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">A setinggi B.</text>
+<rect x="326" y="12" width="302" height="276" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<line x1="356" y1="188" x2="598" y2="188" stroke="#5b6270" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(369 88.16) scale(4.33333)" fill="#c2620a"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<text x="421" y="206" font-size="17" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">A</text>
+<g transform="translate(463 53.6) scale(5.83333)" fill="#5b6270"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 20v-6h-3l2.59-7.59C10.34 7.59 11.1 7 12 7s1.66.59 1.91 1.41L16.5 16h-3v6z"/></g>
+<text x="533" y="206" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">B</text>
+<text x="477" y="238" font-size="21" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">A isn't as tall as B.</text>
+<text x="477" y="266" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">A tidak setinggi B.</text>
+</svg>

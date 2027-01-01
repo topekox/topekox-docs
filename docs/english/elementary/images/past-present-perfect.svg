@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Simple past punya waktu tertentu, present perfect terhubung dengan sekarang</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="616" height="132" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="28" y="36" font-size="21" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">simple past</text>
+<text x="612" y="36" font-size="20" fill="#2b303b" text-anchor="end" dominant-baseline="central" font-weight="600">I saw the film last week.</text>
+<line x1="40" y1="88" x2="604" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<ellipse cx="540" cy="88" rx="8" ry="8" fill="#5b6270"/>
+<text x="540" y="116" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">now</text>
+<ellipse cx="210" cy="88" rx="10" ry="10" fill="#c2620a"/>
+<text x="210" y="116" font-size="16" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">last week</text>
+<text x="375" y="68" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">selesai, waktunya jelas</text>
+<rect x="12" y="156" width="616" height="132" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="28" y="180" font-size="21" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">present perfect</text>
+<text x="612" y="180" font-size="20" fill="#2b303b" text-anchor="end" dominant-baseline="central" font-weight="600">I have seen the film.</text>
+<line x1="40" y1="232" x2="604" y2="232" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<ellipse cx="540" cy="232" rx="8" ry="8" fill="#5b6270"/>
+<text x="540" y="260" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">now</text>
+<rect x="110" y="222" width="424" height="20" rx="10" fill="#3f51b5"/>
+<text x="320" y="260" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kapan saja sampai sekarang (waktu tidak disebut)</text>
+</svg>

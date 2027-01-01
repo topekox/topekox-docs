@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Dua belas jenis pakaian</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="420" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(46 16)"><path d="M26 8L8 20L2 62L14 64L18 36V74H62V36L66 64L78 62L72 20L54 8L40 20z" fill="#9ec5f8" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(46 16)"><path d="M26 8L40 20L54 8M40 20V74" fill="none" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="86" y="108" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">shirt</text>
+<text x="86" y="127" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kemeja</text>
+<rect x="168" y="12" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(202 16)"><path d="M26 10L2 24L12 40L20 36V74H60V36L68 40L78 24L54 10Q40 22 26 10z" fill="#f8b26a" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="242" y="108" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">T-shirt</text>
+<text x="242" y="127" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kaos</text>
+<rect x="324" y="12" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(358 16)"><path d="M28 10L8 20L2 62L14 64L18 38V72H62V38L66 64L78 62L72 20L52 10Q40 18 28 10z" fill="#7e57c2" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(358 16)"><path d="M18 46H62M18 54H62" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="398" y="108" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">sweater</text>
+<text x="398" y="127" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sweter</text>
+<rect x="480" y="12" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(514 16)"><path d="M26 4L8 16L2 58L14 60L18 36V78H62V36L66 60L78 58L72 16L54 4L40 18z" fill="#a67c52" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(514 16)"><path d="M40 18V78M28 50H34M46 50H52" fill="none" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="554" y="108" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">coat</text>
+<text x="554" y="127" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">mantel</text>
+<rect x="12" y="146" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(46 150)"><path d="M24 12H56L72 70H8z M24 20H56" fill="#e48bb0" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="86" y="242" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">skirt</text>
+<text x="86" y="261" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">rok</text>
+<rect x="168" y="146" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(202 150)"><path d="M28 4V14L32 32L12 76H68L48 32L52 4L40 14z" fill="#d9534f" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="242" y="242" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">dress</text>
+<text x="242" y="261" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">gaun</text>
+<rect x="324" y="146" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(358 150)"><path d="M20 4H60L66 76H46L40 28L34 76H14z" fill="#5a6b8c" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="398" y="242" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">pants</text>
+<text x="398" y="261" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">celana panjang</text>
+<rect x="480" y="146" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(514 150)"><path d="M18 16H62L68 58H44L40 36L36 58H12z" fill="#7bb37e" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="554" y="242" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">shorts</text>
+<text x="554" y="261" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">celana pendek</text>
+<rect x="12" y="280" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(46 284)"><path d="M4 56Q40 74 76 56Q66 50 58 50L54 16Q40 8 26 16L22 50Q14 50 4 56z" fill="#c9a66b" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(46 284)"><path d="M23 42Q40 50 57 42" fill="none" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="86" y="376" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">hat</text>
+<text x="86" y="395" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">topi</text>
+<rect x="168" y="280" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(202 284)"><path d="M14 14Q40 34 66 14L70 26Q54 38 48 38L54 74H38L36 40Q18 36 10 26z" fill="#e0574f" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<g transform="translate(202 284)"><path d="M39 62H52" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="242" y="376" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">scarf</text>
+<text x="242" y="395" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">syal</text>
+<rect x="324" y="280" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(358 284)"><path d="M20 76V48L8 36Q6 28 14 30L22 38V12Q26 6 30 12V32V8Q34 2 38 8V32V10Q42 4 46 10V34V16Q50 10 54 16V50L50 76z" fill="#4caf9a" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="398" y="376" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">gloves</text>
+<text x="398" y="395" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sarung tangan</text>
+<rect x="480" y="280" width="148" height="126" rx="8" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.2"/>
+<g transform="translate(514 284)"><path d="M26 4H52V46L72 56Q76 62 74 72H26z" fill="#8d5a34" stroke="#2b303b" stroke-width="2" stroke-linejoin="round"/></g>
+<text x="554" y="376" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">boots</text>
+<text x="554" y="395" font-size="14" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sepatu bot</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 292" width="640" height="292" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Penanda lampau berpindah dari kata kerja ke did</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="292" rx="12" fill="#ffffff"/>
+<text x="16" y="46" font-size="16" fill="#5b6270" text-anchor="start" dominant-baseline="central">positif</text>
+<text x="180.0" y="46" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">She</text>
+<rect x="228.245" y="22" width="61.9191" height="48" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="230.245" y="46" font-size="26" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">went</text>
+<text x="295.31" y="46" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">home.</text>
+<text x="16" y="122" font-size="16" fill="#5b6270" text-anchor="start" dominant-baseline="central">negatif</text>
+<text x="180.0" y="122" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">She</text>
+<rect x="228.245" y="98" width="42.1225" height="48" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="230.245" y="122" font-size="26" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">did</text>
+<text x="268.3675" y="122" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">n't go home.</text>
+<text x="16" y="198" font-size="16" fill="#5b6270" text-anchor="start" dominant-baseline="central">pertanyaan</text>
+<rect x="178" y="174" width="45.1084" height="48" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="180.0" y="198" font-size="26" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">Did</text>
+<text x="228.254375" y="198" font-size="26" fill="#2b303b" text-anchor="start" dominant-baseline="central" font-weight="600">she go home?</text>
+<text x="320" y="268" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central">Penanda lampau hanya satu kali. Setelah did, pakai bentuk dasar: go.</text>
+</svg>

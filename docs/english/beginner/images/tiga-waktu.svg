@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Garis waktu masa lampau, sekarang, dan masa depan</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="310" rx="12" fill="#ffffff"/>
+<line x1="20" y1="70" x2="620" y2="70" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<ellipse cx="112" cy="70" rx="10" ry="10" fill="#c2620a"/>
+<text x="112" y="24" font-size="23" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">past</text>
+<text x="112" y="48" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">lampau</text>
+<line x1="112" y1="82" x2="112" y2="104" stroke="#c2620a" stroke-width="2" stroke-linecap="round"/>
+<rect x="14" y="106" width="196" height="190" rx="10" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="112" y="184" font-size="17" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">simple past</text>
+<text x="112" y="212" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I went by train.</text>
+<ellipse cx="320" cy="70" rx="10" ry="10" fill="#3f51b5"/>
+<text x="320" y="24" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">present</text>
+<text x="320" y="48" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">sekarang</text>
+<line x1="320" y1="82" x2="320" y2="104" stroke="#3f51b5" stroke-width="2" stroke-linecap="round"/>
+<rect x="222" y="106" width="196" height="190" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="320" y="134" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">simple present</text>
+<text x="320" y="162" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I go by train.</text>
+<text x="320" y="220" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">continuous</text>
+<text x="320" y="248" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I'm going now.</text>
+<ellipse cx="528" cy="70" rx="10" ry="10" fill="#2e7d32"/>
+<text x="528" y="24" font-size="23" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">future</text>
+<text x="528" y="48" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">masa depan</text>
+<line x1="528" y1="82" x2="528" y2="104" stroke="#2e7d32" stroke-width="2" stroke-linecap="round"/>
+<rect x="430" y="106" width="196" height="190" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="528" y="134" font-size="17" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">going to</text>
+<text x="528" y="162" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I'm going to go.</text>
+<text x="528" y="220" font-size="17" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">will</text>
+<text x="528" y="248" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I'll go.</text>
+</svg>

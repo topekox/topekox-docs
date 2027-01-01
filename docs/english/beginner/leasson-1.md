@@ -1,6 +1,7 @@
 # Beginner English — Lesson 1: Nice to Meet You!
 
-> Materi pembelajaran berdasarkan **Beginner Levels – Lesson 1: Nice To Meet You!** dari **English For You**.
+> Materi pembelajaran berdasarkan **Beginner Levels – Lesson 1: Nice To Meet You!** dari **English For You**.  
+> Video pendukung: [Nice to Meet You](https://www.youtube.com/watch?v=3YXd0CGGHCA), [Alphabet](https://www.youtube.com/watch?v=xBg6TxOG1PQ)
 
 ---
 
@@ -65,6 +66,8 @@ Contoh:
 ---
 
 ### 1.3 Last Name
+
+![First name dan last name pada nama Molly Stone](images/nama-lengkap.svg)
 
 **Last name** berarti **nama belakang/nama keluarga**.
 
@@ -590,6 +593,8 @@ Ada beberapa situasi perkenalan:
 
 ## 12. Formal Introduction
 
+![Orang pertama memperkenalkan dua orang lain](images/perkenalan.svg)
+
 **Formal introduction** digunakan dalam situasi resmi, misalnya ketika memperkenalkan seseorang kepada orang yang memiliki jabatan atau posisi tertentu.
 
 Contoh:
@@ -907,6 +912,8 @@ Artinya:
 
 ## 20. Latihan
 
+> 🔑 Jawaban semua latihan ada di [Kunci Jawaban](#kunci-jawaban), bagian paling bawah halaman ini.
+
 ### Latihan 1 — Possessive Adjectives
 
 Isi bagian yang kosong dengan **my, your, his, her, our,** atau **their**.
@@ -916,14 +923,6 @@ Isi bagian yang kosong dengan **my, your, his, her, our,** atau **their**.
 3. He is Tom. ___ last name is Brown.
 4. We are students. ___ teacher is Mr. Smith.
 5. They are students. ___ names are Ali and John.
-
-#### Jawaban
-
-1. **my**
-2. **her**
-3. **his**
-4. **our**
-5. **their**
 
 ---
 
@@ -937,15 +936,6 @@ Gunakan **am, is,** atau **are**.
 4. She ___ Marie.
 5. We ___ students.
 6. They ___ students.
-
-#### Jawaban
-
-1. **am**
-2. **are**
-3. **is**
-4. **is**
-5. **are**
-6. **are**
 
 ---
 
@@ -968,14 +958,6 @@ Menjadi:
 3. They are students.
 4. You are John.
 5. We are students.
-
-#### Jawaban
-
-1. **Is he Tom?**
-2. **Is she Marie?**
-3. **Are they students?**
-4. **Are you John?**
-5. **Are we students?**
 
 ---
 
@@ -1027,3 +1009,34 @@ Hal utama yang perlu diingat:
 
 ??? tip "💡 TIP" 
      **Target latihan:** Kamu sebaiknya mampu melakukan percakapan sederhana untuk memperkenalkan diri, menanyakan nama orang lain, mengeja nama, dan mengucapkan salam perpisahan.
+
+---
+
+## 🔑 Kunci Jawaban {#kunci-jawaban}
+
+Kerjakan dulu latihannya, lalu ketuk judul di bawah untuk membuka jawabannya.
+
+??? success "Latihan 1 — Possessive Adjectives"
+
+    1. **my**
+    2. **her**
+    3. **his**
+    4. **our**
+    5. **their**
+
+??? success "Latihan 2 — To Be"
+
+    1. **am**
+    2. **are**
+    3. **is**
+    4. **is**
+    5. **are**
+    6. **are**
+
+??? success "Latihan 3 — Membuat Pertanyaan"
+
+    1. **Is he Tom?**
+    2. **Is she Marie?**
+    3. **Are they students?**
+    4. **Are you John?**
+    5. **Are we students?**

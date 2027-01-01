@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" width="640" height="450" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Separuh kanan jam memakai past, separuh kiri memakai to</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="450" rx="12" fill="#ffffff"/>
+<path d="M320 20A110 110 0 0 1 320 240z" fill="#d9f0dc" stroke="#2e7d32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M320 20A110 110 0 0 0 320 240z" fill="#ffe3c2" stroke="#c2620a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="368" y="112" font-size="26" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">past</text>
+<text x="368" y="140" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">lewat</text>
+<text x="272" y="112" font-size="26" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">to</text>
+<text x="272" y="140" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">menuju</text>
+<rect x="286.617" y="25.76" width="66.7664" height="24.48" rx="6" fill="#fff"/>
+<text x="320" y="38" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">o'clock</text>
+<rect x="279.934" y="209.76" width="80.1327" height="24.48" rx="6" fill="#fff"/>
+<text x="320" y="222" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">half past</text>
+<text x="440" y="130" font-size="19" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">quarter past</text>
+<text x="200" y="130" font-size="19" fill="#c2620a" text-anchor="end" dominant-baseline="central" font-weight="600">quarter to</text>
+<ellipse cx="84" cy="318" rx="50" ry="50" fill="#fff" stroke="#3f51b5" stroke-width="3"/>
+<line x1="84" y1="276" x2="84" y2="271" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="105" y1="281.627" x2="107.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="120.373" y1="297" x2="124.703" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="126" y1="318" x2="131" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="120.373" y1="339" x2="124.703" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="105" y1="354.373" x2="107.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="84" y1="360" x2="84" y2="365" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="63" y1="354.373" x2="60.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="47.6269" y1="339" x2="43.2968" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="42" y1="318" x2="37" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="47.6269" y1="297" x2="43.2968" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="63" y1="281.627" x2="60.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="84" y1="318" x2="109" y2="318" stroke="#2b303b" stroke-width="5" stroke-linecap="round"/>
+<line x1="84" y1="318" x2="84" y2="280" stroke="#c2620a" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="84" cy="318" rx="4" ry="4" fill="#2b303b"/>
+<text x="84" y="392" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">3:00</text>
+<text x="84" y="418" font-size="15.5" fill="#2b303b" text-anchor="middle" dominant-baseline="central">three o'clock</text>
+<ellipse cx="241" cy="318" rx="50" ry="50" fill="#fff" stroke="#3f51b5" stroke-width="3"/>
+<line x1="241" y1="276" x2="241" y2="271" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="262" y1="281.627" x2="264.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="277.373" y1="297" x2="281.703" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="283" y1="318" x2="288" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="277.373" y1="339" x2="281.703" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="262" y1="354.373" x2="264.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="241" y1="360" x2="241" y2="365" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="220" y1="354.373" x2="217.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="204.627" y1="339" x2="200.297" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="199" y1="318" x2="194" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="204.627" y1="297" x2="200.297" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="220" y1="281.627" x2="217.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="241" y1="318" x2="256.219" y2="298.166" stroke="#2b303b" stroke-width="5" stroke-linecap="round"/>
+<line x1="241" y1="318" x2="279" y2="318" stroke="#c2620a" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="241" cy="318" rx="4" ry="4" fill="#2b303b"/>
+<text x="241" y="392" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">1:15</text>
+<text x="241" y="418" font-size="15.5" fill="#2b303b" text-anchor="middle" dominant-baseline="central">a quarter past one</text>
+<ellipse cx="398" cy="318" rx="50" ry="50" fill="#fff" stroke="#3f51b5" stroke-width="3"/>
+<line x1="398" y1="276" x2="398" y2="271" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="419" y1="281.627" x2="421.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="434.373" y1="297" x2="438.703" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="440" y1="318" x2="445" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="434.373" y1="339" x2="438.703" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="419" y1="354.373" x2="421.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="398" y1="360" x2="398" y2="365" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="377" y1="354.373" x2="374.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="361.627" y1="339" x2="357.297" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="356" y1="318" x2="351" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="361.627" y1="297" x2="357.297" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="377" y1="281.627" x2="374.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="398" y1="318" x2="373.852" y2="311.53" stroke="#2b303b" stroke-width="5" stroke-linecap="round"/>
+<line x1="398" y1="318" x2="398" y2="356" stroke="#c2620a" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="398" cy="318" rx="4" ry="4" fill="#2b303b"/>
+<text x="398" y="392" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">9:30</text>
+<text x="398" y="418" font-size="15.5" fill="#2b303b" text-anchor="middle" dominant-baseline="central">half past nine</text>
+<ellipse cx="555" cy="318" rx="50" ry="50" fill="#fff" stroke="#3f51b5" stroke-width="3"/>
+<line x1="555" y1="276" x2="555" y2="271" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="576" y1="281.627" x2="578.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="591.373" y1="297" x2="595.703" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="597" y1="318" x2="602" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="591.373" y1="339" x2="595.703" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="576" y1="354.373" x2="578.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="555" y1="360" x2="555" y2="365" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="534" y1="354.373" x2="531.5" y2="358.703" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="518.627" y1="339" x2="514.297" y2="341.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="513" y1="318" x2="508" y2="318" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="518.627" y1="297" x2="514.297" y2="294.5" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="534" y1="281.627" x2="531.5" y2="277.297" stroke="#5b6270" stroke-width="2" stroke-linecap="round"/>
+<line x1="555" y1="318" x2="551.737" y2="293.214" stroke="#2b303b" stroke-width="5" stroke-linecap="round"/>
+<line x1="555" y1="318" x2="517" y2="318" stroke="#c2620a" stroke-width="3.5" stroke-linecap="round"/>
+<ellipse cx="555" cy="318" rx="4" ry="4" fill="#2b303b"/>
+<text x="555" y="392" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">11:45</text>
+<text x="555" y="418" font-size="15.5" fill="#2b303b" text-anchor="middle" dominant-baseline="central">a quarter to twelve</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Object kalimat active menjadi subject kalimat passive</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="290" rx="12" fill="#ffffff"/>
+<text x="20" y="26" font-size="18" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">active</text>
+<rect x="20" y="42" width="160" height="54" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="100.0" y="69" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Shakespeare</text>
+<rect x="190" y="42" width="110" height="54" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="245.0" y="69" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">wrote</text>
+<rect x="310" y="42" width="120" height="54" rx="8" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="370.0" y="69" font-size="20" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Hamlet.</text>
+<rect x="20" y="186" width="120" height="54" rx="8" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="80.0" y="213" font-size="20" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Hamlet</text>
+<rect x="150" y="186" width="160" height="54" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="230.0" y="213" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">was written</text>
+<rect x="320" y="186" width="200" height="54" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="420.0" y="213" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">by Shakespeare.</text>
+<text x="20" y="262" font-size="18" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">passive: was + written (verb 3)</text>
+<line x1="360" y1="98" x2="90" y2="184" stroke="#2e7d32" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<line x1="100" y1="98" x2="390" y2="184" stroke="#3f51b5" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<text x="440" y="58" font-size="16" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">pelaku = biru</text>
+<text x="440" y="82" font-size="16" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">yang dikenai = hijau</text>
+</svg>

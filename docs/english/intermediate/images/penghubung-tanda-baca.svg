@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Tanda baca untuk but, however, dan although</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="270" rx="12" fill="#ffffff"/>
+<rect x="12" y="14" width="200" height="52" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="112.0" y="40" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">He was ill</text>
+<rect x="220" y="14" width="200" height="52" rx="8" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="320.0" y="40" font-size="22" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">, but</text>
+<rect x="428" y="14" width="200" height="52" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="528.0" y="40" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">he worked.</text>
+<text x="320" y="80" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">satu kalimat, koma sebelum but</text>
+<rect x="12" y="98" width="200" height="52" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="112.0" y="124" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">He was ill</text>
+<rect x="220" y="98" width="200" height="52" rx="8" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="320.0" y="124" font-size="22" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">. However,</text>
+<rect x="428" y="98" width="200" height="52" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="528.0" y="124" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">he worked.</text>
+<text x="320" y="164" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">dua kalimat, titik sebelum dan koma sesudah however</text>
+<rect x="12" y="182" width="200" height="52" rx="8" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="112.0" y="208" font-size="22" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Although</text>
+<rect x="220" y="182" width="200" height="52" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="320.0" y="208" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">he was ill,</text>
+<rect x="428" y="182" width="200" height="52" rx="8" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="528.0" y="208" font-size="22" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">he worked.</text>
+<text x="320" y="248" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">satu kalimat, koma setelah clause pertama</text>
+</svg>

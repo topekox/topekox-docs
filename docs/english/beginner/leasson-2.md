@@ -596,6 +596,8 @@ Perbedaannya ditentukan oleh:
 
 ## 16. This, That, These, Those
 
+![This dan these untuk benda dekat, that dan those untuk benda jauh](images/this-that-these-those.svg)
+
 |              | Near / Dekat | Far / Jauh |
 | ------------ | ------------ | ---------- |
 | **Singular** | **This**     | **That**   |
@@ -1022,6 +1024,8 @@ Jawaban:
 
 ## 26. Latihan
 
+> 🔑 Jawaban semua latihan ada di [Kunci Jawaban](#kunci-jawaban), bagian paling bawah halaman ini.
+
 ### Latihan 1 — Greetings
 
 Lengkapi percakapan berikut.
@@ -1033,12 +1037,6 @@ Lengkapi percakapan berikut.
 **A:** And you?
 
 **B:** I'm fine, ___.
-
-#### Jawaban
-
-* are
-* thanks
-* too
 
 ---
 
@@ -1056,18 +1054,6 @@ Tuliskan angka berikut dalam bahasa Inggris:
 8. 99 = __________
 9. 100 = __________
 
-#### Jawaban
-
-1. **thirteen**
-2. **twenty**
-3. **twenty-five**
-4. **thirty**
-5. **forty**
-6. **fifty-seven**
-7. **eighty**
-8. **ninety-nine**
-9. **one hundred**
-
 ---
 
 ## 27. Latihan 3 — Age
@@ -1078,13 +1064,6 @@ Lengkapi kalimat berikut dengan **am, is,** atau **are**.
 2. He ___ 32 years old.
 3. She ___ 40 years old.
 4. They ___ 80 years old.
-
-#### Jawaban
-
-1. **am**
-2. **is**
-3. **is**
-4. **are**
 
 ---
 
@@ -1103,13 +1082,6 @@ Pilih kata yang tepat.
 
 4. ___ are my books.
    *(beberapa benda dan jauh)*
-
-#### Jawaban
-
-1. **This**
-2. **That**
-3. **These**
-4. **Those**
 
 ---
 
@@ -1132,12 +1104,6 @@ Buat pertanyaan berdasarkan jawaban berikut.
 1. I have three books.
 2. I have five notebooks.
 3. I have one eraser.
-
-### Jawaban
-
-1. **How many books do you have?**
-2. **How many notebooks do you have?**
-3. **How many erasers do you have?**
 
 ---
 
@@ -1201,3 +1167,47 @@ Hal utama yang perlu diingat:
 14. **I have two pens.** → contoh jawaban untuk menyatakan jumlah.
 
 > 💡 **Target latihan:** Kamu sebaiknya mampu melakukan percakapan sederhana untuk menanyakan kabar, menyebutkan angka, nomor telepon, usia, benda di sekitar, serta jumlah benda yang dimiliki.
+
+---
+
+## 🔑 Kunci Jawaban {#kunci-jawaban}
+
+Kerjakan dulu latihannya, lalu ketuk judul di bawah untuk membuka jawabannya.
+
+??? success "Latihan 1 — Greetings"
+
+    * are
+    * thanks
+    * too
+
+??? success "Latihan 2 — Numbers"
+
+    1. **thirteen**
+    2. **twenty**
+    3. **twenty-five**
+    4. **thirty**
+    5. **forty**
+    6. **fifty-seven**
+    7. **eighty**
+    8. **ninety-nine**
+    9. **one hundred**
+
+??? success "Latihan 3 — Age"
+
+    1. **am**
+    2. **is**
+    3. **is**
+    4. **are**
+
+??? success "Latihan 4 — This, That, These, Those"
+
+    1. **This**
+    2. **That**
+    3. **These**
+    4. **Those**
+
+??? success "Latihan 5 — How Many?"
+
+    1. **How many books do you have?**
+    2. **How many notebooks do you have?**
+    3. **How many erasers do you have?**

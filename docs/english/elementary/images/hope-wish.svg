@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Hope untuk hal yang mungkin, wish untuk hal yang tidak nyata</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="290" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="266" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<g transform="translate(123 30) scale(3.33333)" fill="#2e7d32"><path d="M10 2h4a2 2 0 0 1 2 2v2h4a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8c0-1.11.89-2 2-2h4V4c0-1.11.89-2 2-2m4 4V4h-4v2z"/></g>
+<text x="163" y="136" font-size="28" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">hope</text>
+<text x="163" y="166" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central">mungkin terjadi</text>
+<text x="163" y="212" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I hope I find a good job.</text>
+<text x="163" y="246" font-size="16" fill="#2e7d32" text-anchor="middle" dominant-baseline="central">verb present</text>
+<rect x="326" y="12" width="302" height="266" rx="12" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<g transform="translate(437 30) scale(3.33333)" fill="#7b3fa0"><path d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.62L12 2 9.19 8.62 2 9.24l5.45 4.73L5.82 21z"/></g>
+<text x="477" y="136" font-size="28" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">wish</text>
+<text x="477" y="166" font-size="17" fill="#2b303b" text-anchor="middle" dominant-baseline="central">tidak nyata / sulit</text>
+<text x="477" y="212" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">I wish I could fly.</text>
+<text x="477" y="246" font-size="16" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central">verb lampau, could, were</text>
+</svg>

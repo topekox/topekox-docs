@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Pesawat lepas landas dan mendarat di landasan pacu</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="290" rx="12" fill="#ffffff"/>
+<rect x="0" y="0" width="640" height="290" rx="12" fill="#eaf4fd"/>
+<rect x="0" y="196" width="640" height="34" rx="0" fill="#70757f"/>
+<line x1="20" y1="213" x2="620" y2="213" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-dasharray="22 16"/>
+<g transform="translate(95 55) scale(4.58333)" fill="#3f51b5"><path d="M2.5 19h19v2h-19zm19.57-9.36c-.21-.8-1.04-1.28-1.84-1.06L14.92 10 8 3.57l-1.91.51 4.14 7.17-4.97 1.33-1.97-1.54-1.45.39 1.82 3.16.77 1.33 1.6-.42 5.31-1.43 4.35-1.16L21 11.5c.81-.24 1.28-1.06 1.07-1.86"/></g>
+<g transform="translate(435 55) scale(4.58333)" fill="#c2620a"><path d="M2.5 19h19v2h-19zm7.18-5.73 4.35 1.16 5.31 1.42c.8.21 1.62-.26 1.84-1.06.21-.79-.26-1.62-1.06-1.84l-5.31-1.42-2.76-9.03-1.93-.5v8.28L5.15 8.95l-.93-2.32-1.45-.39v5.17l1.6.43z"/></g>
+<text x="150" y="28" font-size="23" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">take off</text>
+<text x="150" y="52" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">lepas landas</text>
+<text x="490" y="28" font-size="23" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">land</text>
+<text x="490" y="52" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">mendarat</text>
+<text x="320" y="252" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">runway</text>
+<text x="320" y="274" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">landasan pacu</text>
+</svg>

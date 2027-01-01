@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>By adalah batas akhir, until berlangsung terus</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="250" rx="12" fill="#ffffff"/>
+<text x="20" y="56" font-size="26" fill="#c2620a" text-anchor="start" dominant-baseline="central" font-weight="600">by</text>
+<text x="330" y="28" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">Be home by six.</text>
+<line x1="120" y1="62" x2="620" y2="62" stroke="#5b6270" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="200" cy="62" rx="7" ry="7" fill="#c2620a"/>
+<ellipse cx="290" cy="62" rx="7" ry="7" fill="#c2620a"/>
+<ellipse cx="380" cy="62" rx="7" ry="7" fill="#c2620a"/>
+<ellipse cx="470" cy="62" rx="7" ry="7" fill="#c2620a"/>
+<line x1="530" y1="44" x2="530" y2="80" stroke="#5b6270" stroke-width="4" stroke-linecap="round"/>
+<text x="560" y="44" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">6:00</text>
+<text x="330" y="96" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">kapan saja sebelum atau pada pukul enam</text>
+<text x="20" y="172" font-size="26" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">until</text>
+<text x="330" y="144" font-size="20" fill="#2b303b" text-anchor="middle" dominant-baseline="central" font-weight="600">Play until six.</text>
+<line x1="120" y1="178" x2="620" y2="178" stroke="#5b6270" stroke-width="3" stroke-linecap="round"/>
+<rect x="160" y="169" width="370" height="18" rx="9" fill="#3f51b5"/>
+<line x1="530" y1="160" x2="530" y2="196" stroke="#5b6270" stroke-width="4" stroke-linecap="round"/>
+<text x="560" y="160" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">6:00</text>
+<text x="330" y="212" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">terus-menerus sampai pukul enam</text>
+</svg>

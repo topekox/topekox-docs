@@ -478,6 +478,8 @@ Contoh:
 
 ## 13. Hair — Rambut
 
+![Jenis rambut dan ciri wajah: straight, curly, long, short, bald, mustache, beard](images/rambut.svg)
+
 Untuk mendeskripsikan rambut, kita dapat menggunakan beberapa kategori:
 
 * Panjang rambut.
@@ -826,6 +828,8 @@ Pertanyaan ini digunakan untuk meminta **deskripsi kepribadian**, bukan penampil
 
 ## 25. What Does He/She Look Like? vs What Is He/She Like?
 
+![Look like menanyakan penampilan, be like menanyakan sifat](images/look-like-be-like.svg)
+
 Ini adalah perbedaan yang sangat penting.
 
 | Pertanyaan                   | Yang Ditanyakan  | Contoh Jawaban           |
@@ -1104,6 +1108,8 @@ Contoh:
 
 ## 30. Latihan
 
+> 🔑 Jawaban semua latihan ada di [Kunci Jawaban](#kunci-jawaban), bagian paling bawah halaman ini.
+
 ### Latihan 1 — Pilih Adjective yang Tepat
 
 Pilih kata yang sesuai.
@@ -1118,14 +1124,6 @@ Pilihan:
 
 **short — funny — shy — polite — curly**
 
-### Jawaban
-
-1. **short**
-2. **funny**
-3. **shy**
-4. **polite**
-5. **curly**
-
 ---
 
 ## 31. Latihan 2 — Lengkapi dengan To Be
@@ -1138,14 +1136,6 @@ Gunakan **am, is,** atau **are**.
 4. They ___ smart.
 5. We ___ young.
 
-### Jawaban
-
-1. **am**
-2. **is**
-3. **is**
-4. **are**
-5. **are**
-
 ---
 
 ## 32. Latihan 3 — Buat Kalimat Negatif
@@ -1156,13 +1146,6 @@ Ubahlah kalimat berikut menjadi negatif.
 2. He is handsome.
 3. She is shy.
 4. They are smart.
-
-### Jawaban
-
-1. **I am not tall.**
-2. **He is not handsome.**
-3. **She is not shy.**
-4. **They are not smart.**
 
 ---
 
@@ -1175,13 +1158,6 @@ Ubahlah kalimat berikut menjadi pertanyaan **Yes/No**.
 3. They are smart.
 4. I am funny.
 
-### Jawaban
-
-1. **Is he tall?**
-2. **Is she beautiful?**
-3. **Are they smart?**
-4. **Am I funny?**
-
 ---
 
 ## 34. Latihan 5 — Look Like atau Be Like?
@@ -1190,24 +1166,18 @@ Pilih pertanyaan yang tepat.
 
 1. Untuk menanyakan tinggi dan warna rambut seseorang:
 
-   * **What does she look like?**
+   * What does she look like?
    * What is she like?
 
 2. Untuk menanyakan apakah seseorang baik dan pintar:
 
    * What does he look like?
-   * **What is he like?**
+   * What is he like?
 
 3. Untuk menanyakan penampilan fisik seseorang:
 
-   * **What does he look like?**
+   * What does he look like?
    * What is he like?
-
-### Jawaban
-
-1. **What does she look like?**
-2. **What is he like?**
-3. **What does he look like?**
 
 ---
 
@@ -1295,3 +1265,45 @@ Hal utama yang perlu diingat:
 10. **Have/has** dapat digunakan untuk mendeskripsikan rambut dan mata.
 
 > 💡 **Target latihan:** Kamu sebaiknya mampu mendeskripsikan seseorang secara sederhana, mulai dari tinggi badan, bentuk tubuh, rambut, mata, hingga kepribadiannya.
+
+---
+
+## 🔑 Kunci Jawaban {#kunci-jawaban}
+
+Kerjakan dulu latihannya, lalu ketuk judul di bawah untuk membuka jawabannya.
+
+??? success "Latihan 1 — Pilih Adjective yang Tepat"
+
+    1. **short**
+    2. **funny**
+    3. **shy**
+    4. **polite**
+    5. **curly**
+
+??? success "Latihan 2 — Lengkapi dengan To Be"
+
+    1. **am**
+    2. **is**
+    3. **is**
+    4. **are**
+    5. **are**
+
+??? success "Latihan 3 — Buat Kalimat Negatif"
+
+    1. **I am not tall.**
+    2. **He is not handsome.**
+    3. **She is not shy.**
+    4. **They are not smart.**
+
+??? success "Latihan 4 — Buat Pertanyaan"
+
+    1. **Is he tall?**
+    2. **Is she beautiful?**
+    3. **Are they smart?**
+    4. **Am I funny?**
+
+??? success "Latihan 5 — Look Like atau Be Like?"
+
+    1. **What does she look like?**
+    2. **What is he like?**
+    3. **What does he look like?**

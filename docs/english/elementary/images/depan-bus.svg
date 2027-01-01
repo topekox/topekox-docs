@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>In front of berada di luar, in the front of berada di dalam</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="300" rx="12" fill="#ffffff"/>
+<rect x="12" y="12" width="302" height="276" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<line x1="28" y1="200" x2="298" y2="200" stroke="#5b6270" stroke-width="3" stroke-linecap="round"/>
+<rect x="36" y="90" width="170" height="92" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<ellipse cx="74" cy="186" rx="15" ry="15" fill="#5b6270"/>
+<ellipse cx="168" cy="186" rx="15" ry="15" fill="#5b6270"/>
+<rect x="48" y="104" width="42" height="36" rx="4" fill="#fff" stroke="#3f51b5" stroke-width="1.5"/>
+<rect x="98" y="104" width="42" height="36" rx="4" fill="#fff" stroke="#3f51b5" stroke-width="1.5"/>
+<rect x="148" y="104" width="42" height="36" rx="4" fill="#fff" stroke="#3f51b5" stroke-width="1.5"/>
+<g transform="translate(202 108) scale(3.83333)" fill="#c2620a"><path d="M12 2a2 2 0 0 1 2 2 2 2 0 0 1-2 2 2 2 0 0 1-2-2 2 2 0 0 1 2-2m-1.5 5h3a2 2 0 0 1 2 2v5.5H14V22h-4v-7.5H8.5V9a2 2 0 0 1 2-2"/></g>
+<text x="163" y="232" font-size="20" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">in front of the bus</text>
+<text x="163" y="260" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di depan bus (di luar)</text>
+<rect x="326" y="12" width="302" height="276" rx="12" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<line x1="342" y1="200" x2="612" y2="200" stroke="#5b6270" stroke-width="3" stroke-linecap="round"/>
+<rect x="350" y="90" width="170" height="92" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<ellipse cx="388" cy="186" rx="15" ry="15" fill="#5b6270"/>
+<ellipse cx="482" cy="186" rx="15" ry="15" fill="#5b6270"/>
+<rect x="362" y="104" width="42" height="36" rx="4" fill="#fff" stroke="#3f51b5" stroke-width="1.5"/>
+<rect x="412" y="104" width="42" height="36" rx="4" fill="#fff" stroke="#3f51b5" stroke-width="1.5"/>
+<rect x="462" y="104" width="42" height="36" rx="4" fill="#fff" stroke="#3f51b5" stroke-width="1.5"/>
+<ellipse cx="483" cy="118" rx="8" ry="8" fill="#3f51b5"/>
+<path d="M470 140q0 -14 13 -14q13 0 13 14z" fill="#3f51b5" />
+<text x="477" y="232" font-size="20" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">in the front of the bus</text>
+<text x="477" y="260" font-size="16" fill="#2b303b" text-anchor="middle" dominant-baseline="central">di bagian depan (di dalam)</text>
+</svg>

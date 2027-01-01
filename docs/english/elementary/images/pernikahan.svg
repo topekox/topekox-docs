@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Tahap pernikahan: proposal, engagement, wedding, reception, honeymoon</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="210" rx="12" fill="#ffffff"/>
+<rect x="8" y="20" width="116" height="170" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<g transform="translate(34 48) scale(2.66667)" fill="#3f51b5"><path d="M20 17q.86 0 1.45.6t.58 1.4L14 22l-7-2v-9h1.95l7.27 2.69q.78.31.78 1.12 0 .47-.34.82t-.86.37H13l-1.75-.67-.33.94L13 17zM16 3.23Q17.06 2 18.7 2q1.36 0 2.3 1t1 2.3q0 1.03-1 2.46t-1.97 2.39T16 13q-2.08-1.89-3.06-2.85t-1.97-2.39T10 5.3q0-1.36.97-2.3t2.34-1q1.6 0 2.69 1.23M.984 11H5v11H.984z"/></g>
+<text x="66" y="138" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">propose</text>
+<text x="66" y="164" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">melamar</text>
+<line x1="124" y1="80" x2="134" y2="80" stroke="#5b6270" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="134" y="20" width="116" height="170" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<g transform="translate(160 48) scale(2.66667)" fill="#c2620a"><path d="M12 10 8 4.4 9.6 2h4.8L16 4.4zm3.5-3.2-1.2 1.7c2.2.9 3.7 3 3.7 5.5a6 6 0 0 1-6 6 6 6 0 0 1-6-6c0-2.5 1.5-4.6 3.7-5.5L8.5 6.8C5.8 8.1 4 10.8 4 14a8 8 0 0 0 8 8 8 8 0 0 0 8-8c0-3.2-1.8-5.9-4.5-7.2"/></g>
+<text x="192" y="138" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">get engaged</text>
+<text x="192" y="164" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">bertunangan</text>
+<line x1="250" y1="80" x2="260" y2="80" stroke="#5b6270" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="260" y="20" width="116" height="170" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<g transform="translate(286 48) scale(2.66667)" fill="#7b3fa0"><path d="M18 12.22V9l-5-2.5V5h2V3h-2V1h-2v2H9v2h2v1.5L6 9v3.22L2 14v8h8v-3c0-1.1.9-2 2-2s2 .9 2 2v3h8v-8zm-6 1.28c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5"/></g>
+<text x="318" y="138" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">ceremony</text>
+<text x="318" y="164" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">upacara</text>
+<line x1="376" y1="80" x2="386" y2="80" stroke="#5b6270" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="386" y="20" width="116" height="170" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<g transform="translate(412 48) scale(2.66667)" fill="#2e7d32"><path d="m14.53 1.45-1.08 1.08 1.6 1.6q.33.375.33.87c0 .495-.11.64-.33.86L11.5 9.47l1 1.08 3.63-3.61c.53-.59.79-1.24.79-1.94s-.26-1.36-.79-1.95zm-3.98 2.02L9.47 4.55l.61.56c.22.22.33.52.33.89s-.11.67-.33.89l-.61.56 1.08 1.08.56-.61c.53-.59.8-1.23.8-1.92 0-.72-.27-1.37-.8-1.97zM21 5.06c-.69 0-1.33.27-1.92.8l-5.63 5.64 1.08 1 5.58-5.56c.25-.25.55-.38.89-.38s.64.13.89.38l.61.61 1.03-1.08-.56-.61c-.59-.53-1.25-.8-1.97-.8M7 8 2 22l14-5zm12 3.06c-.7 0-1.34.27-1.94.8l-1.59 1.59 1.08 1.08 1.59-1.59c.25-.25.53-.38.86-.38s.63.13.88.38l1.62 1.59 1.05-1.03-1.6-1.64c-.59-.53-1.25-.8-1.95-.8"/></g>
+<text x="444" y="138" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">reception</text>
+<text x="444" y="164" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">resepsi</text>
+<line x1="502" y1="80" x2="512" y2="80" stroke="#5b6270" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="512" y="20" width="116" height="170" rx="10" fill="#f7f8fb" stroke="#d5d9e2" stroke-width="1.5"/>
+<g transform="translate(538 48) scale(2.66667)" fill="#c2620a"><path d="M12 9c1.59 7.61-2 13-2 13h3c1.88-5.8 1-9.91.5-12m2.16-2.84c.17.21.34.43.47.66a7.1 7.1 0 0 1-.63 8.44 7.11 7.11 0 0 0-.55-6.49c-.08-.13-.17-.24-.25-.36a7.1 7.1 0 0 0-2.16-1.98 7.13 7.13 0 0 0-4.96 6.79c0 .74.11 1.45.31 2.11a7.07 7.07 0 0 1-1.33-4.14c0-2.35 1.14-4.43 2.89-5.73C8 6.35 6.46 6.67 5.12 7.5q-.93.615-1.62 1.41C4.05 7.58 5 6.39 6.3 5.57c1.5-.94 3.2-1.25 4.84-1.01C10.73 4 10.23 3.47 9.63 3c-.58-.42-1.21-.76-1.87-1 1.44.04 2.88.5 4.11 1.43.63.47 1.13 1.04 1.53 1.64.1 0 .19-.01.29-.01 3.2 0 5.91 2.11 6.81 5.02a7.07 7.07 0 0 0-4.84-2.92"/></g>
+<text x="570" y="138" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">honeymoon</text>
+<text x="570" y="164" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">bulan madu</text>
+</svg>
