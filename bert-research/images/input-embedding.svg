@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 350" width="840" height="350" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Input BERT</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="840" height="350" rx="12" fill="#ffffff"/>
+<text x="16" y="42.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">Token</text>
+<text x="16" y="110.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">+ Segmen</text>
+<text x="16" y="178.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">+ Posisi</text>
+<text x="16" y="250.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">= Input</text>
+<rect x="112" y="24" width="94" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="159.0" y="42.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">[CLS]</text>
+<text x="159" y="76.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="112" y="92" width="94" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="159.0" y="110.0" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">A</text>
+<text x="159" y="144.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="112" y="160" width="94" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="159.0" y="178.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">0</text>
+<line x1="159" y1="196" x2="159" y2="228" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="112" y="232" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="159.0" y="250.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<line x1="159" y1="268" x2="159" y2="292" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="214" y="24" width="94" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="261.0" y="42.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air</text>
+<text x="261" y="76.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="214" y="92" width="94" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="261.0" y="110.0" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">A</text>
+<text x="261" y="144.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="214" y="160" width="94" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="261.0" y="178.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">1</text>
+<line x1="261" y1="196" x2="261" y2="228" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="214" y="232" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="261.0" y="250.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<line x1="261" y1="268" x2="261" y2="292" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="316" y="24" width="94" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="363.0" y="42.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">naik</text>
+<text x="363" y="76.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="316" y="92" width="94" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="363.0" y="110.0" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">A</text>
+<text x="363" y="144.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="316" y="160" width="94" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="363.0" y="178.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">2</text>
+<line x1="363" y1="196" x2="363" y2="228" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="316" y="232" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="363.0" y="250.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<line x1="363" y1="268" x2="363" y2="292" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="418" y="24" width="94" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="465.0" y="42.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">[SEP]</text>
+<text x="465" y="76.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="418" y="92" width="94" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="465.0" y="110.0" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">A</text>
+<text x="465" y="144.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="418" y="160" width="94" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="465.0" y="178.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">3</text>
+<line x1="465" y1="196" x2="465" y2="228" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="418" y="232" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="465.0" y="250.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<line x1="465" y1="268" x2="465" y2="292" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="520" y="24" width="94" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="567.0" y="42.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">kami</text>
+<text x="567" y="76.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="520" y="92" width="94" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="567.0" y="110.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">B</text>
+<text x="567" y="144.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="520" y="160" width="94" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="567.0" y="178.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">4</text>
+<line x1="567" y1="196" x2="567" y2="228" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="520" y="232" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="567.0" y="250.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<line x1="567" y1="268" x2="567" y2="292" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="622" y="24" width="94" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="669.0" y="42.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">mengungsi</text>
+<text x="669" y="76.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="622" y="92" width="94" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="669.0" y="110.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">B</text>
+<text x="669" y="144.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="622" y="160" width="94" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="669.0" y="178.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">5</text>
+<line x1="669" y1="196" x2="669" y2="228" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="622" y="232" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="669.0" y="250.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<line x1="669" y1="268" x2="669" y2="292" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="724" y="24" width="94" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="771.0" y="42.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">[SEP]</text>
+<text x="771" y="76.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="724" y="92" width="94" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="771.0" y="110.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">B</text>
+<text x="771" y="144.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central">+</text>
+<rect x="724" y="160" width="94" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="771.0" y="178.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">6</text>
+<line x1="771" y1="196" x2="771" y2="228" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="724" y="232" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="771.0" y="250.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<line x1="771" y1="268" x2="771" y2="292" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="112" y="296" width="706" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="465.0" y="314.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Encoder 1</text>
+</svg>

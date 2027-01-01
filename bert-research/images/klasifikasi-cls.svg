@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Klasifikasi memakai vektor CLS</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="760" height="430" rx="12" fill="#ffffff"/>
+<rect x="90" y="370" width="100" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="140.0" y="388.0" font-size="16" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">[CLS]</text>
+<line x1="140" y1="370" x2="140" y2="336" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="140" y1="206" x2="140" y2="176" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="90" y="138" width="100" height="34" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="140.0" y="155.0" font-size="14" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">vektor akhir</text>
+<rect x="210" y="370" width="100" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="260.0" y="388.0" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">tolong</text>
+<line x1="260" y1="370" x2="260" y2="336" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="260" y1="206" x2="260" y2="176" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="210" y="138" width="100" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="260.0" y="155.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">vektor akhir</text>
+<rect x="330" y="370" width="100" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="380.0" y="388.0" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air</text>
+<line x1="380" y1="370" x2="380" y2="336" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="380" y1="206" x2="380" y2="176" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="330" y="138" width="100" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="380.0" y="155.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">vektor akhir</text>
+<rect x="450" y="370" width="100" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="500.0" y="388.0" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">naik</text>
+<line x1="500" y1="370" x2="500" y2="336" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="500" y1="206" x2="500" y2="176" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="450" y="138" width="100" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="500.0" y="155.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">vektor akhir</text>
+<rect x="570" y="370" width="100" height="36" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="620.0" y="388.0" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">[SEP]</text>
+<line x1="620" y1="370" x2="620" y2="336" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="620" y1="206" x2="620" y2="176" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="570" y="138" width="100" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="620.0" y="155.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">vektor akhir</text>
+<rect x="70" y="296" width="620" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="380.0" y="314.0" font-size="16" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">Encoder 1</text>
+<text x="380" y="271.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">⋮   encoder 2 sampai 11   ⋮</text>
+<rect x="70" y="210" width="620" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="380.0" y="228.0" font-size="16" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">Encoder 12</text>
+<line x1="140" y1="138" x2="140" y2="96" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="60" y="54" width="160" height="38" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="140.0" y="73.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">Layer klasifikasi</text>
+<line x1="220" y1="73" x2="276" y2="73" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<text x="286" y="73.0" font-size="16" fill="#22783c" text-anchor="start" dominant-baseline="central" font-weight="600">Emergency / Non-Emergency</text>
+<text x="450" y="112.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">tidak dipakai untuk klasifikasi</text>
+</svg>

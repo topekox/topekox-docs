@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Multi-head attention BERT-base</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="800" height="300" rx="12" fill="#ffffff"/>
+<rect x="20" y="110" width="90" height="60" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="65.0" y="130.7" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">vektor</text>
+<text x="65.0" y="149.3" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">768</text>
+<line x1="110" y1="140" x2="186" y2="44" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="190" y="24" width="110" height="40" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="245.0" y="44.0" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">Head 1</text>
+<line x1="300" y1="44" x2="336" y2="44" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="340" y="24" width="60" height="40" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="370.0" y="44.0" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central">64</text>
+<line x1="400" y1="44" x2="456" y2="140" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="110" y1="140" x2="186" y2="108" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="190" y="88" width="110" height="40" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="245.0" y="108.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">Head 2</text>
+<line x1="300" y1="108" x2="336" y2="108" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="340" y="88" width="60" height="40" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="370.0" y="108.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central">64</text>
+<line x1="400" y1="108" x2="456" y2="140" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<text x="270" y="172.0" font-size="22" fill="#5b6270" text-anchor="middle" dominant-baseline="central">⋮</text>
+<line x1="110" y1="140" x2="186" y2="236" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="190" y="216" width="110" height="40" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="245.0" y="236.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">Head 12</text>
+<line x1="300" y1="236" x2="336" y2="236" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="340" y="216" width="60" height="40" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="370.0" y="236.0" font-size="15" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central">64</text>
+<line x1="400" y1="236" x2="456" y2="140" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="460" y="68" width="80" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="500.0" y="86.0" font-size="14" fill="#c2620a" text-anchor="middle" dominant-baseline="central">64</text>
+<rect x="460" y="104" width="80" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="500.0" y="122.0" font-size="14" fill="#22783c" text-anchor="middle" dominant-baseline="central">64</text>
+<rect x="460" y="140" width="80" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="500.0" y="158.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">…</text>
+<rect x="460" y="176" width="80" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="500.0" y="194.0" font-size="14" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central">64</text>
+<text x="500" y="234.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">digabung: 768</text>
+<line x1="540" y1="140" x2="576" y2="140" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="580" y="105" width="90" height="70" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="625.0" y="130.7" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Wᴼ</text>
+<text x="625.0" y="149.3" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">768×768</text>
+<line x1="670" y1="140" x2="696" y2="140" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="700" y="110" width="80" height="60" rx="6" fill="#fbd5d5" stroke="#b3261e" stroke-width="1.5"/>
+<text x="740.0" y="130.7" font-size="15" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">hasil</text>
+<text x="740.0" y="149.3" font-size="15" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">768</text>
+<text x="400" y="280.0" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">12 × 64 = 768</text>
+</svg>

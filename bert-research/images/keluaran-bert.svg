@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" width="820" height="330" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Keluaran BERT untuk berbagai tugas</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="820" height="330" rx="12" fill="#ffffff"/>
+<rect x="20" y="276" width="80" height="34" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="60.0" y="293.0" font-size="14" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">[CLS]</text>
+<line x1="60" y1="276" x2="60" y2="244" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="60" y1="204" x2="60" y2="174" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="20" y="136" width="80" height="34" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="60.0" y="153.0" font-size="14" fill="#c2620a" text-anchor="middle" dominant-baseline="central">768</text>
+<rect x="108" y="276" width="80" height="34" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="148.0" y="293.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">longsor</text>
+<line x1="148" y1="276" x2="148" y2="244" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="148" y1="204" x2="148" y2="174" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="108" y="136" width="80" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="148.0" y="153.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<rect x="196" y="276" width="80" height="34" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="236.0" y="293.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">di</text>
+<line x1="236" y1="276" x2="236" y2="244" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="236" y1="204" x2="236" y2="174" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="196" y="136" width="80" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="236.0" y="153.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<rect x="284" y="276" width="80" height="34" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="324.0" y="293.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">desa</text>
+<line x1="324" y1="276" x2="324" y2="244" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="324" y1="204" x2="324" y2="174" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="284" y="136" width="80" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="324.0" y="153.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<rect x="372" y="276" width="80" height="34" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="412.0" y="293.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">[SEP]</text>
+<line x1="412" y1="276" x2="412" y2="244" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="412" y1="204" x2="412" y2="174" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="372" y="136" width="80" height="34" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="412.0" y="153.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">768</text>
+<rect x="20" y="204" width="432" height="38" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="236.0" y="223.0" font-size="16" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">BERT (encoder yang sama)</text>
+<text x="236" y="112.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">satu vektor untuk setiap token</text>
+<line x1="456" y1="153" x2="516" y2="52" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="520" y="24" width="280" height="56" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="660.0" y="42.7" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">Klasifikasi</text>
+<text x="660.0" y="61.3" font-size="15" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">vektor [CLS]</text>
+<line x1="456" y1="153" x2="516" y2="126" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="520" y="98" width="280" height="56" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="660.0" y="116.7" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">NER</text>
+<text x="660.0" y="135.3" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">setiap token</text>
+<line x1="456" y1="153" x2="516" y2="200" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="520" y="172" width="280" height="56" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="660.0" y="190.7" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">Tanya jawab</text>
+<text x="660.0" y="209.3" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">skor awal dan akhir</text>
+<line x1="456" y1="153" x2="516" y2="274" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="520" y="246" width="280" height="56" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="660.0" y="264.7" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central" font-weight="600">Kemiripan kalimat</text>
+<text x="660.0" y="283.3" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central" font-weight="600">rata-rata token asli</text>
+</svg>
