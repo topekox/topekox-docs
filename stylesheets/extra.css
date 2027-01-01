@@ -149,3 +149,8 @@ input {
   color: var(--md-default-fg-color);
   border-color: var(--md-default-fg-color--light);
 }
+
+/* Hidden screen-reader math can be wider than the formula and overflow on mobile. */
+.md-typeset mjx-assistive-mml {
+  max-width: 100%;
+}
