@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 370" width="820" height="370" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Data lake dan data warehouse</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="820" height="370" rx="12" fill="#ffffff"/>
+<rect x="16" y="16" width="330" height="338" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="181" y="42" font-size="19" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Data lake</text>
+<text x="181" y="68" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">mentah, semua format</text>
+<rect x="36" y="96" width="90" height="86" rx="10" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(63.0 110.0) scale(1.5)" fill="#4a5160" d="M5 3h2v2H5v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5h2v2H5c-1.07-.27-2-.9-2-2v-4a2 2 0 0 0-2-2H0v-2h1a2 2 0 0 0 2-2V5a2 2 0 0 1 2-2m14 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3zm-7 12a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m-4 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m8 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1"/>
+<text x="81.0" y="161.0" font-size="14" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">JSON</text>
+<rect x="136" y="96" width="90" height="86" rx="10" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(163.0 110.0) scale(1.5)" fill="#4a5160" d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8zm1 14-2 4h-3l2-4H9v-5h6zm-2-7V3.5L18.5 9z"/>
+<text x="181.0" y="161.0" font-size="14" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">CSV</text>
+<rect x="236" y="96" width="90" height="86" rx="10" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(263.0 110.0) scale(1.5)" fill="#4a5160" d="m8.5 13.5 2.5 3 3.5-4.5 4.5 6H5m16 1V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2"/>
+<text x="281.0" y="161.0" font-size="14" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">Foto</text>
+<rect x="36" y="196" width="90" height="86" rx="10" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(63.0 210.0) scale(1.5)" fill="#4a5160" d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11z"/>
+<text x="81.0" y="261.0" font-size="14" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">Video</text>
+<rect x="136" y="196" width="90" height="86" rx="10" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(163.0 210.0) scale(1.5)" fill="#4a5160" d="m20 8-8 5-8-5V6l8 5 8-5m0-2H4c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2"/>
+<text x="181.0" y="261.0" font-size="14" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">Email</text>
+<rect x="236" y="196" width="90" height="86" rx="10" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(263.0 210.0) scale(1.5)" fill="#4a5160" d="M13 9h5.5L13 3.5zM6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.11.89-2 2-2m9 16v-2H6v2zm3-4v-2H6v2z"/>
+<text x="281.0" y="261.0" font-size="14" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">PDF</text>
+<text x="181" y="322" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Skema ditentukan saat dibaca</text>
+<path d="M350 185L470 185" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path transform="translate(392.0 130.0) scale(1.5)" fill="#7b3fa0" d="M6 13h12v-2H6M3 6v2h18V6M10 18h4v-2h-4z"/>
+<text x="410" y="210" font-size="13" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">pilih, bersihkan</text>
+<text x="410" y="229" font-size="13" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">seragamkan</text>
+<rect x="474" y="16" width="330" height="338" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="639" y="42" font-size="19" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Data warehouse</text>
+<text x="639" y="68" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">rapi, punya tujuan</text>
+<rect x="494" y="106" width="97" height="44" rx="0" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1"/>
+<text x="542.5" y="128" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">tanggal</text>
+<rect x="591" y="106" width="97" height="44" rx="0" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1"/>
+<text x="639.5" y="128" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">kabupaten</text>
+<rect x="688" y="106" width="97" height="44" rx="0" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1"/>
+<text x="736.5" y="128" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">tinggi</text>
+<rect x="494" y="150" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="542.5" y="172" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">10 Jan</text>
+<rect x="591" y="150" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="639.5" y="172" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">Demak</text>
+<rect x="688" y="150" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="736.5" y="172" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">80</text>
+<rect x="494" y="194" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="542.5" y="216" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">11 Jan</text>
+<rect x="591" y="194" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="639.5" y="216" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">Kudus</text>
+<rect x="688" y="194" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="736.5" y="216" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">45</text>
+<rect x="494" y="238" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="542.5" y="260" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">11 Jan</text>
+<rect x="591" y="238" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="639.5" y="260" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">Demak</text>
+<rect x="688" y="238" width="97" height="44" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="736.5" y="260" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">92</text>
+<text x="639" y="322" font-size="14" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Skema ditentukan sebelum ditulis</text>
+</svg>

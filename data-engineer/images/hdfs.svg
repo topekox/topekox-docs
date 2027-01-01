@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>HDFS membagi dan menyalin blok</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="860" height="420" rx="12" fill="#ffffff"/>
+<rect x="16" y="140" width="130" height="130" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(58.0 156.5) scale(1.9166666666666667)" fill="#4a5160" d="M13 9h5.5L13 3.5zM6 2h8l6 6v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4c0-1.11.89-2 2-2m9 16v-2H6v2zm3-4v-2H6v2z"/>
+<text x="81.0" y="219.0" font-size="17" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">File</text>
+<text x="81.0" y="242.0" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">300 MB</text>
+<rect x="206" y="82" width="120" height="72" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="266.0" y="106.0" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 1</text>
+<text x="266.0" y="127.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">128 MB</text>
+<path d="M148 205L203 118" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="206" y="168" width="120" height="72" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="266.0" y="192.0" font-size="16" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 2</text>
+<text x="266.0" y="213.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">128 MB</text>
+<path d="M148 205L203 204" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="206" y="254" width="120" height="72" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="266.0" y="278.0" font-size="16" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 3</text>
+<text x="266.0" y="299.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">44 MB</text>
+<path d="M148 205L203 290" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M330 204L392 204" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<text x="361" y="184" font-size="12.5" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">disalin 3×</text>
+<rect x="398" y="16" width="446" height="62" rx="10" fill="#ecdcf7" stroke="#7b3fa0" stroke-width="1.5"/>
+<path transform="translate(413.0 30.0) scale(1.4166666666666667)" fill="#7b3fa0" d="M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2m0 4v4h6V8zm8 0v4h6V8zm-8 6v4h6v-4zm8 0v4h6v-4z"/>
+<text x="458" y="36" font-size="16" fill="#7b3fa0" text-anchor="start" dominant-baseline="central" font-weight="600">NameNode</text>
+<text x="458" y="58" font-size="13.5" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="400">mencatat: blok 1 ada di A, B, C</text>
+<rect x="398" y="112" width="107" height="284" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(434.0 123.0) scale(1.4166666666666667)" fill="#4a5160" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/>
+<text x="451" y="170" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">DataNode A</text>
+<path d="M451 80L451 110" stroke="#7b3fa0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="410" y="192" width="83" height="52" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="451" y="218" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 1</text>
+<rect x="410" y="320" width="83" height="52" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="451" y="346" font-size="14" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 3</text>
+<rect x="511" y="112" width="107" height="284" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(547.0 123.0) scale(1.4166666666666667)" fill="#4a5160" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/>
+<text x="564" y="170" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">DataNode B</text>
+<path d="M564 80L564 110" stroke="#7b3fa0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="523" y="192" width="83" height="52" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="564" y="218" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 1</text>
+<rect x="523" y="256" width="83" height="52" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="564" y="282" font-size="14" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 2</text>
+<rect x="624" y="112" width="107" height="284" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(660.0 123.0) scale(1.4166666666666667)" fill="#4a5160" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/>
+<text x="677" y="170" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">DataNode C</text>
+<path d="M677 80L677 110" stroke="#7b3fa0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="636" y="192" width="83" height="52" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="677" y="218" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 1</text>
+<rect x="636" y="256" width="83" height="52" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="677" y="282" font-size="14" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 2</text>
+<rect x="636" y="320" width="83" height="52" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="677" y="346" font-size="14" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 3</text>
+<rect x="737" y="112" width="107" height="284" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(773.0 123.0) scale(1.4166666666666667)" fill="#4a5160" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/>
+<text x="790" y="170" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">DataNode D</text>
+<path d="M790 80L790 110" stroke="#7b3fa0" stroke-width="1.5" stroke-dasharray="6 5"/>
+<rect x="749" y="256" width="83" height="52" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="790" y="282" font-size="14" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 2</text>
+<rect x="749" y="320" width="83" height="52" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="790" y="346" font-size="14" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Blok 3</text>
+</svg>

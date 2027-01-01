@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 410" width="860" height="410" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Topic, partition, dan consumer group</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="860" height="410" rx="12" fill="#ffffff"/>
+<text x="86" y="24" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Producer</text>
+<text x="410" y="24" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Topic: tinggi-air</text>
+<text x="752" y="24" font-size="16" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Consumer group</text>
+<rect x="16" y="48" width="140" height="94" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<path transform="translate(67.0 64.5) scale(1.5833333333333333)" fill="#3f51b5" d="M17 19H7V5h10m0-4H7c-1.11 0-2 .89-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2"/>
+<text x="86.0" y="118.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Aplikasi</text>
+<path d="M158 95L204 167" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="16" y="160" width="140" height="94" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<path transform="translate(67.0 176.5) scale(1.5833333333333333)" fill="#3f51b5" d="M5.5 1C8 1 10 3 10 5.5c0 .88-.25 1.7-.69 2.4l.1.1h5.18l.1-.1c-.44-.7-.69-1.52-.69-2.4C14 3 16 1 18.5 1S23 3 23 5.5 21 10 18.5 10c-.88 0-1.7-.25-2.4-.69l-1.1 1.1v3.18l1.1 1.1c.7-.44 1.52-.69 2.4-.69 2.5 0 4.5 2 4.5 4.5S21 23 18.5 23 14 21 14 18.5c0-.88.25-1.7.69-2.4l-.1-.1H9.41l-.1.1c.44.7.69 1.52.69 2.4C10 21 8 23 5.5 23S1 21 1 18.5 3 14 5.5 14c.88 0 1.7.25 2.4.69l1.1-1.1v-3.18l-1.1-1.1c-.7.44-1.52.69-2.4.69C3 10 1 8 1 5.5S3 1 5.5 1m0 2A2.5 2.5 0 0 0 3 5.5 2.5 2.5 0 0 0 5.5 8 2.5 2.5 0 0 0 8 5.5 2.5 2.5 0 0 0 5.5 3m0 13A2.5 2.5 0 0 0 3 18.5 2.5 2.5 0 0 0 5.5 21 2.5 2.5 0 0 0 8 18.5 2.5 2.5 0 0 0 5.5 16m13-13A2.5 2.5 0 0 0 16 5.5 2.5 2.5 0 0 0 18.5 8 2.5 2.5 0 0 0 21 5.5 2.5 2.5 0 0 0 18.5 3m0 13a2.5 2.5 0 0 0-2.5 2.5 2.5 2.5 0 0 0 2.5 2.5 2.5 2.5 0 0 0 2.5-2.5 2.5 2.5 0 0 0-2.5-2.5M3.91 17.25l1.13.66c.13-.1.29-.16.46-.16a.75.75 0 0 1 .75.75l-.01.1 1.13.65-.28.5-1.13-.66c-.13.1-.29.16-.46.16a.75.75 0 0 1-.75-.75l.01-.1-1.13-.65zm-.28-11 1.13-.65-.01-.1a.75.75 0 0 1 .75-.75c.17 0 .33.06.46.16l1.13-.66.28.5-1.13.65.01.1a.75.75 0 0 1-.75.75c-.17 0-.33-.06-.46-.16l-1.13.66zm13.28-2 1.13.66c.13-.1.29-.16.46-.16a.75.75 0 0 1 .75.75l-.01.1 1.13.65-.28.5-1.13-.66c-.13.1-.29.16-.46.16a.75.75 0 0 1-.75-.75l.01-.1-1.13-.65zm-.28 15 1.12-.75a.75.75 0 0 1 .75-.75c.17 0 .33.06.46.16l1.13-.66.28.5-1.12.75a.75.75 0 0 1-.75.75c-.17 0-.33-.06-.46-.16l-1.13.66z"/>
+<text x="86.0" y="230.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Drone</text>
+<path d="M158 207L204 207" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="16" y="272" width="140" height="94" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<path transform="translate(67.0 288.5) scale(1.5833333333333333)" fill="#3f51b5" d="m6.03 12.03 2 3.47-2.53 3.18L2 12.62zM17 18v-2.71c.88-.39 1.5-1.26 1.5-2.29 0-.57-.2-1.1-.53-1.5l1.97-1.15c1.01-.59 1.36-1.88.77-2.89l-1.38-2.4a2.125 2.125 0 0 0-2.89-.78L8.31 9c-.95.53-1.28 1.75-.73 2.71l1.5 2.6c.55.95 1.78 1.28 2.73.73l1.88-1.08c.25.59.72 1.07 1.31 1.33V18c0 1.1.9 2 2 2h5v-2z"/>
+<text x="86.0" y="342.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Kamera</text>
+<path d="M158 319L204 247" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="210" y="48" width="400" height="318" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<text x="226" y="78" font-size="14" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="600">Partition 0</text>
+<rect x="226" y="92" width="89" height="52" rx="6" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.2"/>
+<text x="270.5" y="110" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">Pati 30</text>
+<text x="270.5" y="130" font-size="11.5" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">offset 0</text>
+<rect x="319" y="92" width="89" height="52" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="412" y="92" width="89" height="52" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="505" y="92" width="89" height="52" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="226" y="176" font-size="14" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="600">Partition 1</text>
+<rect x="226" y="190" width="89" height="52" rx="6" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.2"/>
+<text x="270.5" y="208" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">Demak 80</text>
+<text x="270.5" y="228" font-size="11.5" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">offset 0</text>
+<rect x="319" y="190" width="89" height="52" rx="6" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.2"/>
+<text x="363.5" y="208" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">Kudus 45</text>
+<text x="363.5" y="228" font-size="11.5" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">offset 1</text>
+<rect x="412" y="190" width="89" height="52" rx="6" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.2"/>
+<text x="456.5" y="208" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">Demak 95</text>
+<text x="456.5" y="228" font-size="11.5" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">offset 2</text>
+<rect x="505" y="190" width="89" height="52" rx="6" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.2"/>
+<text x="549.5" y="208" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">Demak 120</text>
+<text x="549.5" y="228" font-size="11.5" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">offset 3</text>
+<text x="226" y="274" font-size="14" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="600">Partition 2</text>
+<rect x="226" y="288" width="89" height="52" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="319" y="288" width="89" height="52" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="412" y="288" width="89" height="52" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="505" y="288" width="89" height="52" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="668" y="66" width="176" height="122" rx="10" fill="#ffdcdc" stroke="#b3261e" stroke-width="1.5"/>
+<path transform="translate(737.0 84.0) scale(1.5833333333333333)" fill="#b3261e" d="M21 19v1H3v-1l2-2v-6c0-3.1 2.03-5.83 5-6.71V4a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.29c2.97.88 5 3.61 5 6.71v6zm-7 2a2 2 0 0 1-2 2 2 2 0 0 1-2-2"/>
+<text x="756.0" y="138.0" font-size="16" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">Peringatan</text>
+<text x="756.0" y="159.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">baca sampai offset 3</text>
+<path d="M612 127L665 127" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="668" y="226" width="176" height="122" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<path transform="translate(737.0 244.0) scale(1.5833333333333333)" fill="#2e7d32" d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"/>
+<text x="756.0" y="298.0" font-size="16" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Arsip</text>
+<text x="756.0" y="319.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">baca sampai offset 1</text>
+<path d="M612 287L665 287" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<text x="430" y="388" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">Setiap group menyimpan posisi bacanya sendiri, di sini pada partition 1</text>
+</svg>
