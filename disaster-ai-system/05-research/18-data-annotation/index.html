@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="en" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="en" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -51,7 +48,17 @@
 
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -69,6 +76,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#data-annotation" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -84,12 +96,12 @@
     <a href="../../.." title="Topekox Belajar" class="md-header__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -114,30 +126,30 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to system preference" type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
@@ -153,30 +165,30 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -206,7 +218,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -218,13 +230,13 @@
     <a href="../../.." title="Topekox Belajar" class="md-nav__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     Topekox Belajar
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -265,20 +277,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -305,7 +312,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -345,14 +352,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -382,7 +387,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -510,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Text Representation & TF-IDF
+    Text Representation &amp; TF-IDF
   
 
     
@@ -598,14 +603,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3">
         
           
           <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
@@ -635,7 +638,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -739,14 +742,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4">
         
           
           <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
@@ -776,7 +777,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -880,14 +881,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5">
         
           
           <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
@@ -917,7 +916,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -954,7 +953,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../04-indobert/15-fine-tuningIndoBERT.md" class="md-nav__link">
+      <a href="../../04-indobert/15-fine-tuning-IndoBERT/" class="md-nav__link">
         
   
   
@@ -1051,14 +1050,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" checked="">
         
           
           <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
@@ -1088,7 +1085,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1103,6 +1100,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Annotation
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1120,6 +1137,379 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-mengapa-anotasi-itu-sulit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mengapa Anotasi Itu Sulit?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Mengapa Anotasi Itu Sulit?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#istilah-penting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Istilah penting
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-menyusun-pedoman-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Menyusun Pedoman Anotasi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Menyusun Pedoman Anotasi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-definisi-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Definisi label
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-pohon-keputusan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Pohon keputusan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-kasus-batas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Kasus batas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-alur-kerja-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Alur Kerja Anotasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-menyiapkan-data-uji-coba" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Menyiapkan Data Uji Coba
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-percent-agreement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Percent Agreement
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-cohens-kappa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Cohen's Kappa
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Cohen's Kappa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-menghitung-langkah-demi-langkah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Menghitung langkah demi langkah
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-menafsirkan-kappa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Menafsirkan kappa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-persentase-tinggi-kappa-rendah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Persentase tinggi, kappa rendah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-fleiss-kappa-untuk-tiga-annotator" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Fleiss' Kappa untuk Tiga Annotator
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-menemukan-perbedaan-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Menemukan Perbedaan Label
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-menentukan-gold-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Menentukan Gold Label
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-alat-bantu-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Alat Bantu Anotasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-bolehkah-llm-membantu-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Bolehkah LLM Membantu Anotasi?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-etika-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Etika Anotasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-menulis-aturan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Menulis aturan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-menghitung-kappa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Menghitung kappa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-praktik-bersama-teman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Praktik bersama teman
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-memperbaiki-pedoman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Memperbaiki pedoman
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1200,14 +1590,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7">
         
           
           <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
@@ -1237,7 +1625,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1331,6 +1719,89 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8">
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lanjutan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-lanjutan/24-jenis-bantuan-dan-lokasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jenis Bantuan dan Lokasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1348,20 +1819,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1388,7 +1854,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1400,14 +1866,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
         
           
           <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
@@ -1437,7 +1901,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1546,7 +2010,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1555,6 +2019,370 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-mengapa-anotasi-itu-sulit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mengapa Anotasi Itu Sulit?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Mengapa Anotasi Itu Sulit?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#istilah-penting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Istilah penting
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-menyusun-pedoman-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Menyusun Pedoman Anotasi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Menyusun Pedoman Anotasi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-definisi-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Definisi label
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-pohon-keputusan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Pohon keputusan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#23-kasus-batas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.3 Kasus batas
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-alur-kerja-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Alur Kerja Anotasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-menyiapkan-data-uji-coba" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Menyiapkan Data Uji Coba
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-percent-agreement" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Percent Agreement
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-cohens-kappa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Cohen's Kappa
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Cohen's Kappa">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-menghitung-langkah-demi-langkah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Menghitung langkah demi langkah
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#62-menafsirkan-kappa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Menafsirkan kappa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#63-persentase-tinggi-kappa-rendah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Persentase tinggi, kappa rendah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-fleiss-kappa-untuk-tiga-annotator" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Fleiss' Kappa untuk Tiga Annotator
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-menemukan-perbedaan-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Menemukan Perbedaan Label
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-menentukan-gold-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Menentukan Gold Label
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-alat-bantu-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Alat Bantu Anotasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-bolehkah-llm-membantu-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Bolehkah LLM Membantu Anotasi?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-etika-anotasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Etika Anotasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-menulis-aturan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Menulis aturan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-menghitung-kappa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Menghitung kappa
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-praktik-bersama-teman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Praktik bersama teman
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-memperbaiki-pedoman" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Memperbaiki pedoman
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1572,7 +2400,7 @@
   
 
 
-  <nav class="md-path" aria-label="Navigation" >
+  <nav class="md-path" aria-label="Navigation">
     <ol class="md-path__list">
       
         
@@ -1637,9 +2465,493 @@
 
 
 
-  <h1>Data Annotation</h1>
+<h1 id="data-annotation">Data Annotation</h1>
+<p><strong>Data annotation</strong> adalah proses memberi label pada data. Dalam penelitian ini, manusia membaca tweet dan menentukan apakah termasuk <code>Emergency</code> atau <code>Non-Emergency</code>. Model belajar dari label tersebut, sehingga label yang tidak konsisten akan menghasilkan model yang tidak konsisten pula.</p>
+<h2 id="tujuan-pembelajaran">Tujuan Pembelajaran</h2>
+<p>Setelah mempelajari materi ini, Anda diharapkan mampu:</p>
+<ol>
+<li>Menyusun pedoman anotasi yang jelas.</li>
+<li>Merancang alur kerja anotasi.</li>
+<li>Menghitung percent agreement dan Cohen's Kappa.</li>
+<li>Menghitung Fleiss' Kappa untuk lebih dari dua annotator.</li>
+<li>Menemukan dan menyelesaikan perbedaan label.</li>
+<li>Menjaga kesejahteraan annotator dan privasi data.</li>
+</ol>
+<h2 id="prasyarat">Prasyarat</h2>
+<ul>
+<li>Materi <strong>Dataset Penelitian</strong>.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>pandas<span class="w"> </span>numpy<span class="w"> </span>scikit-learn
+</code></pre></div>
+<h2 id="1-mengapa-anotasi-itu-sulit">1. Mengapa Anotasi Itu Sulit?</h2>
+<p>Perhatikan contoh berikut:</p>
+<table>
+<thead>
+<tr>
+<th>Tweet</th>
+<th>Label?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Tolong, kami terjebak di atap.”</td>
+<td>Jelas <code>Emergency</code></td>
+</tr>
+<tr>
+<td>“Cuaca hari ini cerah.”</td>
+<td>Jelas <code>Non-Emergency</code></td>
+</tr>
+<tr>
+<td>“Ada yang tahu kabar warga di seberang sungai?”</td>
+<td>Ambigu</td>
+</tr>
+<tr>
+<td>“Desa sebelah katanya kehabisan makanan.”</td>
+<td>Ambigu</td>
+</tr>
+</tbody>
+</table>
+<p>Dua orang dapat memberi label berbeda pada kasus ambigu. Pedoman anotasi membantu mereka mengambil keputusan yang sama.</p>
+<h3 id="istilah-penting">Istilah penting</h3>
+<table>
+<thead>
+<tr>
+<th>Istilah</th>
+<th>Penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Annotator</td>
+<td>Orang yang memberi label.</td>
+</tr>
+<tr>
+<td>Pedoman anotasi</td>
+<td>Aturan tertulis tentang cara memberi label.</td>
+</tr>
+<tr>
+<td>Inter-annotator agreement</td>
+<td>Tingkat kesepakatan antar-annotator.</td>
+</tr>
+<tr>
+<td>Adjudikasi</td>
+<td>Proses menentukan label akhir saat terjadi perbedaan.</td>
+</tr>
+<tr>
+<td>Gold label</td>
+<td>Label akhir yang dipakai sebagai acuan.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-menyusun-pedoman-anotasi">2. Menyusun Pedoman Anotasi</h2>
+<p>Pedoman yang baik memuat definisi, aturan, contoh positif, contoh negatif, dan kasus batas.</p>
+<h3 id="21-definisi-label">2.1 Definisi label</h3>
+<p><strong>Emergency</strong> — teks menunjukkan bahwa seseorang atau sekelompok orang <strong>membutuhkan bantuan segera</strong> akibat bencana, dan kebutuhan itu <strong>masih berlangsung</strong>.</p>
+<p><strong>Non-Emergency</strong> — teks tidak menunjukkan kebutuhan bantuan yang masih berlangsung, misalnya berita umum, doa, edukasi, opini, atau kabar bahwa keadaan sudah aman.</p>
+<h3 id="22-pohon-keputusan">2.2 Pohon keputusan</h3>
+<div class="highlight"><pre><span></span><code>Apakah teks berkaitan dengan bencana atau keadaan darurat?
+├── Tidak → Non-Emergency
+└── Ya
+    └── Apakah ada orang yang membutuhkan bantuan?
+        ├── Tidak → Non-Emergency
+        └── Ya
+            └── Apakah kebutuhan itu masih berlangsung?
+                ├── Tidak → Non-Emergency
+                ├── Ya → Emergency
+                └── Tidak jelas → tandai "Ragu" untuk ditinjau
+</code></pre></div>
+<h3 id="23-kasus-batas">2.3 Kasus batas</h3>
+<table>
+<thead>
+<tr>
+<th>Tweet</th>
+<th>Label</th>
+<th>Alasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Tolong jangan buang sampah ke sungai.”</td>
+<td>Non-Emergency</td>
+<td><em>Tolong</em> adalah imbauan.</td>
+</tr>
+<tr>
+<td>“Tetangga kami terkurung, air makin tinggi.”</td>
+<td>Emergency</td>
+<td>Pelapor boleh orang lain.</td>
+</tr>
+<tr>
+<td>“Kemarin kami terjebak, sekarang sudah aman.”</td>
+<td>Non-Emergency</td>
+<td>Sudah selesai.</td>
+</tr>
+<tr>
+<td>“Banjir merendam 200 rumah.”</td>
+<td>Non-Emergency</td>
+<td>Informasi umum tanpa kebutuhan yang disebutkan.</td>
+</tr>
+<tr>
+<td>“200 pengungsi belum mendapat air minum.”</td>
+<td>Emergency</td>
+<td>Ada kebutuhan yang masih berlangsung.</td>
+</tr>
+</tbody>
+</table>
+<p>Aturan tersebut adalah pilihan penelitian, bukan kebenaran mutlak. Yang penting, aturannya tertulis dan diterapkan secara konsisten.</p>
+<blockquote>
+<p>Annotator menilai <strong>isi teks</strong>, bukan menentukan apakah laporan itu benar. Verifikasi laporan adalah tugas yang berbeda.</p>
+</blockquote>
+<h2 id="3-alur-kerja-anotasi">3. Alur Kerja Anotasi</h2>
+<div class="highlight"><pre><span></span><code>Buat pedoman versi 1
+      ↓
+Latih annotator
+      ↓
+Uji coba 50–100 data (semua annotator memberi label yang sama)
+      ↓
+Hitung kesepakatan
+      ↓
+Diskusikan perbedaan dan perbaiki pedoman ──┐
+      ↓                                    │ ulangi bila perlu
+Kesepakatan memadai? ── belum ─────────────┘
+      ↓ ya
+Anotasi seluruh data
+      ↓
+Adjudikasi → gold label
+</code></pre></div>
+<p>Hal yang perlu diperhatikan:</p>
+<ul>
+<li>Gunakan minimal dua annotator yang bekerja <strong>secara mandiri</strong>.</li>
+<li>Jangan perlihatkan label annotator lain sebelum selesai.</li>
+<li>Acak urutan data.</li>
+<li>Berikan pilihan “Ragu” atau kolom catatan.</li>
+<li>Catat versi pedoman pada setiap data.</li>
+</ul>
+<h2 id="4-menyiapkan-data-uji-coba">4. Menyiapkan Data Uji Coba</h2>
+<p>Tiga annotator memberi label pada 12 tweet berikut. Labelnya dibuat sebagai contoh. <code>E</code> berarti <code>Emergency</code> dan <code>N</code> berarti <code>Non-Emergency</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 
+<span class="n">anotasi</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([</span>
+    <span class="p">(</span><span class="s2">"Kami terjebak di atap, kirim perahu"</span><span class="p">,</span>           <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Hujan turun sejak pagi"</span><span class="p">,</span>                        <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Butuh obat untuk lansia di posko"</span><span class="p">,</span>              <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Semoga korban diberi kekuatan"</span><span class="p">,</span>                 <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Desa sebelah katanya kehabisan makanan"</span><span class="p">,</span>        <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Tolong jangan buang sampah ke sungai"</span><span class="p">,</span>          <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Jalan tertutup longsor"</span><span class="p">,</span>                        <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Anak kami demam, belum ada dokter"</span><span class="p">,</span>             <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Kemarin terjebak, sekarang sudah aman"</span><span class="p">,</span>         <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Ada yang tahu kabar warga seberang sungai?"</span><span class="p">,</span>    <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Pemerintah meninjau lokasi banjir"</span><span class="p">,</span>             <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Air minum untuk pengungsi belum datang"</span><span class="p">,</span>        <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">),</span>
+<span class="p">],</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"text"</span><span class="p">,</span> <span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">])</span>
 
+<span class="k">for</span> <span class="n">kolom</span> <span class="ow">in</span> <span class="s2">"ABC"</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Annotator </span><span class="si">{</span><span class="n">kolom</span><span class="si">}</span><span class="s2">:"</span><span class="p">,</span> <span class="n">anotasi</span><span class="p">[</span><span class="n">kolom</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">to_dict</span><span class="p">())</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Annotator A: {'E': 6, 'N': 6}
+Annotator B: {'N': 7, 'E': 5}
+Annotator C: {'N': 7, 'E': 5}
+</code></pre></div>
+<h2 id="5-percent-agreement">5. Percent Agreement</h2>
+<p>Cara paling sederhana adalah menghitung persentase label yang sama:</p>
+<div class="highlight"><pre><span></span><code><span class="n">sepakat</span> <span class="o">=</span> <span class="p">(</span><span class="n">anotasi</span><span class="p">[</span><span class="s2">"A"</span><span class="p">]</span> <span class="o">==</span> <span class="n">anotasi</span><span class="p">[</span><span class="s2">"B"</span><span class="p">])</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Kesepakatan A dan B: </span><span class="si">{</span><span class="n">sepakat</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Kesepakatan A dan B: 75.0%
+</code></pre></div>
+<p>Kelemahannya, kesepakatan dapat terjadi karena kebetulan. Bayangkan 95% data adalah <code>Non-Emergency</code>, dan dua annotator selalu menjawab <code>N</code> tanpa membaca. Kesepakatannya tinggi, tetapi labelnya tidak berguna.</p>
+<h2 id="6-cohens-kappa">6. Cohen's Kappa</h2>
+<p>Cohen's Kappa mengurangi pengaruh kesepakatan yang terjadi karena kebetulan:</p>
+<div class="arithmatex">\[
+\kappa = \frac{p_o - p_e}{1 - p_e}
+\]</div>
+<ul>
+<li><span class="arithmatex">\(p_o\)</span>: kesepakatan yang teramati.</li>
+<li><span class="arithmatex">\(p_e\)</span>: kesepakatan yang diharapkan terjadi secara kebetulan.</li>
+</ul>
+<h3 id="61-menghitung-langkah-demi-langkah">6.1 Menghitung langkah demi langkah</h3>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">cohen_kappa_score</span>
+
+<span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="n">anotasi</span><span class="p">[</span><span class="s2">"A"</span><span class="p">],</span> <span class="n">anotasi</span><span class="p">[</span><span class="s2">"B"</span><span class="p">]</span>
+
+<span class="n">p_o</span> <span class="o">=</span> <span class="p">(</span><span class="n">a</span> <span class="o">==</span> <span class="n">b</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="n">p_e</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">((</span><span class="n">a</span> <span class="o">==</span> <span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="o">*</span> <span class="p">(</span><span class="n">b</span> <span class="o">==</span> <span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"E"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">])</span>
+<span class="n">kappa</span> <span class="o">=</span> <span class="p">(</span><span class="n">p_o</span> <span class="o">-</span> <span class="n">p_e</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p_e</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"p_o   = </span><span class="si">{</span><span class="n">p_o</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"p_e   = </span><span class="si">{</span><span class="n">p_e</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"kappa = </span><span class="si">{</span><span class="n">kappa</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"kappa dari scikit-learn = </span><span class="si">{</span><span class="n">cohen_kappa_score</span><span class="p">(</span><span class="n">a</span><span class="p">,</span><span class="w"> </span><span class="n">b</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>p_o   = 0.750
+p_e   = 0.500
+kappa = 0.500
+kappa dari scikit-learn = 0.500
+</code></pre></div>
+<p>Hasil hitungan manual sama dengan scikit-learn.</p>
+<h3 id="62-menafsirkan-kappa">6.2 Menafsirkan kappa</h3>
+<p>Pedoman yang sering dikutip berasal dari Landis dan Koch (1977):</p>
+<table>
+<thead>
+<tr>
+<th>Kappa</th>
+<th>Tafsiran</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&lt; 0,00</td>
+<td>Buruk</td>
+</tr>
+<tr>
+<td>0,00–0,20</td>
+<td>Sedikit</td>
+</tr>
+<tr>
+<td>0,21–0,40</td>
+<td>Cukup</td>
+</tr>
+<tr>
+<td>0,41–0,60</td>
+<td>Sedang</td>
+</tr>
+<tr>
+<td>0,61–0,80</td>
+<td>Kuat</td>
+</tr>
+<tr>
+<td>0,81–1,00</td>
+<td>Hampir sempurna</td>
+</tr>
+</tbody>
+</table>
+<p>Batas ini hanyalah kebiasaan, bukan aturan mutlak. Laporkan nilai kappa beserta jumlah data dan distribusi kelasnya.</p>
+<h3 id="63-persentase-tinggi-kappa-rendah">6.3 Persentase tinggi, kappa rendah</h3>
+<div class="highlight"><pre><span></span><code><span class="n">x</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"N"</span><span class="p">]</span> <span class="o">*</span> <span class="mi">95</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"E"</span><span class="p">]</span> <span class="o">*</span> <span class="mi">5</span>
+<span class="n">y</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"N"</span><span class="p">]</span> <span class="o">*</span> <span class="mi">100</span>          <span class="c1"># annotator ini selalu menjawab N</span>
+
+<span class="n">sama</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">i</span> <span class="o">==</span> <span class="n">j</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">j</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span> <span class="o">/</span> <span class="mi">100</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Percent agreement: </span><span class="si">{</span><span class="n">sama</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Cohen's Kappa    : </span><span class="si">{</span><span class="n">cohen_kappa_score</span><span class="p">(</span><span class="n">x</span><span class="p">,</span><span class="w"> </span><span class="n">y</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Percent agreement: 95%
+Cohen's Kappa    : 0.000
+</code></pre></div>
+<p>Kesepakatan 95% terlihat hebat, tetapi kappa menunjukkan bahwa kesepakatan itu tidak lebih baik daripada kebetulan.</p>
+<h2 id="7-fleiss-kappa-untuk-tiga-annotator">7. Fleiss' Kappa untuk Tiga Annotator</h2>
+<p>Cohen's Kappa hanya untuk dua annotator. Untuk tiga atau lebih, salah satu pilihannya adalah Fleiss' Kappa.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">fleiss_kappa</span><span class="p">(</span><span class="n">tabel</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""tabel: baris = data, kolom = jumlah suara untuk setiap label."""</span>
+    <span class="n">tabel</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">asarray</span><span class="p">(</span><span class="n">tabel</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="n">tabel</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>                              <span class="c1"># jumlah annotator</span>
+    <span class="n">p_label</span> <span class="o">=</span> <span class="n">tabel</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span> <span class="o">/</span> <span class="n">tabel</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+    <span class="n">p_data</span> <span class="o">=</span> <span class="p">((</span><span class="n">tabel</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span> <span class="o">-</span> <span class="n">n</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="n">n</span> <span class="o">*</span> <span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="mi">1</span><span class="p">))</span>
+    <span class="n">p_o</span><span class="p">,</span> <span class="n">p_e</span> <span class="o">=</span> <span class="n">p_data</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="p">(</span><span class="n">p_label</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">p_o</span> <span class="o">-</span> <span class="n">p_e</span><span class="p">)</span> <span class="o">/</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p_e</span><span class="p">)</span>
+
+<span class="n">suara</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([[(</span><span class="n">baris</span> <span class="o">==</span> <span class="n">k</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"E"</span><span class="p">,</span> <span class="s2">"N"</span><span class="p">]]</span>
+                  <span class="k">for</span> <span class="n">baris</span> <span class="ow">in</span> <span class="n">anotasi</span><span class="p">[[</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">]]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Suara tiga data pertama [E, N]:"</span><span class="p">,</span> <span class="n">suara</span><span class="p">[:</span><span class="mi">3</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fleiss' Kappa: </span><span class="si">{</span><span class="n">fleiss_kappa</span><span class="p">(</span><span class="n">suara</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Suara tiga data pertama [E, N]: [[3, 0], [0, 3], [3, 0]]
+Fleiss' Kappa: 0.663
+</code></pre></div>
+<p>Lihat juga kesepakatan setiap pasangan. Cara ini membantu menemukan annotator yang memahami pedoman secara berbeda:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">itertools</span><span class="w"> </span><span class="kn">import</span> <span class="n">combinations</span>
+
+<span class="k">for</span> <span class="n">p</span><span class="p">,</span> <span class="n">q</span> <span class="ow">in</span> <span class="n">combinations</span><span class="p">(</span><span class="s2">"ABC"</span><span class="p">,</span> <span class="mi">2</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">p</span><span class="si">}</span><span class="s2">–</span><span class="si">{</span><span class="n">q</span><span class="si">}</span><span class="s2">: kappa = </span><span class="si">{</span><span class="n">cohen_kappa_score</span><span class="p">(</span><span class="n">anotasi</span><span class="p">[</span><span class="n">p</span><span class="p">],</span><span class="w"> </span><span class="n">anotasi</span><span class="p">[</span><span class="n">q</span><span class="p">])</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>A–B: kappa = 0.500
+A–C: kappa = 0.833
+B–C: kappa = 0.657
+</code></pre></div>
+<p>Pasangan A–C paling sejalan, sedangkan A–B paling sering berbeda. Dengan hanya 12 data, nilai ini masih kasar. Uji coba sesungguhnya sebaiknya memakai lebih banyak data.</p>
+<h2 id="8-menemukan-perbedaan-label">8. Menemukan Perbedaan Label</h2>
+<div class="highlight"><pre><span></span><code><span class="n">beda</span> <span class="o">=</span> <span class="n">anotasi</span><span class="p">[</span><span class="n">anotasi</span><span class="p">[[</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">]]</span><span class="o">.</span><span class="n">nunique</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">1</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Perlu didiskusikan: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">beda</span><span class="p">)</span><span class="si">}</span><span class="s2"> dari </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">anotasi</span><span class="p">)</span><span class="si">}</span><span class="s2"> data</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">beda</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Perlu didiskusikan: 3 dari 12 data
+
+                                      text A B C
+    Desa sebelah katanya kehabisan makanan E N E
+                    Jalan tertutup longsor N E N
+Ada yang tahu kabar warga seberang sungai? E N N
+</code></pre></div>
+<p>Untuk setiap perbedaan, tanyakan:</p>
+<ol>
+<li>Apakah aturannya belum ada dalam pedoman?</li>
+<li>Apakah annotator salah membaca?</li>
+<li>Apakah teksnya memang tidak cukup jelas?</li>
+</ol>
+<p>Contohnya, “Desa sebelah katanya kehabisan makanan” memunculkan pertanyaan: <em>apakah kabar dari orang lain dihitung?</em> Tulis keputusannya sebagai aturan baru.</p>
+<h2 id="9-menentukan-gold-label">9. Menentukan Gold Label</h2>
+<p>Beberapa cara yang umum:</p>
+<table>
+<thead>
+<tr>
+<th>Cara</th>
+<th>Kelebihan</th>
+<th>Kekurangan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Suara terbanyak</td>
+<td>Cepat</td>
+<td>Suara minoritas dapat benar</td>
+</tr>
+<tr>
+<td>Diskusi bersama</td>
+<td>Memperbaiki pedoman</td>
+<td>Lebih lama</td>
+</tr>
+<tr>
+<td>Penilai ahli</td>
+<td>Konsisten</td>
+<td>Bergantung pada satu orang</td>
+</tr>
+</tbody>
+</table>
+<div class="highlight"><pre><span></span><code><span class="n">anotasi</span><span class="p">[</span><span class="s2">"mayoritas"</span><span class="p">]</span> <span class="o">=</span> <span class="n">anotasi</span><span class="p">[[</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">]]</span><span class="o">.</span><span class="n">mode</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">anotasi</span><span class="p">[</span><span class="s2">"perlu_tinjau"</span><span class="p">]</span> <span class="o">=</span> <span class="n">anotasi</span><span class="p">[[</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">,</span> <span class="s2">"C"</span><span class="p">]]</span><span class="o">.</span><span class="n">nunique</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">1</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">anotasi</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">anotasi</span><span class="p">[</span><span class="s2">"perlu_tinjau"</span><span class="p">],</span>
+                  <span class="p">[</span><span class="s2">"text"</span><span class="p">,</span> <span class="s2">"mayoritas"</span><span class="p">,</span> <span class="s2">"perlu_tinjau"</span><span class="p">]]</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Distribusi label:"</span><span class="p">,</span> <span class="n">anotasi</span><span class="p">[</span><span class="s2">"mayoritas"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">to_dict</span><span class="p">())</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>                                      text mayoritas  perlu_tinjau
+    Desa sebelah katanya kehabisan makanan         E          True
+                    Jalan tertutup longsor         N          True
+Ada yang tahu kabar warga seberang sungai?         N          True
+
+Distribusi label: {'N': 7, 'E': 5}
+</code></pre></div>
+<p>Untuk konteks darurat, tinjau kembali data yang mendapat setidaknya satu suara <code>Emergency</code> meskipun kalah suara. Simpan juga label setiap annotator, bukan hanya label akhirnya.</p>
+<blockquote>
+<p>Hitung kappa dari label <strong>sebelum</strong> diskusi. Kappa setelah diskusi akan terlihat tinggi secara tidak wajar.</p>
+</blockquote>
+<h2 id="10-alat-bantu-anotasi">10. Alat Bantu Anotasi</h2>
+<table>
+<thead>
+<tr>
+<th>Alat</th>
+<th>Cocok untuk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Spreadsheet</td>
+<td>Data kecil dan uji coba</td>
+</tr>
+<tr>
+<td>Label Studio</td>
+<td>Berbagai jenis data dan beberapa annotator</td>
+</tr>
+<tr>
+<td>doccano</td>
+<td>Anotasi teks yang sederhana</td>
+</tr>
+</tbody>
+</table>
+<p>Contoh menyiapkan file terpisah untuk setiap annotator:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"data/anotasi"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">kosong</span> <span class="o">=</span> <span class="n">anotasi</span><span class="p">[[</span><span class="s2">"text"</span><span class="p">]]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">kosong</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"id"</span><span class="p">,</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">kosong</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">))</span>
+<span class="n">kosong</span><span class="p">[</span><span class="s2">"label"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">""</span>
+<span class="n">kosong</span><span class="p">[</span><span class="s2">"catatan"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">""</span>
+
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">nama</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">([</span><span class="s2">"A"</span><span class="p">,</span> <span class="s2">"B"</span><span class="p">]):</span>
+    <span class="n">acak</span> <span class="o">=</span> <span class="n">kosong</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="n">frac</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="n">i</span><span class="p">)</span>     <span class="c1"># urutan berbeda</span>
+    <span class="n">acak</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="sa">f</span><span class="s2">"data/anotasi/annotator_</span><span class="si">{</span><span class="n">nama</span><span class="si">}</span><span class="s2">.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"annotator_</span><span class="si">{</span><span class="n">nama</span><span class="si">}</span><span class="s2">.csv, urutan ID awal:"</span><span class="p">,</span> <span class="n">acak</span><span class="p">[</span><span class="s2">"id"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">())</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>annotator_A.csv, urutan ID awal: [7, 12, 5, 11, 3]
+annotator_B.csv, urutan ID awal: [3, 4, 5, 11, 2]
+</code></pre></div>
+<p>Kolom <code>id</code> diperlukan untuk menggabungkan kembali hasilnya, karena urutan setiap file berbeda.</p>
+<h2 id="11-bolehkah-llm-membantu-anotasi">11. Bolehkah LLM Membantu Anotasi?</h2>
+<p>Model bahasa besar dapat memberi usulan label, tetapi:</p>
+<ul>
+<li>periksa hasilnya terhadap label manusia dan laporkan kesepakatannya;</li>
+<li>jangan memakai label LLM sebagai gold label data test tanpa pemeriksaan manusia;</li>
+<li>annotator dapat terpengaruh usulan mesin, sehingga proses mandiri tetap penting;</li>
+<li>pastikan data boleh dikirim ke layanan tersebut;</li>
+<li>catat nama model, versi, dan prompt.</li>
+</ul>
+<h2 id="12-etika-anotasi">12. Etika Anotasi</h2>
+<p>Tweet bencana dapat memuat cerita tentang korban luka dan kehilangan.</p>
+<ul>
+<li>Beri tahu annotator tentang jenis isi yang akan dibaca.</li>
+<li>Batasi durasi kerja dan izinkan mereka berhenti atau melewati data.</li>
+<li>Berikan kompensasi yang layak.</li>
+<li>Gunakan data yang sudah disamarkan.</li>
+<li>Jangan menghubungi atau mencari identitas pemilik unggahan.</li>
+</ul>
+<h2 id="13-kesalahan-umum">13. Kesalahan Umum</h2>
+<ol>
+<li>Memulai anotasi besar tanpa uji coba.</li>
+<li>Hanya memakai satu annotator tanpa menjelaskan keterbatasannya.</li>
+<li>Hanya melaporkan percent agreement.</li>
+<li>Mengubah pedoman di tengah jalan tanpa meninjau label lama.</li>
+<li>Menganggap adanya kata <em>tolong</em> berarti <code>Emergency</code>.</li>
+<li>Membuang data ambigu tanpa mencatatnya.</li>
+</ol>
+<h2 id="14-latihan">14. Latihan</h2>
+<h3 id="latihan-1-menulis-aturan">Latihan 1 — Menulis aturan</h3>
+<p>Buat aturan untuk tweet yang meneruskan permintaan orang lain, misalnya “Bantu sebarkan, keluarga di Desa X butuh evakuasi”.</p>
+<h3 id="latihan-2-menghitung-kappa">Latihan 2 — Menghitung kappa</h3>
+<p>Dua annotator sepakat pada 80% data dan <span class="arithmatex">\(p_e = 0{,}5\)</span>. Berapa nilai kappa?</p>
+<details class="success">
+<summary>Kunci jawaban</summary>
+<p><span class="arithmatex">\(\kappa = (0{,}8 - 0{,}5) / (1 - 0{,}5) = 0{,}6\)</span>, atau kesepakatan sedang.</p>
+</details>
+<h3 id="latihan-3-praktik-bersama-teman">Latihan 3 — Praktik bersama teman</h3>
+<p>Ambil 30 kalimat dari <code>data/tweet_demo.csv</code>, sembunyikan labelnya, lalu beri label bersama satu teman secara mandiri. Hitung kappa dan diskusikan perbedaannya.</p>
+<h3 id="latihan-4-memperbaiki-pedoman">Latihan 4 — Memperbaiki pedoman</h3>
+<p>Dari tiga tweet yang diperdebatkan pada Bagian 8, tulis satu aturan baru untuk masing-masing.</p>
+<h2 id="15-checklist-penguasaan">15. Checklist Penguasaan</h2>
+<ul>
+<li>[ ] Saya dapat menulis definisi label yang jelas.</li>
+<li>[ ] Pedoman saya memiliki contoh kasus batas.</li>
+<li>[ ] Saya melakukan uji coba sebelum anotasi penuh.</li>
+<li>[ ] Saya dapat menghitung dan membaca Cohen's Kappa.</li>
+<li>[ ] Saya mengetahui kapan memakai Fleiss' Kappa.</li>
+<li>[ ] Saya memiliki prosedur adjudikasi.</li>
+<li>[ ] Saya mempertimbangkan kesejahteraan annotator.</li>
+</ul>
+<h2 id="16-ringkasan">16. Ringkasan</h2>
+<ul>
+<li>Kualitas label menentukan batas kualitas model.</li>
+<li>Pedoman anotasi perlu diuji dan diperbaiki berulang kali.</li>
+<li>Kappa lebih informatif daripada persentase kesepakatan saja.</li>
+<li>Perbedaan label adalah petunjuk untuk memperjelas aturan.</li>
+<li>Simpan label setiap annotator dan proses adjudikasinya.</li>
+<li>Langkah berikutnya adalah <strong>Imbalanced Dataset</strong>, karena tweet darurat biasanya jauh lebih sedikit daripada tweet biasa.</li>
+</ul>
+<h2 id="referensi">Referensi</h2>
+<ul>
+<li>Cohen, J. (1960). <em>A Coefficient of Agreement for Nominal Scales</em>. Educational and Psychological Measurement.</li>
+<li>Fleiss, J. L. (1971). <em>Measuring Nominal Scale Agreement Among Many Raters</em>. Psychological Bulletin.</li>
+<li>Landis, J. R., &amp; Koch, G. G. (1977). <em>The Measurement of Observer Agreement for Categorical Data</em>. Biometrics.</li>
+<li>Artstein, R., &amp; Poesio, M. (2008). <em>Inter-Coder Agreement for Computational Linguistics</em>. Computational Linguistics.</li>
+</ul>
 
 
 
@@ -1660,9 +2972,9 @@
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   Back to top
 </button>
         
@@ -1672,13 +2984,13 @@
   
     
       
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
           <a href="../../04-indobert/17-dataset-penelitian/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Dataset Penelitian">
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
             </div>
             <div class="md-footer__title">
               <span class="md-footer__direction">
@@ -1703,7 +3015,7 @@
             </div>
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
             </div>
           </a>
         
@@ -1735,7 +3047,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
@@ -1745,5 +3057,7 @@
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

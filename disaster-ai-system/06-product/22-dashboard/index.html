@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="en" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="en" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -51,7 +48,17 @@
 
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -69,6 +76,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#dashboard-informasi-bencana" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -84,12 +96,12 @@
     <a href="../../.." title="Topekox Belajar" class="md-header__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -114,30 +126,30 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to system preference" type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
@@ -153,30 +165,30 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -206,7 +218,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -218,13 +230,13 @@
     <a href="../../.." title="Topekox Belajar" class="md-nav__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     Topekox Belajar
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -265,20 +277,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -305,7 +312,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -345,14 +352,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -382,7 +387,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -510,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Text Representation & TF-IDF
+    Text Representation &amp; TF-IDF
   
 
     
@@ -598,14 +603,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3">
         
           
           <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
@@ -635,7 +638,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -739,14 +742,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4">
         
           
           <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
@@ -776,7 +777,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -880,14 +881,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5">
         
           
           <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
@@ -917,7 +916,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -954,7 +953,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../04-indobert/15-fine-tuningIndoBERT.md" class="md-nav__link">
+      <a href="../../04-indobert/15-fine-tuning-IndoBERT/" class="md-nav__link">
         
   
   
@@ -1049,14 +1048,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6">
         
           
           <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
@@ -1086,7 +1083,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1192,14 +1189,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" checked="">
         
           
           <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
@@ -1229,7 +1224,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1272,6 +1267,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dashboard
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1289,6 +1304,347 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-mulai-dari-pengguna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mulai dari Pengguna
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Mulai dari Pengguna">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-arsitektur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Arsitektur
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-menyiapkan-data-prediksi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Menyiapkan Data Prediksi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-mengolah-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Mengolah Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Mengolah Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-mencoba-fungsi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Mencoba fungsi
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-membuat-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Membuat Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Membuat Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-cara-kerja-streamlit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Cara kerja Streamlit
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-menguji-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Menguji Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Menguji Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-menguji-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Menguji filter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-menguji-klasifikasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Menguji klasifikasi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-saat-api-mati" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Saat API mati
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-memilih-visualisasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Memilih Visualisasi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Memilih Visualisasi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-hati-hati-dengan-peta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Hati-hati dengan peta
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-menampilkan-prediksi-secara-bertanggung-jawab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Menampilkan Prediksi secara Bertanggung Jawab
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-dari-prototipe-ke-produk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Dari Prototipe ke Produk
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-filter-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Filter label
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-unduh-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Unduh data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-menguji-fungsi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Menguji fungsi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-wawancara-pengguna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Wawancara pengguna
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1331,6 +1687,89 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8">
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lanjutan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-lanjutan/24-jenis-bantuan-dan-lokasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jenis Bantuan dan Lokasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1348,20 +1787,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1388,7 +1822,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1400,14 +1834,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
         
           
           <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
@@ -1437,7 +1869,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1546,7 +1978,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1555,6 +1987,338 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-mulai-dari-pengguna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mulai dari Pengguna
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Mulai dari Pengguna">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-arsitektur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Arsitektur
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-menyiapkan-data-prediksi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Menyiapkan Data Prediksi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-mengolah-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Mengolah Data
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Mengolah Data">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-mencoba-fungsi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Mencoba fungsi
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-membuat-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Membuat Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Membuat Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-cara-kerja-streamlit" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Cara kerja Streamlit
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-menguji-dashboard" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Menguji Dashboard
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Menguji Dashboard">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-menguji-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Menguji filter
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-menguji-klasifikasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Menguji klasifikasi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#53-saat-api-mati" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.3 Saat API mati
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-memilih-visualisasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Memilih Visualisasi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Memilih Visualisasi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-hati-hati-dengan-peta" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Hati-hati dengan peta
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-menampilkan-prediksi-secara-bertanggung-jawab" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Menampilkan Prediksi secara Bertanggung Jawab
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-dari-prototipe-ke-produk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Dari Prototipe ke Produk
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="10. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-filter-label" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Filter label
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-unduh-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Unduh data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-menguji-fungsi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Menguji fungsi
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-wawancara-pengguna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Wawancara pengguna
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1572,7 +2336,7 @@
   
 
 
-  <nav class="md-path" aria-label="Navigation" >
+  <nav class="md-path" aria-label="Navigation">
     <ol class="md-path__list">
       
         
@@ -1637,9 +2401,453 @@
 
 
 
-  <h1>Dashboard</h1>
+<h1 id="dashboard-informasi-bencana">Dashboard Informasi Bencana</h1>
+<p>REST API menghasilkan JSON yang mudah dibaca program, tetapi kurang nyaman untuk manusia. <strong>Dashboard</strong> menyajikan prediksi dalam bentuk ringkasan, grafik, dan daftar laporan. Pada materi ini kita membuatnya dengan <strong>Streamlit</strong>, sehingga cukup memakai Python.</p>
+<h2 id="tujuan-pembelajaran">Tujuan Pembelajaran</h2>
+<p>Setelah mempelajari materi ini, Anda diharapkan mampu:</p>
+<ol>
+<li>Merancang dashboard berdasarkan kebutuhan pengguna.</li>
+<li>Mengirim teks ke REST API dan menyimpan hasilnya.</li>
+<li>Mengolah prediksi menjadi ringkasan dengan pandas.</li>
+<li>Membuat dashboard Streamlit dengan filter, metrik, grafik, dan tabel.</li>
+<li>Menangani kondisi saat API tidak aktif.</li>
+<li>Menguji dashboard secara otomatis.</li>
+<li>Menampilkan prediksi secara bertanggung jawab.</li>
+</ol>
+<h2 id="prasyarat">Prasyarat</h2>
+<ul>
+<li>REST API dari materi sebelumnya.</li>
+<li>File <code>data/tweet_demo.csv</code>.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>streamlit<span class="w"> </span>pandas<span class="w"> </span>httpx
+</code></pre></div>
+<h2 id="1-mulai-dari-pengguna">1. Mulai dari Pengguna</h2>
+<p>Sebelum membuat grafik, tentukan siapa yang memakai dashboard dan keputusan apa yang harus mereka ambil.</p>
+<table>
+<thead>
+<tr>
+<th>Pengguna</th>
+<th>Pertanyaan</th>
+<th>Komponen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Petugas</td>
+<td>Laporan mana yang harus dibaca dahulu?</td>
+<td>Daftar prioritas</td>
+</tr>
+<tr>
+<td>Koordinator</td>
+<td>Apakah laporan sedang meningkat?</td>
+<td>Grafik per jam</td>
+</tr>
+<tr>
+<td>Peneliti</td>
+<td>Di mana model ragu?</td>
+<td>Daftar yang perlu ditinjau</td>
+</tr>
+</tbody>
+</table>
+<p>Komponen yang tidak membantu menjawab pertanyaan sebaiknya tidak ditampilkan.</p>
+<h3 id="11-arsitektur">1.1 Arsitektur</h3>
+<div class="highlight"><pre><span></span><code>Laporan (CSV / database)
+        ↓
+Skrip prediksi ──► REST API ──► IndoBERT
+        ↓
+Hasil prediksi (CSV / database)
+        ↓
+Dashboard Streamlit
+        ↓
+Petugas meninjau dan memverifikasi
+</code></pre></div>
+<p>Dashboard tidak memuat model secara langsung. Dengan begitu, model dapat diperbarui tanpa mengubah dashboard.</p>
+<h2 id="2-menyiapkan-data-prediksi">2. Menyiapkan Data Prediksi</h2>
+<p>Pastikan API menyala di terminal lain:</p>
+<div class="highlight"><pre><span></span><code>uvicorn<span class="w"> </span>src.api.main:app
+</code></pre></div>
+<p>Skrip berikut mengirim 80 kalimat latihan ke API dalam beberapa batch, lalu menyimpan hasilnya. Waktu laporan dibuat acak untuk <strong>simulasi</strong>.</p>
+<div class="highlight"><span class="filename">scripts/buat_prediksi.py</span><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">httpx</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">API_URL</span> <span class="o">=</span> <span class="s2">"http://127.0.0.1:8000"</span>
+
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/tweet_demo.csv"</span><span class="p">)[[</span><span class="s2">"text"</span><span class="p">]]</span>
+<span class="n">hasil</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">with</span> <span class="n">httpx</span><span class="o">.</span><span class="n">Client</span><span class="p">(</span><span class="n">base_url</span><span class="o">=</span><span class="n">API_URL</span><span class="p">,</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span> <span class="k">as</span> <span class="n">client</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">),</span> <span class="mi">32</span><span class="p">):</span>                 <span class="c1"># batas API: 32 teks</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">client</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="s2">"/predict/batch"</span><span class="p">,</span>
+                        <span class="n">json</span><span class="o">=</span><span class="p">{</span><span class="s2">"texts"</span><span class="p">:</span> <span class="n">df</span><span class="p">[</span><span class="s2">"text"</span><span class="p">][</span><span class="n">i</span><span class="p">:</span><span class="n">i</span> <span class="o">+</span> <span class="mi">32</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()})</span>
+        <span class="n">r</span><span class="o">.</span><span class="n">raise_for_status</span><span class="p">()</span>
+        <span class="n">hasil</span> <span class="o">+=</span> <span class="n">r</span><span class="o">.</span><span class="n">json</span><span class="p">()</span>
+
+<span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">df</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">hasil</span><span class="p">)],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="n">df</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">"waktu"</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">Timestamp</span><span class="p">(</span><span class="s2">"2026-01-10 06:00"</span><span class="p">)</span>
+          <span class="o">+</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_timedelta</span><span class="p">(</span><span class="n">rng</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">6</span> <span class="o">*</span> <span class="mi">60</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)),</span> <span class="n">unit</span><span class="o">=</span><span class="s2">"min"</span><span class="p">))</span>
+<span class="n">df</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"waktu"</span><span class="p">)</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">df</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">"data/prediksi_demo.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tersimpan:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">),</span> <span class="s2">"laporan"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[[</span><span class="s2">"waktu"</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">,</span> <span class="s2">"prob_emergency"</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Tersimpan: 80 laporan
+              waktu         label  prob_emergency
+2026-01-10 06:15:00 Non-Emergency          0.2912
+2026-01-10 06:22:00     Emergency          0.9141
+2026-01-10 06:24:00 Non-Emergency          0.1256
+2026-01-10 06:27:00 Non-Emergency          0.3688
+</code></pre></div>
+<h2 id="3-mengolah-data">3. Mengolah Data</h2>
+<p>Pisahkan logika pengolahan dari tampilan agar mudah diuji. Simpan sebagai <code>src/dashboard/olah.py</code>:</p>
+<div class="highlight"><span class="filename">src/dashboard/olah.py</span><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">BATAS_RAGU</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.3</span><span class="p">,</span> <span class="mf">0.7</span><span class="p">)</span>
 
 
+<span class="k">def</span><span class="w"> </span><span class="nf">muat</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="nb">str</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+    <span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">parse_dates</span><span class="o">=</span><span class="p">[</span><span class="s2">"waktu"</span><span class="p">])</span>
+    <span class="n">df</span><span class="p">[</span><span class="s2">"perlu_tinjau"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"prob_emergency"</span><span class="p">]</span><span class="o">.</span><span class="n">between</span><span class="p">(</span><span class="o">*</span><span class="n">BATAS_RAGU</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">df</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">saring</span><span class="p">(</span><span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">min_prob</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.0</span><span class="p">,</span> <span class="n">kata</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">""</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+    <span class="n">hasil</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"prob_emergency"</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="n">min_prob</span><span class="p">]</span>
+    <span class="k">if</span> <span class="n">kata</span><span class="o">.</span><span class="n">strip</span><span class="p">():</span>
+        <span class="n">hasil</span> <span class="o">=</span> <span class="n">hasil</span><span class="p">[</span><span class="n">hasil</span><span class="p">[</span><span class="s2">"text"</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">contains</span><span class="p">(</span><span class="n">kata</span><span class="o">.</span><span class="n">strip</span><span class="p">(),</span> <span class="n">case</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">regex</span><span class="o">=</span><span class="kc">False</span><span class="p">)]</span>
+    <span class="k">return</span> <span class="n">hasil</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"prob_emergency"</span><span class="p">,</span> <span class="n">ascending</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">ringkasan</span><span class="p">(</span><span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">"total"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">),</span>
+        <span class="s2">"emergency"</span><span class="p">:</span> <span class="nb">int</span><span class="p">((</span><span class="n">df</span><span class="p">[</span><span class="s2">"label"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"Emergency"</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span>
+        <span class="s2">"perlu_tinjau"</span><span class="p">:</span> <span class="nb">int</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"perlu_tinjau"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span>
+    <span class="p">}</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">per_jam</span><span class="p">(</span><span class="n">df</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+    <span class="k">return</span> <span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="n">df</span><span class="p">[</span><span class="s2">"waktu"</span><span class="p">]</span><span class="o">.</span><span class="n">dt</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="s2">"%H:00"</span><span class="p">),</span> <span class="s2">"label"</span><span class="p">])</span>
+            <span class="o">.</span><span class="n">size</span><span class="p">()</span><span class="o">.</span><span class="n">unstack</span><span class="p">(</span><span class="n">fill_value</span><span class="o">=</span><span class="mi">0</span><span class="p">))</span>
+</code></pre></div>
+<p><code>regex=False</code> membuat kata pencarian diperlakukan sebagai teks biasa. Tanpa itu, mengetik <code>(</code> dapat menyebabkan error.</p>
+<h3 id="31-mencoba-fungsi">3.1 Mencoba fungsi</h3>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">src.dashboard.olah</span><span class="w"> </span><span class="kn">import</span> <span class="n">muat</span><span class="p">,</span> <span class="n">per_jam</span><span class="p">,</span> <span class="n">ringkasan</span><span class="p">,</span> <span class="n">saring</span>
+
+<span class="n">data</span> <span class="o">=</span> <span class="n">muat</span><span class="p">(</span><span class="s2">"data/prediksi_demo.csv"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">ringkasan</span><span class="p">(</span><span class="n">data</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>{'total': 80, 'emergency': 39, 'perlu_tinjau': 8}
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="n">per_jam</span><span class="p">(</span><span class="n">data</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>label  Emergency  Non-Emergency
+waktu
+06:00          5              7
+07:00          5              4
+08:00          7             11
+09:00          8              2
+10:00          8             12
+11:00          6              5
+</code></pre></div>
+<div class="highlight"><pre><span></span><code><span class="nb">print</span><span class="p">(</span><span class="s2">"Prioritas teratas:"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">saring</span><span class="p">(</span><span class="n">data</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'prob_emergency'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'text'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Pencarian 'perahu':"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">saring</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">kata</span><span class="o">=</span><span class="s2">"perahu"</span><span class="p">)),</span> <span class="s2">"laporan"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Prioritas teratas:
+0.946  Rumah kami hanyut, kami berlindung di atas pohon
+0.944  Kami terjebak di atap rumah, tolong kirim perahu karet
+0.940  Butuh tenda, kami tidur di pinggir jalan setelah gempa
+0.937  Siapa pun yang punya perahu, tolong jemput keluarga kami
+0.936  Jembatan putus, orang sakit di desa kami tidak bisa dirujuk
+
+Pencarian 'perahu': 4 laporan
+</code></pre></div>
+<h2 id="4-membuat-dashboard">4. Membuat Dashboard</h2>
+<p>Simpan sebagai <code>src/dashboard/app.py</code>:</p>
+<div class="highlight"><span class="filename">src/dashboard/app.py</span><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">httpx</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">streamlit</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">st</span>
+
+<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">Path</span><span class="p">(</span><span class="vm">__file__</span><span class="p">)</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span><span class="o">.</span><span class="n">parents</span><span class="p">[</span><span class="mi">2</span><span class="p">]))</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">src.dashboard.olah</span><span class="w"> </span><span class="kn">import</span> <span class="n">muat</span><span class="p">,</span> <span class="n">per_jam</span><span class="p">,</span> <span class="n">ringkasan</span><span class="p">,</span> <span class="n">saring</span>  <span class="c1"># noqa: E402</span>
+
+<span class="n">API_URL</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getenv</span><span class="p">(</span><span class="s2">"API_URL"</span><span class="p">,</span> <span class="s2">"http://127.0.0.1:8000"</span><span class="p">)</span>
+
+<span class="n">st</span><span class="o">.</span><span class="n">set_page_config</span><span class="p">(</span><span class="n">page_title</span><span class="o">=</span><span class="s2">"Dashboard Bencana"</span><span class="p">,</span> <span class="n">layout</span><span class="o">=</span><span class="s2">"wide"</span><span class="p">)</span>
+<span class="n">st</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Dashboard Laporan Bencana"</span><span class="p">)</span>
+<span class="n">st</span><span class="o">.</span><span class="n">warning</span><span class="p">(</span><span class="s2">"Label berasal dari prediksi model dan belum diverifikasi. "</span>
+           <span class="s2">"Untuk keadaan darurat, hubungi layanan resmi."</span><span class="p">)</span>
+
+<span class="n">data</span> <span class="o">=</span> <span class="n">muat</span><span class="p">(</span><span class="s2">"data/prediksi_demo.csv"</span><span class="p">)</span>
+
+<span class="c1"># Filter</span>
+<span class="n">st</span><span class="o">.</span><span class="n">sidebar</span><span class="o">.</span><span class="n">header</span><span class="p">(</span><span class="s2">"Filter"</span><span class="p">)</span>
+<span class="n">min_prob</span> <span class="o">=</span> <span class="n">st</span><span class="o">.</span><span class="n">sidebar</span><span class="o">.</span><span class="n">slider</span><span class="p">(</span><span class="s2">"Probabilitas Emergency minimum"</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">,</span> <span class="mf">0.05</span><span class="p">)</span>
+<span class="n">kata</span> <span class="o">=</span> <span class="n">st</span><span class="o">.</span><span class="n">sidebar</span><span class="o">.</span><span class="n">text_input</span><span class="p">(</span><span class="s2">"Cari kata"</span><span class="p">)</span>
+<span class="n">hasil</span> <span class="o">=</span> <span class="n">saring</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">min_prob</span><span class="p">,</span> <span class="n">kata</span><span class="p">)</span>
+
+<span class="c1"># Ringkasan</span>
+<span class="n">r</span> <span class="o">=</span> <span class="n">ringkasan</span><span class="p">(</span><span class="n">hasil</span><span class="p">)</span>
+<span class="n">k1</span><span class="p">,</span> <span class="n">k2</span><span class="p">,</span> <span class="n">k3</span> <span class="o">=</span> <span class="n">st</span><span class="o">.</span><span class="n">columns</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">k1</span><span class="o">.</span><span class="n">metric</span><span class="p">(</span><span class="s2">"Total laporan"</span><span class="p">,</span> <span class="n">r</span><span class="p">[</span><span class="s2">"total"</span><span class="p">])</span>
+<span class="n">k2</span><span class="o">.</span><span class="n">metric</span><span class="p">(</span><span class="s2">"Prediksi Emergency"</span><span class="p">,</span> <span class="n">r</span><span class="p">[</span><span class="s2">"emergency"</span><span class="p">])</span>
+<span class="n">k3</span><span class="o">.</span><span class="n">metric</span><span class="p">(</span><span class="s2">"Perlu ditinjau"</span><span class="p">,</span> <span class="n">r</span><span class="p">[</span><span class="s2">"perlu_tinjau"</span><span class="p">])</span>
+
+<span class="k">if</span> <span class="n">hasil</span><span class="o">.</span><span class="n">empty</span><span class="p">:</span>
+    <span class="n">st</span><span class="o">.</span><span class="n">info</span><span class="p">(</span><span class="s2">"Tidak ada laporan yang cocok dengan filter."</span><span class="p">)</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">st</span><span class="o">.</span><span class="n">subheader</span><span class="p">(</span><span class="s2">"Jumlah laporan per jam"</span><span class="p">)</span>
+    <span class="n">st</span><span class="o">.</span><span class="n">bar_chart</span><span class="p">(</span><span class="n">per_jam</span><span class="p">(</span><span class="n">hasil</span><span class="p">))</span>
+
+    <span class="n">st</span><span class="o">.</span><span class="n">subheader</span><span class="p">(</span><span class="s2">"Daftar laporan"</span><span class="p">)</span>
+    <span class="n">st</span><span class="o">.</span><span class="n">dataframe</span><span class="p">(</span>
+        <span class="n">hasil</span><span class="p">[[</span><span class="s2">"waktu"</span><span class="p">,</span> <span class="s2">"text"</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">,</span> <span class="s2">"prob_emergency"</span><span class="p">,</span> <span class="s2">"perlu_tinjau"</span><span class="p">]],</span>
+        <span class="n">hide_index</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="c1"># Mencoba teks baru</span>
+<span class="n">st</span><span class="o">.</span><span class="n">subheader</span><span class="p">(</span><span class="s2">"Coba klasifikasi"</span><span class="p">)</span>
+<span class="k">with</span> <span class="n">st</span><span class="o">.</span><span class="n">form</span><span class="p">(</span><span class="s2">"coba"</span><span class="p">):</span>
+    <span class="n">teks</span> <span class="o">=</span> <span class="n">st</span><span class="o">.</span><span class="n">text_area</span><span class="p">(</span><span class="s2">"Teks laporan"</span><span class="p">,</span> <span class="n">max_chars</span><span class="o">=</span><span class="mi">1000</span><span class="p">)</span>
+    <span class="n">kirim</span> <span class="o">=</span> <span class="n">st</span><span class="o">.</span><span class="n">form_submit_button</span><span class="p">(</span><span class="s2">"Klasifikasikan"</span><span class="p">)</span>
+
+<span class="k">if</span> <span class="n">kirim</span><span class="p">:</span>
+    <span class="k">try</span><span class="p">:</span>
+        <span class="n">resp</span> <span class="o">=</span> <span class="n">httpx</span><span class="o">.</span><span class="n">post</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">API_URL</span><span class="si">}</span><span class="s2">/predict"</span><span class="p">,</span> <span class="n">json</span><span class="o">=</span><span class="p">{</span><span class="s2">"text"</span><span class="p">:</span> <span class="n">teks</span><span class="p">},</span> <span class="n">timeout</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">resp</span><span class="o">.</span><span class="n">status_code</span> <span class="o">==</span> <span class="mi">422</span><span class="p">:</span>
+            <span class="n">st</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="s2">"Teks harus berisi 3 sampai 1000 karakter."</span><span class="p">)</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">resp</span><span class="o">.</span><span class="n">raise_for_status</span><span class="p">()</span>
+            <span class="n">p</span> <span class="o">=</span> <span class="n">resp</span><span class="o">.</span><span class="n">json</span><span class="p">()</span>
+            <span class="n">st</span><span class="o">.</span><span class="n">success</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">p</span><span class="p">[</span><span class="s1">'label'</span><span class="p">]</span><span class="si">}</span><span class="s2"> (probabilitas Emergency </span><span class="si">{</span><span class="n">p</span><span class="p">[</span><span class="s1">'prob_emergency'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+    <span class="k">except</span> <span class="n">httpx</span><span class="o">.</span><span class="n">HTTPError</span><span class="p">:</span>
+        <span class="n">st</span><span class="o">.</span><span class="n">error</span><span class="p">(</span><span class="s2">"API tidak dapat dihubungi. Pastikan server sudah menyala."</span><span class="p">)</span>
+</code></pre></div>
+<p>Jalankan:</p>
+<div class="highlight"><pre><span></span><code>streamlit<span class="w"> </span>run<span class="w"> </span>src/dashboard/app.py
+</code></pre></div>
+<p>Browser akan membuka <code>http://localhost:8501</code>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/dashboard.png" data-desc-position="bottom"><img alt="Tampilan dashboard laporan bencana dengan filter, ringkasan, grafik per jam, dan daftar laporan" src="../images/dashboard.png"></a></p>
+<p><em>Tampilan dashboard dengan data simulasi. Klik gambar untuk memperbesar.</em></p>
+<h3 id="41-cara-kerja-streamlit">4.1 Cara kerja Streamlit</h3>
+<p>Streamlit menjalankan <strong>seluruh skrip dari atas ke bawah</strong> setiap kali pengguna mengubah filter atau menekan tombol. <code>st.form</code> menunda pengiriman teks sampai tombol ditekan.</p>
+<table>
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>st.sidebar</code></td>
+<td>Panel samping untuk filter.</td>
+</tr>
+<tr>
+<td><code>st.metric</code></td>
+<td>Kartu angka ringkasan.</td>
+</tr>
+<tr>
+<td><code>st.bar_chart</code></td>
+<td>Grafik batang.</td>
+</tr>
+<tr>
+<td><code>st.dataframe</code></td>
+<td>Tabel yang dapat diurutkan.</td>
+</tr>
+<tr>
+<td><code>st.form</code></td>
+<td>Mengumpulkan input sebelum dikirim.</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>Jika data besar dan jarang berubah, tambahkan <code>@st.cache_data(ttl=60)</code> pada fungsi pemuat data agar file tidak dibaca ulang pada setiap interaksi.</p>
+</blockquote>
+<h2 id="5-menguji-dashboard">5. Menguji Dashboard</h2>
+<p>Streamlit menyediakan <code>AppTest</code> untuk menjalankan dashboard tanpa browser:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">streamlit.testing.v1</span><span class="w"> </span><span class="kn">import</span> <span class="n">AppTest</span>
+
+<span class="n">at</span> <span class="o">=</span> <span class="n">AppTest</span><span class="o">.</span><span class="n">from_file</span><span class="p">(</span><span class="s2">"src/dashboard/app.py"</span><span class="p">,</span> <span class="n">default_timeout</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Error:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">at</span><span class="o">.</span><span class="n">exception</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Judul:"</span><span class="p">,</span> <span class="n">at</span><span class="o">.</span><span class="n">title</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">at</span><span class="o">.</span><span class="n">metric</span><span class="p">:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">m</span><span class="o">.</span><span class="n">label</span><span class="si">:</span><span class="s2">20s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">m</span><span class="o">.</span><span class="n">value</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Error: 0
+Judul: Dashboard Laporan Bencana
+  Total laporan        80
+  Prediksi Emergency   39
+  Perlu ditinjau       8
+</code></pre></div>
+<h3 id="51-menguji-filter">5.1 Menguji filter</h3>
+<div class="highlight"><pre><span></span><code><span class="n">at</span><span class="o">.</span><span class="n">sidebar</span><span class="o">.</span><span class="n">slider</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="mf">0.8</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Probabilitas minimum 0.8:"</span><span class="p">,</span> <span class="p">[(</span><span class="n">m</span><span class="o">.</span><span class="n">label</span><span class="p">,</span> <span class="n">m</span><span class="o">.</span><span class="n">value</span><span class="p">)</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">at</span><span class="o">.</span><span class="n">metric</span><span class="p">])</span>
+
+<span class="n">at</span><span class="o">.</span><span class="n">sidebar</span><span class="o">.</span><span class="n">text_input</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="s2">"katayangtidakada"</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pencarian tanpa hasil   :"</span><span class="p">,</span> <span class="n">at</span><span class="o">.</span><span class="n">info</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Probabilitas minimum 0.8: [('Total laporan', '33'), ('Prediksi Emergency', '33'), ('Perlu ditinjau', '0')]
+Pencarian tanpa hasil   : Tidak ada laporan yang cocok dengan filter.
+</code></pre></div>
+<h3 id="52-menguji-klasifikasi">5.2 Menguji klasifikasi</h3>
+<div class="highlight"><pre><span></span><code><span class="n">at</span> <span class="o">=</span> <span class="n">AppTest</span><span class="o">.</span><span class="n">from_file</span><span class="p">(</span><span class="s2">"src/dashboard/app.py"</span><span class="p">,</span> <span class="n">default_timeout</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+<span class="n">at</span><span class="o">.</span><span class="n">text_area</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="s2">"Kami terjebak banjir, tolong kirim perahu"</span><span class="p">)</span>
+<span class="n">at</span><span class="o">.</span><span class="n">button</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">click</span><span class="p">()</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Teks valid  :"</span><span class="p">,</span> <span class="n">at</span><span class="o">.</span><span class="n">success</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+
+<span class="n">at</span><span class="o">.</span><span class="n">text_area</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="s2">"a"</span><span class="p">)</span>
+<span class="n">at</span><span class="o">.</span><span class="n">button</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">click</span><span class="p">()</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Teks pendek :"</span><span class="p">,</span> <span class="n">at</span><span class="o">.</span><span class="n">error</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Teks valid  : Emergency (probabilitas Emergency 0.93)
+Teks pendek : Teks harus berisi 3 sampai 1000 karakter.
+</code></pre></div>
+<h3 id="53-saat-api-mati">5.3 Saat API mati</h3>
+<p>Dashboard yang baik tetap terbuka walaupun API bermasalah. Kita uji dengan alamat yang tidak aktif:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"API_URL"</span><span class="p">]</span> <span class="o">=</span> <span class="s2">"http://127.0.0.1:9"</span>      <span class="c1"># tidak ada server di sini</span>
+<span class="n">at</span> <span class="o">=</span> <span class="n">AppTest</span><span class="o">.</span><span class="n">from_file</span><span class="p">(</span><span class="s2">"src/dashboard/app.py"</span><span class="p">,</span> <span class="n">default_timeout</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+<span class="n">at</span><span class="o">.</span><span class="n">text_area</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">set_value</span><span class="p">(</span><span class="s2">"Kami butuh bantuan"</span><span class="p">)</span>
+<span class="n">at</span><span class="o">.</span><span class="n">button</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">click</span><span class="p">()</span><span class="o">.</span><span class="n">run</span><span class="p">()</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Pesan      :"</span><span class="p">,</span> <span class="n">at</span><span class="o">.</span><span class="n">error</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">value</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Metrik ada :"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">at</span><span class="o">.</span><span class="n">metric</span><span class="p">)</span> <span class="o">==</span> <span class="mi">3</span><span class="p">)</span>
+<span class="k">del</span> <span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="p">[</span><span class="s2">"API_URL"</span><span class="p">]</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Pesan      : API tidak dapat dihubungi. Pastikan server sudah menyala.
+Metrik ada : True
+</code></pre></div>
+<p>Ringkasan tetap tampil karena berasal dari file prediksi, sedangkan bagian klasifikasi memberi pesan yang jelas.</p>
+<h2 id="6-memilih-visualisasi">6. Memilih Visualisasi</h2>
+<table>
+<thead>
+<tr>
+<th>Tujuan</th>
+<th>Pilihan yang cocok</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Satu angka penting</td>
+<td>Metric</td>
+</tr>
+<tr>
+<td>Perubahan terhadap waktu</td>
+<td>Grafik garis atau batang</td>
+</tr>
+<tr>
+<td>Membandingkan kategori</td>
+<td>Grafik batang</td>
+</tr>
+<tr>
+<td>Membaca laporan</td>
+<td>Tabel</td>
+</tr>
+<tr>
+<td>Persebaran lokasi</td>
+<td>Peta, jika lokasinya valid dan aman ditampilkan</td>
+</tr>
+</tbody>
+</table>
+<p>Hindari grafik 3D dan pie chart dengan banyak bagian karena sulit dibandingkan.</p>
+<h3 id="61-hati-hati-dengan-peta">6.1 Hati-hati dengan peta</h3>
+<p>Lokasi pada tweet dapat keliru, dan nama tempat yang sama dapat berada di beberapa daerah. Menampilkan titik yang tepat juga dapat membahayakan pelapor. Gunakan wilayah umum seperti kecamatan, dan beri keterangan bahwa lokasi belum diverifikasi.</p>
+<h2 id="7-menampilkan-prediksi-secara-bertanggung-jawab">7. Menampilkan Prediksi secara Bertanggung Jawab</h2>
+<ul>
+<li>Selalu tulis bahwa label adalah <strong>prediksi</strong>.</li>
+<li>Sediakan daftar “perlu ditinjau” untuk prediksi yang meragukan.</li>
+<li>Jangan menyembunyikan <code>Non-Emergency</code>; false negative mungkin ada di sana.</li>
+<li>Jangan hanya mengandalkan warna. Sertakan teks label untuk pengguna yang sulit membedakan warna.</li>
+<li>Tampilkan waktu pembaruan data.</li>
+<li>Samarkan data pribadi sebelum ditampilkan.</li>
+<li>Sediakan cara bagi petugas untuk mengoreksi label.</li>
+</ul>
+<p>Koreksi petugas dapat menjadi data training berikutnya setelah diperiksa. Namun, jangan mencampurkannya ke data test.</p>
+<h2 id="8-dari-prototipe-ke-produk">8. Dari Prototipe ke Produk</h2>
+<table>
+<thead>
+<tr>
+<th>Prototipe</th>
+<th>Produk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CSV</td>
+<td>Database seperti PostgreSQL (lihat <a href="../21-rest-api/#101-menyimpan-prediksi-ke-database">REST API, Bagian 10.1</a>)</td>
+</tr>
+<tr>
+<td>Terbuka tanpa login</td>
+<td>Autentikasi dan hak akses</td>
+</tr>
+<tr>
+<td>Dimuat ulang manual</td>
+<td>Pembaruan berkala</td>
+</tr>
+<tr>
+<td>Satu komputer</td>
+<td>Server dengan pemantauan dan cadangan data</td>
+</tr>
+</tbody>
+</table>
+<p>Streamlit cocok untuk prototipe dan alat internal. Untuk website publik dengan tampilan khusus, frontend web seperti React atau Vue dapat memakai REST API yang sama.</p>
+<h2 id="9-kesalahan-umum">9. Kesalahan Umum</h2>
+<ol>
+<li>Membuat banyak grafik tanpa pertanyaan yang jelas.</li>
+<li>Menampilkan prediksi seolah-olah fakta.</li>
+<li>Memuat model langsung di dashboard pada setiap interaksi.</li>
+<li>Tidak menangani API yang mati atau data kosong.</li>
+<li>Menampilkan nomor telepon dan alamat pelapor.</li>
+</ol>
+<h2 id="10-latihan">10. Latihan</h2>
+<h3 id="latihan-1-filter-label">Latihan 1 — Filter label</h3>
+<p>Tambahkan <code>st.sidebar.multiselect</code> untuk memilih label yang ditampilkan.</p>
+<h3 id="latihan-2-unduh-data">Latihan 2 — Unduh data</h3>
+<p>Tambahkan <code>st.download_button</code> agar hasil filter dapat diunduh sebagai CSV.</p>
+<h3 id="latihan-3-menguji-fungsi">Latihan 3 — Menguji fungsi</h3>
+<p>Tulis pengujian untuk <code>saring()</code>: pastikan hasilnya terurut dari probabilitas tertinggi dan pencarian tidak membedakan huruf besar dan kecil.</p>
+<h3 id="latihan-4-wawancara-pengguna">Latihan 4 — Wawancara pengguna</h3>
+<p>Minta satu orang mencoba dashboard Anda tanpa penjelasan. Catat tiga hal yang membuatnya bingung.</p>
+<h2 id="11-checklist-penguasaan">11. Checklist Penguasaan</h2>
+<ul>
+<li>[ ] Saya menentukan pengguna dan pertanyaan sebelum membuat grafik.</li>
+<li>[ ] Dashboard mengambil prediksi melalui API.</li>
+<li>[ ] Logika data terpisah dari tampilan.</li>
+<li>[ ] Dashboard menangani data kosong dan API mati.</li>
+<li>[ ] Saya memiliki pengujian otomatis.</li>
+<li>[ ] Prediksi diberi keterangan belum diverifikasi.</li>
+<li>[ ] Data pribadi tidak ditampilkan.</li>
+</ul>
+<h2 id="12-ringkasan">12. Ringkasan</h2>
+<ul>
+<li>Dashboard mengubah prediksi menjadi informasi yang mudah dibaca.</li>
+<li>Streamlit memungkinkan pembuatan prototipe hanya dengan Python.</li>
+<li>Memisahkan API, pengolahan data, dan tampilan membuat sistem mudah dirawat.</li>
+<li>Dashboard bencana harus jujur tentang ketidakpastian model.</li>
+<li>Langkah berikutnya adalah <strong>Jadikan Penelitian</strong>, yaitu menyusun seluruh pekerjaan menjadi karya ilmiah.</li>
+</ul>
+<h2 id="referensi">Referensi</h2>
+<ul>
+<li>Dokumentasi Streamlit: <em>API reference</em> dan <em>App testing</em>.</li>
+<li>Dokumentasi pandas: <em>Group by</em>.</li>
+</ul>
 
 
 
@@ -1660,9 +2868,9 @@
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   Back to top
 </button>
         
@@ -1672,13 +2880,13 @@
   
     
       
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
           <a href="../21-rest-api/" class="md-footer__link md-footer__link--prev" aria-label="Previous: REST API">
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
             </div>
             <div class="md-footer__title">
               <span class="md-footer__direction">
@@ -1703,7 +2911,7 @@
             </div>
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
             </div>
           </a>
         
@@ -1735,7 +2943,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
@@ -1745,5 +2953,7 @@
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

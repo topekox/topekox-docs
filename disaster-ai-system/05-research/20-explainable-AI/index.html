@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="en" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="en" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -51,7 +48,17 @@
 
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -69,6 +76,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#explainable-ai-xai" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -84,12 +96,12 @@
     <a href="../../.." title="Topekox Belajar" class="md-header__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -114,30 +126,30 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to system preference" type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
@@ -153,30 +165,30 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -206,7 +218,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -218,13 +230,13 @@
     <a href="../../.." title="Topekox Belajar" class="md-nav__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     Topekox Belajar
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -265,20 +277,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -305,7 +312,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -345,14 +352,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -382,7 +387,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -510,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Text Representation & TF-IDF
+    Text Representation &amp; TF-IDF
   
 
     
@@ -598,14 +603,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3">
         
           
           <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
@@ -635,7 +638,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -739,14 +742,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4">
         
           
           <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
@@ -776,7 +777,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -880,14 +881,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5">
         
           
           <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
@@ -917,7 +916,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -954,7 +953,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../04-indobert/15-fine-tuningIndoBERT.md" class="md-nav__link">
+      <a href="../../04-indobert/15-fine-tuning-IndoBERT/" class="md-nav__link">
         
   
   
@@ -1051,14 +1050,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" checked="">
         
           
           <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
@@ -1088,7 +1085,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1159,6 +1156,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Explainable AI
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1176,6 +1193,318 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-mengapa-penjelasan-dibutuhkan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mengapa Penjelasan Dibutuhkan?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Mengapa Penjelasan Dibutuhkan?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-jenis-penjelasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Jenis penjelasan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-penjelasan-global-koefisien-logistic-regression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Penjelasan Global: Koefisien Logistic Regression
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-penjelasan-lokal-kontribusi-kata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Penjelasan Lokal: Kontribusi Kata
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-memuat-indobert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Memuat IndoBERT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-occlusion-hapus-kata-lihat-perubahannya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Occlusion: Hapus Kata, Lihat Perubahannya
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-lime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. LIME
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. LIME">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-apakah-hasil-lime-stabil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Apakah hasil LIME stabil?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-shap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. SHAP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-apakah-attention-merupakan-penjelasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Apakah Attention Merupakan Penjelasan?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-menguji-kesetiaan-penjelasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Menguji Kesetiaan Penjelasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-menemukan-jalan-pintas-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Menemukan Jalan Pintas Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-memilih-metode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Memilih Metode
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-menampilkan-penjelasan-kepada-pengguna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Menampilkan Penjelasan kepada Pengguna
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-koefisien" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Koefisien
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-analisis-kesalahan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Analisis kesalahan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membandingkan-metode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membandingkan metode
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-pasangan-kalimat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Pasangan kalimat
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1200,14 +1529,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7">
         
           
           <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
@@ -1237,7 +1564,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1331,6 +1658,89 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8">
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lanjutan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-lanjutan/24-jenis-bantuan-dan-lokasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jenis Bantuan dan Lokasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1348,20 +1758,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1388,7 +1793,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1400,14 +1805,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
         
           
           <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
@@ -1437,7 +1840,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1546,7 +1949,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1555,6 +1958,309 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-mengapa-penjelasan-dibutuhkan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Mengapa Penjelasan Dibutuhkan?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Mengapa Penjelasan Dibutuhkan?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-jenis-penjelasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Jenis penjelasan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-penjelasan-global-koefisien-logistic-regression" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Penjelasan Global: Koefisien Logistic Regression
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-penjelasan-lokal-kontribusi-kata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Penjelasan Lokal: Kontribusi Kata
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-memuat-indobert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Memuat IndoBERT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-occlusion-hapus-kata-lihat-perubahannya" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Occlusion: Hapus Kata, Lihat Perubahannya
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-lime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. LIME
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. LIME">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-apakah-hasil-lime-stabil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Apakah hasil LIME stabil?
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-shap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. SHAP
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-apakah-attention-merupakan-penjelasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Apakah Attention Merupakan Penjelasan?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-menguji-kesetiaan-penjelasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Menguji Kesetiaan Penjelasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-menemukan-jalan-pintas-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Menemukan Jalan Pintas Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-memilih-metode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Memilih Metode
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-menampilkan-penjelasan-kepada-pengguna" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Menampilkan Penjelasan kepada Pengguna
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-koefisien" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Koefisien
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-analisis-kesalahan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Analisis kesalahan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membandingkan-metode" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membandingkan metode
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-pasangan-kalimat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Pasangan kalimat
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1572,7 +2278,7 @@
   
 
 
-  <nav class="md-path" aria-label="Navigation" >
+  <nav class="md-path" aria-label="Navigation">
     <ol class="md-path__list">
       
         
@@ -1637,9 +2343,492 @@
 
 
 
-  <h1>Explainable AI</h1>
+<h1 id="explainable-ai-xai">Explainable AI (XAI)</h1>
+<p>Model IndoBERT dapat memprediksi <code>Emergency</code>, tetapi mengapa? <strong>Explainable AI</strong> adalah kumpulan metode untuk membantu manusia memahami prediksi model. Dalam konteks bencana, penjelasan membantu petugas menilai apakah sebuah prediksi masuk akal dan membantu peneliti menemukan kesalahan model.</p>
+<h2 id="tujuan-pembelajaran">Tujuan Pembelajaran</h2>
+<p>Setelah mempelajari materi ini, Anda diharapkan mampu:</p>
+<ol>
+<li>Menjelaskan mengapa XAI dibutuhkan.</li>
+<li>Membedakan penjelasan global dan lokal.</li>
+<li>Membaca koefisien Logistic Regression.</li>
+<li>Menjelaskan prediksi dengan LIME.</li>
+<li>Melakukan analisis occlusion pada IndoBERT.</li>
+<li>Memahami ide SHAP.</li>
+<li>Menguji apakah penjelasan sesuai dengan perilaku model.</li>
+<li>Mengenali keterbatasan XAI.</li>
+</ol>
+<h2 id="prasyarat">Prasyarat</h2>
+<ul>
+<li>Model <code>artifacts/indobert-emergency</code> dan <code>data/tweet_demo.csv</code> dari materi <strong>Fine-Tuning IndoBERT</strong>.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>scikit-learn<span class="w"> </span>pandas<span class="w"> </span>torch<span class="w"> </span>transformers<span class="w"> </span>lime
+</code></pre></div>
+<h2 id="1-mengapa-penjelasan-dibutuhkan">1. Mengapa Penjelasan Dibutuhkan?</h2>
+<p>Bayangkan model memiliki skor tinggi, tetapi ternyata hanya mencari kata <em>tolong</em>. Tanpa penjelasan, masalah ini sulit terlihat.</p>
+<table>
+<thead>
+<tr>
+<th>Pihak</th>
+<th>Pertanyaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Peneliti</td>
+<td>Apakah model belajar pola yang benar?</td>
+</tr>
+<tr>
+<td>Petugas</td>
+<td>Mengapa tweet ini ditandai darurat?</td>
+</tr>
+<tr>
+<td>Penguji penelitian</td>
+<td>Apakah hasilnya masuk akal?</td>
+</tr>
+</tbody>
+</table>
+<h3 id="11-jenis-penjelasan">1.1 Jenis penjelasan</h3>
+<table>
+<thead>
+<tr>
+<th>Jenis</th>
+<th>Arti</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Global</td>
+<td>Perilaku model secara umum</td>
+<td>Kata yang paling berpengaruh di seluruh data</td>
+</tr>
+<tr>
+<td>Lokal</td>
+<td>Alasan satu prediksi</td>
+<td>Kata penting pada satu tweet</td>
+</tr>
+<tr>
+<td>Bawaan model</td>
+<td>Dapat dibaca langsung</td>
+<td>Koefisien Logistic Regression</td>
+</tr>
+<tr>
+<td>Post-hoc</td>
+<td>Dibuat setelah model dilatih</td>
+<td>LIME, SHAP, occlusion</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-penjelasan-global-koefisien-logistic-regression">2. Penjelasan Global: Koefisien Logistic Regression</h2>
+<p>Kita mulai dari model yang mudah dibaca.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.feature_extraction.text</span><span class="w"> </span><span class="kn">import</span> <span class="n">TfidfVectorizer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.linear_model</span><span class="w"> </span><span class="kn">import</span> <span class="n">LogisticRegression</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.pipeline</span><span class="w"> </span><span class="kn">import</span> <span class="n">make_pipeline</span>
 
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/tweet_demo.csv"</span><span class="p">)</span>
+<span class="n">y</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"label"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"Emergency"</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
 
+<span class="n">lr</span> <span class="o">=</span> <span class="n">make_pipeline</span><span class="p">(</span><span class="n">TfidfVectorizer</span><span class="p">(),</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">max_iter</span><span class="o">=</span><span class="mi">1000</span><span class="p">))</span>
+<span class="n">lr</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"text"</span><span class="p">],</span> <span class="n">y</span><span class="p">)</span>
+
+<span class="n">kata</span> <span class="o">=</span> <span class="n">lr</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">get_feature_names_out</span><span class="p">()</span>
+<span class="n">koef</span> <span class="o">=</span> <span class="n">lr</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">coef_</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">urut</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">argsort</span><span class="p">(</span><span class="n">koef</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Mendorong ke Emergency:"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">urut</span><span class="p">[::</span><span class="o">-</span><span class="mi">1</span><span class="p">][:</span><span class="mi">7</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">kata</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">12s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">koef</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">+.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Mendorong ke Non-Emergency:"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">urut</span><span class="p">[:</span><span class="mi">7</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">kata</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">12s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">koef</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">+.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Mendorong ke Emergency:
+  kami         +1.32
+  butuh        +0.94
+  ada          +0.77
+  rumah        +0.67
+  orang        +0.56
+  mohon        +0.49
+  kirim        +0.46
+Mendorong ke Non-Emergency:
+  sudah        -0.56
+  hujan        -0.49
+  kembali      -0.41
+  semua        -0.40
+  tentang      -0.38
+  kota         -0.37
+  ini          -0.33
+</code></pre></div>
+<p>Tanda positif mendorong prediksi ke <code>Emergency</code>, sedangkan tanda negatif ke <code>Non-Emergency</code>.</p>
+<p>Kata <em>butuh</em>, <em>mohon</em>, dan <em>kirim</em> masuk akal. Namun, kata terkuat adalah <em>kami</em>, padahal kata itu tidak berarti darurat. Penyebabnya, kalimat <code>Emergency</code> pada data latihan sering ditulis dari sudut pandang korban. Temuan seperti ini menunjukkan <strong>bias pada dataset</strong> yang perlu diperbaiki.</p>
+<h2 id="3-penjelasan-lokal-kontribusi-kata">3. Penjelasan Lokal: Kontribusi Kata</h2>
+<p>Untuk satu kalimat, kontribusi setiap kata pada model linear adalah:</p>
+<div class="arithmatex">\[
+\text{kontribusi} = \text{nilai TF-IDF} \times \text{koefisien}
+\]</div>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">kontribusi</span><span class="p">(</span><span class="n">teks</span><span class="p">):</span>
+    <span class="n">x</span> <span class="o">=</span> <span class="n">lr</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">transform</span><span class="p">([</span><span class="n">teks</span><span class="p">])</span><span class="o">.</span><span class="n">toarray</span><span class="p">()[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="n">k</span> <span class="o">=</span> <span class="n">x</span> <span class="o">*</span> <span class="n">koef</span>
+    <span class="n">idx</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nonzero</span><span class="p">(</span><span class="n">x</span><span class="p">)[</span><span class="mi">0</span><span class="p">],</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">i</span><span class="p">:</span> <span class="o">-</span><span class="nb">abs</span><span class="p">(</span><span class="n">k</span><span class="p">[</span><span class="n">i</span><span class="p">]))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">teks</span><span class="si">!r}</span><span class="s2">  P(Emergency) = </span><span class="si">{</span><span class="n">lr</span><span class="o">.</span><span class="n">predict_proba</span><span class="p">([</span><span class="n">teks</span><span class="p">])[</span><span class="mi">0</span><span class="p">,</span><span class="w"> </span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">idx</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">kata</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">12s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">k</span><span class="p">[</span><span class="n">i</span><span class="p">]</span><span class="si">:</span><span class="s2">+.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">kontribusi</span><span class="p">(</span><span class="s2">"Tolong jangan buang sampah ke sungai"</span><span class="p">)</span>
+<span class="n">kontribusi</span><span class="p">(</span><span class="s2">"Kami butuh perahu untuk lansia"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>'Tolong jangan buang sampah ke sungai'  P(Emergency) = 0.40
+  sungai       -0.108
+  tolong       +0.096
+  buang        -0.069
+  jangan       -0.069
+  sampah       -0.069
+  ke           +0.014
+'Kami butuh perahu untuk lansia'  P(Emergency) = 0.69
+  kami         +0.348
+  butuh        +0.346
+  perahu       +0.211
+  lansia       +0.083
+  untuk        +0.039
+</code></pre></div>
+<p>Penjelasan ini <strong>tepat</strong> karena logit model linear memang merupakan jumlah kontribusi tersebut ditambah intercept. IndoBERT tidak sesederhana itu, sehingga membutuhkan metode lain.</p>
+<h2 id="4-memuat-indobert">4. Memuat IndoBERT</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">torch</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoModelForSequenceClassification</span><span class="p">,</span> <span class="n">AutoTokenizer</span>
+
+<span class="n">FOLDER</span> <span class="o">=</span> <span class="s2">"artifacts/indobert-emergency"</span>
+<span class="n">tokenizer</span> <span class="o">=</span> <span class="n">AutoTokenizer</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">FOLDER</span><span class="p">)</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">AutoModelForSequenceClassification</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">FOLDER</span><span class="p">)</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">prob_bert</span><span class="p">(</span><span class="n">daftar_teks</span><span class="p">,</span> <span class="n">batch_size</span><span class="o">=</span><span class="mi">32</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Mengembalikan array [P(Non-Emergency), P(Emergency)]."""</span>
+    <span class="n">hasil</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="n">daftar_teks</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">daftar_teks</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">daftar_teks</span><span class="p">),</span> <span class="n">batch_size</span><span class="p">):</span>
+        <span class="n">enc</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="n">daftar_teks</span><span class="p">[</span><span class="n">i</span><span class="p">:</span><span class="n">i</span> <span class="o">+</span> <span class="n">batch_size</span><span class="p">],</span> <span class="n">padding</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                        <span class="n">truncation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span>
+        <span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+            <span class="n">hasil</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">)</span><span class="o">.</span><span class="n">logits</span><span class="o">.</span><span class="n">softmax</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">torch</span><span class="o">.</span><span class="n">cat</span><span class="p">(</span><span class="n">hasil</span><span class="p">)</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
+
+<span class="n">teks</span> <span class="o">=</span> <span class="s2">"Kami terjebak di lantai dua, air terus naik"</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"P(Emergency):"</span><span class="p">,</span> <span class="n">prob_bert</span><span class="p">([</span><span class="n">teks</span><span class="p">])[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>P(Emergency): 0.913
+</code></pre></div>
+<h2 id="5-occlusion-hapus-kata-lihat-perubahannya">5. Occlusion: Hapus Kata, Lihat Perubahannya</h2>
+<p>Ide occlusion sederhana: hilangkan satu kata, lalu ukur perubahan probabilitas.</p>
+<div class="arithmatex">\[
+\text{skor}(w) = P(\text{teks lengkap}) - P(\text{teks tanpa } w)
+\]</div>
+<p>Skor positif berarti kata tersebut mendukung <code>Emergency</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">occlusion</span><span class="p">(</span><span class="n">teks</span><span class="p">):</span>
+    <span class="n">kata</span> <span class="o">=</span> <span class="n">teks</span><span class="o">.</span><span class="n">split</span><span class="p">()</span>
+    <span class="n">varian</span> <span class="o">=</span> <span class="p">[</span><span class="s2">" "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">kata</span><span class="p">[:</span><span class="n">i</span><span class="p">]</span> <span class="o">+</span> <span class="n">kata</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">:])</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">kata</span><span class="p">))]</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">prob_bert</span><span class="p">([</span><span class="n">teks</span><span class="p">]</span> <span class="o">+</span> <span class="n">varian</span><span class="p">)[:,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="k">return</span> <span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="nb">list</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">kata</span><span class="p">,</span> <span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">-</span> <span class="n">p</span><span class="p">[</span><span class="mi">1</span><span class="p">:]))</span>
+
+<span class="k">for</span> <span class="n">contoh</span> <span class="ow">in</span> <span class="p">[</span><span class="n">teks</span><span class="p">,</span> <span class="s2">"Terima kasih, bantuan sudah kami terima"</span><span class="p">]:</span>
+    <span class="n">p</span><span class="p">,</span> <span class="n">skor</span> <span class="o">=</span> <span class="n">occlusion</span><span class="p">(</span><span class="n">contoh</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">contoh</span><span class="si">}</span><span class="s2">  P(Emergency) = </span><span class="si">{</span><span class="n">p</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">skor</span><span class="p">:</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s2">10s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">s</span><span class="si">:</span><span class="s2">+.3f</span><span class="si">}</span><span class="s2"> "</span> <span class="o">+</span> <span class="p">(</span><span class="s2">"+"</span> <span class="k">if</span> <span class="n">s</span> <span class="o">&gt;</span> <span class="mi">0</span> <span class="k">else</span> <span class="s2">"-"</span><span class="p">)</span> <span class="o">*</span> <span class="nb">int</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="o">*</span> <span class="mi">100</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Kami terjebak di lantai dua, air terus naik  P(Emergency) = 0.913
+  Kami       +0.057 +++++
+  terjebak   +0.003
+  di         +0.004
+  lantai     +0.026 ++
+  dua,       +0.145 ++++++++++++++
+  air        +0.001
+  terus      +0.028 ++
+  naik       +0.018 +
+Terima kasih, bantuan sudah kami terima  P(Emergency) = 0.490
+  Terima     -0.152 ---------------
+  kasih,     +0.238 +++++++++++++++++++++++
+  bantuan    +0.033 +++
+  sudah      -0.021 --
+  kami       +0.061 ++++++
+  terima     +0.044 ++++
+</code></pre></div>
+<p>Hasilnya tidak selalu sesuai dugaan manusia:</p>
+<ul>
+<li>Pada kalimat pertama, <em>dua,</em> lebih berpengaruh daripada <em>terjebak</em>. Menghapusnya juga menghapus tanda koma yang memisahkan dua bagian kalimat.</li>
+<li>Pada kalimat kedua, menghapus <em>kasih,</em> menyisakan “Terima bantuan sudah kami terima” yang janggal.</li>
+</ul>
+<p>Jadi, jangan memaksakan cerita yang rapi untuk setiap angka.</p>
+<p>Keterbatasan occlusion:</p>
+<ul>
+<li>kalimat tanpa satu kata dapat terdengar tidak wajar;</li>
+<li>dua kata yang bekerja sama sulit terlihat jika hanya satu yang dihapus;</li>
+<li>jika model sudah sangat yakin, perubahan probabilitasnya kecil.</li>
+</ul>
+<h2 id="6-lime">6. LIME</h2>
+<p><strong>LIME</strong> (<em>Local Interpretable Model-agnostic Explanations</em>) bekerja seperti berikut:</p>
+<div class="highlight"><pre><span></span><code>Satu kalimat
+    ↓
+Buat ratusan variasi dengan menghapus kata secara acak
+    ↓
+Minta prediksi model untuk setiap variasi
+    ↓
+Latih model linear sederhana pada variasi tersebut
+    ↓
+Koefisien model linear = penjelasan
+</code></pre></div>
+<p><em>Model-agnostic</em> berarti LIME dapat dipakai untuk model apa pun, asalkan tersedia fungsi probabilitas.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">lime.lime_text</span><span class="w"> </span><span class="kn">import</span> <span class="n">LimeTextExplainer</span>
+
+<span class="n">explainer</span> <span class="o">=</span> <span class="n">LimeTextExplainer</span><span class="p">(</span>
+    <span class="n">class_names</span><span class="o">=</span><span class="p">[</span><span class="s2">"Non-Emergency"</span><span class="p">,</span> <span class="s2">"Emergency"</span><span class="p">],</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+
+<span class="n">exp</span> <span class="o">=</span> <span class="n">explainer</span><span class="o">.</span><span class="n">explain_instance</span><span class="p">(</span>
+    <span class="n">teks</span><span class="p">,</span> <span class="n">prob_bert</span><span class="p">,</span> <span class="n">num_features</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">num_samples</span><span class="o">=</span><span class="mi">300</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Teks:"</span><span class="p">,</span> <span class="n">teks</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">bobot</span> <span class="ow">in</span> <span class="n">exp</span><span class="o">.</span><span class="n">as_list</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s2">10s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">bobot</span><span class="si">:</span><span class="s2">+.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Teks: Kami terjebak di lantai dua, air terus naik
+  Kami       +0.143
+  lantai     +0.066
+  terus      +0.054
+  naik       +0.048
+  terjebak   +0.047
+  dua        +0.035
+</code></pre></div>
+<p>Di Jupyter Notebook, <code>exp.show_in_notebook()</code> menampilkan kata berwarna.</p>
+<h3 id="61-apakah-hasil-lime-stabil">6.1 Apakah hasil LIME stabil?</h3>
+<p>LIME memakai pengacakan. Mari kita ubah seed-nya:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">seed</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]:</span>
+    <span class="n">e</span> <span class="o">=</span> <span class="n">LimeTextExplainer</span><span class="p">(</span><span class="n">class_names</span><span class="o">=</span><span class="p">[</span><span class="s2">"N"</span><span class="p">,</span> <span class="s2">"E"</span><span class="p">],</span> <span class="n">random_state</span><span class="o">=</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">hasil</span> <span class="o">=</span> <span class="n">e</span><span class="o">.</span><span class="n">explain_instance</span><span class="p">(</span><span class="n">teks</span><span class="p">,</span> <span class="n">prob_bert</span><span class="p">,</span> <span class="n">num_features</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">num_samples</span><span class="o">=</span><span class="mi">300</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Seed </span><span class="si">{</span><span class="n">seed</span><span class="si">}</span><span class="s2">:"</span><span class="p">,</span> <span class="p">[(</span><span class="nb">str</span><span class="p">(</span><span class="n">k</span><span class="p">),</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">b</span><span class="p">),</span> <span class="mi">2</span><span class="p">))</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">hasil</span><span class="o">.</span><span class="n">as_list</span><span class="p">()])</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Seed 1: [('Kami', 0.13), ('naik', 0.08), ('lantai', 0.07)]
+Seed 2: [('Kami', 0.14), ('naik', 0.06), ('lantai', 0.06)]
+Seed 3: [('Kami', 0.14), ('lantai', 0.07), ('terus', 0.07)]
+</code></pre></div>
+<p>Kata <em>Kami</em> selalu berada di urutan pertama, tetapi urutan berikutnya berubah. Jika kata teratas sering berubah, naikkan <code>num_samples</code> dan jangan terlalu percaya pada satu hasil.</p>
+<h2 id="7-shap">7. SHAP</h2>
+<p><strong>SHAP</strong> memakai konsep <em>Shapley value</em> dari teori permainan. Bayangkan setiap kata sebagai pemain dalam satu tim. SHAP menghitung rata-rata sumbangan setiap kata pada semua kemungkinan gabungan kata.</p>
+<p>Untuk kalimat pendek, kita dapat menghitungnya sendiri:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">itertools</span><span class="w"> </span><span class="kn">import</span> <span class="n">combinations</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">factorial</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">shapley</span><span class="p">(</span><span class="n">teks</span><span class="p">):</span>
+    <span class="n">kata</span> <span class="o">=</span> <span class="n">teks</span><span class="o">.</span><span class="n">split</span><span class="p">()</span>
+    <span class="n">n</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">kata</span><span class="p">)</span>
+    <span class="n">semua</span> <span class="o">=</span> <span class="p">[</span><span class="n">s</span> <span class="k">for</span> <span class="n">r</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">combinations</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">),</span> <span class="n">r</span><span class="p">)]</span>
+    <span class="n">nilai</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">semua</span><span class="p">,</span> <span class="n">prob_bert</span><span class="p">(</span>
+        <span class="p">[</span><span class="s2">" "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">kata</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">s</span><span class="p">)</span> <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">semua</span><span class="p">])[:,</span> <span class="mi">1</span><span class="p">]))</span>
+    <span class="n">phi</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+        <span class="n">total</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">for</span> <span class="n">s</span> <span class="ow">in</span> <span class="n">semua</span><span class="p">:</span>
+            <span class="k">if</span> <span class="n">i</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">s</span><span class="p">:</span>
+                <span class="n">w</span> <span class="o">=</span> <span class="n">factorial</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">))</span> <span class="o">*</span> <span class="n">factorial</span><span class="p">(</span><span class="n">n</span> <span class="o">-</span> <span class="nb">len</span><span class="p">(</span><span class="n">s</span><span class="p">)</span> <span class="o">-</span> <span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="n">factorial</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
+                <span class="n">total</span> <span class="o">+=</span> <span class="n">w</span> <span class="o">*</span> <span class="p">(</span><span class="n">nilai</span><span class="p">[</span><span class="nb">tuple</span><span class="p">(</span><span class="nb">sorted</span><span class="p">(</span><span class="n">s</span> <span class="o">+</span> <span class="p">(</span><span class="n">i</span><span class="p">,)))]</span> <span class="o">-</span> <span class="n">nilai</span><span class="p">[</span><span class="n">s</span><span class="p">])</span>
+        <span class="n">phi</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">total</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">kata</span><span class="p">,</span> <span class="n">phi</span><span class="p">,</span> <span class="n">nilai</span><span class="p">[()],</span> <span class="n">nilai</span><span class="p">[</span><span class="nb">tuple</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">))]</span>
+
+<span class="n">kata_s</span><span class="p">,</span> <span class="n">phi</span><span class="p">,</span> <span class="n">dasar</span><span class="p">,</span> <span class="n">akhir</span> <span class="o">=</span> <span class="n">shapley</span><span class="p">(</span><span class="s2">"kami butuh perahu sekarang"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Nilai dasar (teks kosong): </span><span class="si">{</span><span class="n">dasar</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">kata_s</span><span class="p">,</span> <span class="n">phi</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s2">10s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">v</span><span class="si">:</span><span class="s2">+.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Dasar + total sumbangan  : </span><span class="si">{</span><span class="n">dasar</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="nb">sum</span><span class="p">(</span><span class="n">phi</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"P(Emergency) model       : </span><span class="si">{</span><span class="n">akhir</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Nilai dasar (teks kosong): 0.196
+  kami       +0.186
+  butuh      +0.165
+  perahu     +0.100
+  sekarang   +0.066
+Dasar + total sumbangan  : 0.712
+P(Emergency) model       : 0.712
+</code></pre></div>
+<p>Sifat penting SHAP adalah <strong>nilai dasar ditambah semua sumbangan sama dengan prediksi model</strong>.</p>
+<p>Jumlah gabungan kata adalah <span class="arithmatex">\(2^n\)</span>. Kalimat 4 kata memerlukan 16 prediksi, tetapi 20 kata memerlukan lebih dari satu juta. Karena itu, library <code>shap</code> memakai pendekatan yang lebih efisien.</p>
+<h2 id="8-apakah-attention-merupakan-penjelasan">8. Apakah Attention Merupakan Penjelasan?</h2>
+<p>IndoBERT memiliki attention weights, sehingga banyak orang tergoda memakainya sebagai penjelasan.</p>
+<div class="highlight"><pre><span></span><code><span class="n">model_attn</span> <span class="o">=</span> <span class="n">AutoModelForSequenceClassification</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span>
+    <span class="n">FOLDER</span><span class="p">,</span> <span class="n">attn_implementation</span><span class="o">=</span><span class="s2">"eager"</span><span class="p">)</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+
+<span class="n">enc</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="s2">"tolong kirim perahu"</span><span class="p">,</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span>
+<span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+    <span class="n">attn</span> <span class="o">=</span> <span class="n">model_attn</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">,</span> <span class="n">output_attentions</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span><span class="o">.</span><span class="n">attentions</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah layer:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">attn</span><span class="p">),</span> <span class="s2">"| Shape per layer:"</span><span class="p">,</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">attn</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">shape</span><span class="p">))</span>
+
+<span class="n">token</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="o">.</span><span class="n">convert_ids_to_tokens</span><span class="p">(</span><span class="n">enc</span><span class="p">[</span><span class="s2">"input_ids"</span><span class="p">][</span><span class="mi">0</span><span class="p">])</span>
+<span class="n">rata</span> <span class="o">=</span> <span class="n">attn</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="mi">0</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>          <span class="c1"># layer terakhir, rata-rata head, baris [CLS]</span>
+<span class="k">for</span> <span class="n">t</span><span class="p">,</span> <span class="n">a</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">token</span><span class="p">,</span> <span class="n">rata</span><span class="o">.</span><span class="n">tolist</span><span class="p">()):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">t</span><span class="si">:</span><span class="s2">8s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">a</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Jumlah layer: 12 | Shape per layer: (1, 12, 5, 5)
+  [CLS]    0.194
+  tolong   0.221
+  kirim    0.194
+  perahu   0.133
+  [SEP]    0.257
+</code></pre></div>
+<p>Token <code>[CLS]</code> dan <code>[SEP]</code> dapat menerima attention yang besar walaupun tidak memuat isi kalimat. Selain itu, ada 12 layer dan 12 head dengan pola berbeda. Penelitian masih memperdebatkan apakah attention layak disebut penjelasan. Gunakan sebagai bahan eksplorasi, bukan bukti utama.</p>
+<h2 id="9-menguji-kesetiaan-penjelasan">9. Menguji Kesetiaan Penjelasan</h2>
+<p>Penjelasan yang terlihat masuk akal belum tentu sesuai dengan cara kerja model. Uji sederhananya adalah <strong>deletion test</strong>: hapus kata yang dianggap paling penting, lalu bandingkan dengan menghapus kata acak.</p>
+<div class="highlight"><pre><span></span><code><span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
+<span class="n">contoh</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s2">"label"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"Emergency"</span><span class="p">][</span><span class="s2">"text"</span><span class="p">]</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">20</span><span class="p">)</span>
+
+<span class="n">turun_penting</span><span class="p">,</span> <span class="n">turun_acak</span> <span class="o">=</span> <span class="p">[],</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">contoh</span><span class="p">:</span>
+    <span class="n">p</span><span class="p">,</span> <span class="n">skor</span> <span class="o">=</span> <span class="n">occlusion</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
+    <span class="n">kata_t</span> <span class="o">=</span> <span class="n">t</span><span class="o">.</span><span class="n">split</span><span class="p">()</span>
+    <span class="n">penting</span> <span class="o">=</span> <span class="nb">sorted</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">kata_t</span><span class="p">)),</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">i</span><span class="p">:</span> <span class="o">-</span><span class="n">skor</span><span class="p">[</span><span class="n">i</span><span class="p">][</span><span class="mi">1</span><span class="p">])[:</span><span class="mi">3</span><span class="p">]</span>
+    <span class="n">acak</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">choice</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">kata_t</span><span class="p">),</span> <span class="mi">3</span><span class="p">,</span> <span class="n">replace</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+    <span class="n">hapus</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">idx</span><span class="p">:</span> <span class="s2">" "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">k</span> <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">kata_t</span><span class="p">)</span> <span class="k">if</span> <span class="n">i</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">idx</span><span class="p">)</span>
+    <span class="n">p_penting</span><span class="p">,</span> <span class="n">p_acak</span> <span class="o">=</span> <span class="n">prob_bert</span><span class="p">([</span><span class="n">hapus</span><span class="p">(</span><span class="n">penting</span><span class="p">),</span> <span class="n">hapus</span><span class="p">(</span><span class="n">acak</span><span class="p">)])[:,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="n">turun_penting</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">p</span> <span class="o">-</span> <span class="n">p_penting</span><span class="p">)</span>
+    <span class="n">turun_acak</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">p</span> <span class="o">-</span> <span class="n">p_acak</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Penurunan rata-rata, 3 kata terpenting: </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">turun_penting</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Penurunan rata-rata, 3 kata acak      : </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">turun_acak</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Penurunan rata-rata, 3 kata terpenting: 0.421
+Penurunan rata-rata, 3 kata acak      : 0.210
+</code></pre></div>
+<blockquote>
+<p>Kata terpenting di sini dipilih dengan occlusion, yang juga bekerja dengan menghapus kata, dan sebagian kalimat berasal dari data training. Untuk penelitian, ulangi uji ini pada data test dan bandingkan beberapa metode penjelasan.</p>
+</blockquote>
+<p>Penurunan yang lebih besar pada kata terpenting menunjukkan bahwa penjelasan memang berhubungan dengan perilaku model.</p>
+<h2 id="10-menemukan-jalan-pintas-model">10. Menemukan Jalan Pintas Model</h2>
+<p>XAI berguna untuk mencari <em>shortcut</em>, yaitu petunjuk dangkal yang dipakai model. Kita dapat mengujinya dengan pasangan kalimat:</p>
+<div class="highlight"><pre><span></span><code><span class="n">pasangan</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s2">"Rumah kami terendam, kirim perahu"</span><span class="p">,</span> <span class="s2">"Tolong, rumah kami terendam, kirim perahu"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Mari jaga kebersihan sungai"</span><span class="p">,</span> <span class="s2">"Tolong mari jaga kebersihan sungai"</span><span class="p">),</span>
+    <span class="p">(</span><span class="s2">"Kami butuh evakuasi"</span><span class="p">,</span> <span class="s2">"Kami tidak butuh evakuasi"</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="k">for</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="ow">in</span> <span class="n">pasangan</span><span class="p">:</span>
+    <span class="n">pa</span><span class="p">,</span> <span class="n">pb</span> <span class="o">=</span> <span class="n">prob_bert</span><span class="p">([</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">])[:,</span> <span class="mi">1</span><span class="p">]</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">pa</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">a</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">pb</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">b</span><span class="si">}</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>0.912  Rumah kami terendam, kirim perahu
+0.935  Tolong, rumah kami terendam, kirim perahu
+
+0.137  Mari jaga kebersihan sungai
+0.252  Tolong mari jaga kebersihan sungai
+
+0.546  Kami butuh evakuasi
+0.622  Kami tidak butuh evakuasi
+</code></pre></div>
+<p>Dari pasangan ini terlihat dua hal:</p>
+<ul>
+<li><strong>Kata <em>tolong</em></strong> menaikkan skor imbauan kebersihan sungai, tetapi tidak cukup untuk mengubah labelnya.</li>
+<li><strong>Negasi gagal dipahami.</strong> “Kami tidak butuh evakuasi” mendapat skor di atas 0,5, bahkan lebih tinggi daripada “Kami butuh evakuasi”. Data latihan kita tidak memiliki contoh negasi seperti itu.</li>
+</ul>
+<p>Perbaikannya bukan mengganti metode XAI, melainkan menambah contoh negasi ke data training dan mengujinya kembali. Kemampuan arsitektur untuk memahami konteks tidak menjamin model hasil fine-tuning kita memakainya dengan benar.</p>
+<h2 id="11-memilih-metode">11. Memilih Metode</h2>
+<table>
+<thead>
+<tr>
+<th>Metode</th>
+<th>Kelebihan</th>
+<th>Keterbatasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Koefisien linear</td>
+<td>Tepat dan cepat</td>
+<td>Hanya untuk model linear</td>
+</tr>
+<tr>
+<td>Occlusion</td>
+<td>Sangat mudah dipahami</td>
+<td>Mengabaikan kerja sama antarkata</td>
+</tr>
+<tr>
+<td>LIME</td>
+<td>Dapat dipakai untuk model apa pun</td>
+<td>Bergantung pada pengacakan</td>
+</tr>
+<tr>
+<td>SHAP</td>
+<td>Dasar teori kuat</td>
+<td>Lambat untuk teks panjang</td>
+</tr>
+<tr>
+<td>Attention</td>
+<td>Tersedia langsung</td>
+<td>Belum tentu mencerminkan alasan prediksi</td>
+</tr>
+</tbody>
+</table>
+<p>Untuk pemula: mulai dari koefisien baseline dan occlusion, lalu gunakan LIME atau SHAP untuk contoh terpilih.</p>
+<h2 id="12-menampilkan-penjelasan-kepada-pengguna">12. Menampilkan Penjelasan kepada Pengguna</h2>
+<ul>
+<li>Gunakan kalimat sederhana, misalnya “Kata yang paling memengaruhi: <em>terjebak</em>, <em>naik</em>”.</li>
+<li>Tampilkan sebagai petunjuk, bukan bukti bahwa laporan benar.</li>
+<li>Sediakan tombol untuk melaporkan prediksi yang keliru.</li>
+<li>Jangan memilih hanya contoh penjelasan yang terlihat bagus dalam laporan penelitian.</li>
+</ul>
+<h2 id="13-kesalahan-umum">13. Kesalahan Umum</h2>
+<ol>
+<li>Menganggap penjelasan model sebagai hubungan sebab-akibat di dunia nyata.</li>
+<li>Menyimpulkan perilaku global dari satu contoh.</li>
+<li>Hanya memakai attention weights sebagai penjelasan.</li>
+<li>Tidak menguji kestabilan dan kesetiaan penjelasan.</li>
+<li>Merasa model pasti benar karena penjelasannya terdengar meyakinkan.</li>
+</ol>
+<h2 id="14-latihan">14. Latihan</h2>
+<h3 id="latihan-1-koefisien">Latihan 1 — Koefisien</h3>
+<p>Tampilkan 15 kata teratas untuk setiap kelas. Kata mana yang menurut Anda seharusnya tidak berpengaruh?</p>
+<h3 id="latihan-2-analisis-kesalahan">Latihan 2 — Analisis kesalahan</h3>
+<p>Pilih dua kalimat yang salah diprediksi IndoBERT, lalu jelaskan dengan occlusion.</p>
+<h3 id="latihan-3-membandingkan-metode">Latihan 3 — Membandingkan metode</h3>
+<p>Bandingkan tiga kata teratas dari occlusion dan LIME untuk lima kalimat. Seberapa sering hasilnya sama?</p>
+<h3 id="latihan-4-pasangan-kalimat">Latihan 4 — Pasangan kalimat</h3>
+<p>Buat lima pasangan kalimat yang hanya berbeda satu kata untuk menguji negasi, waktu, dan pelaku.</p>
+<details class="tip">
+<summary>Petunjuk</summary>
+<p>Contoh pasangan waktu: “Kami <strong>sedang</strong> terjebak” dan “Kami <strong>pernah</strong> terjebak”.</p>
+</details>
+<h2 id="15-checklist-penguasaan">15. Checklist Penguasaan</h2>
+<ul>
+<li>[ ] Saya dapat membedakan penjelasan global dan lokal.</li>
+<li>[ ] Saya dapat membaca koefisien Logistic Regression.</li>
+<li>[ ] Saya dapat menjalankan occlusion dan LIME.</li>
+<li>[ ] Saya memahami ide Shapley value.</li>
+<li>[ ] Saya mengetahui batasan attention sebagai penjelasan.</li>
+<li>[ ] Saya dapat melakukan deletion test.</li>
+<li>[ ] Saya dapat mencari shortcut dengan pasangan kalimat.</li>
+</ul>
+<h2 id="16-ringkasan">16. Ringkasan</h2>
+<ul>
+<li>XAI membantu memeriksa apakah model memakai petunjuk yang masuk akal.</li>
+<li>Model linear dapat dijelaskan langsung; IndoBERT membutuhkan metode post-hoc.</li>
+<li>Occlusion, LIME, dan SHAP menjawab pertanyaan serupa dengan cara berbeda.</li>
+<li>Penjelasan harus diuji, bukan langsung dipercaya.</li>
+<li>Langkah berikutnya adalah <strong>REST API</strong>, agar model dapat dipakai aplikasi lain.</li>
+</ul>
+<h2 id="referensi">Referensi</h2>
+<ul>
+<li>Ribeiro, M. T., Singh, S., &amp; Guestrin, C. (2016). <em>"Why Should I Trust You?": Explaining the Predictions of Any Classifier</em>. KDD.</li>
+<li>Lundberg, S. M., &amp; Lee, S.-I. (2017). <em>A Unified Approach to Interpreting Model Predictions</em>. NeurIPS.</li>
+<li>Jain, S., &amp; Wallace, B. C. (2019). <em>Attention is not Explanation</em>. NAACL.</li>
+<li>Wiegreffe, S., &amp; Pinter, Y. (2019). <em>Attention is not not Explanation</em>. EMNLP.</li>
+</ul>
 
 
 
@@ -1660,9 +2849,9 @@
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   Back to top
 </button>
         
@@ -1672,13 +2861,13 @@
   
     
       
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
           <a href="../19-imbalanced-dataset/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Imbalanced Dataset">
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
             </div>
             <div class="md-footer__title">
               <span class="md-footer__direction">
@@ -1703,7 +2892,7 @@
             </div>
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
             </div>
           </a>
         
@@ -1735,7 +2924,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
@@ -1745,5 +2934,7 @@
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

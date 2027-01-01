@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="en" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="en" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,6 +6,10 @@
       
       
       
+        <link rel="prev" href="../14-IndoBERT/">
+      
+      
+        <link rel="next" href="../16-eksperimen-penelitian/">
       
       
         
@@ -19,7 +20,7 @@
     
     
       
-        <title>15 fine tuning IndoBERT - Topekox Belajar</title>
+        <title>Fine-Tuning IndoBERT - Topekox Belajar</title>
       
     
     
@@ -47,7 +48,17 @@
 
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -65,6 +76,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#fine-tuning-indobert-untuk-klasifikasi-tweet-darurat" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -80,12 +96,12 @@
     <a href="../../.." title="Topekox Belajar" class="md-header__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -97,7 +113,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              15 fine tuning IndoBERT
+              Fine-Tuning IndoBERT
             
           </span>
         </div>
@@ -110,30 +126,30 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to system preference" type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
@@ -149,30 +165,30 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -202,7 +218,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -214,13 +230,13 @@
     <a href="../../.." title="Topekox Belajar" class="md-nav__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     Topekox Belajar
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -253,26 +269,23 @@
       
   
   
+    
   
   
+  
     
     
     
     
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-      
-    
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
-      
-        
-        
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -290,7 +303,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_2">
             <span class="md-nav__icon md-icon"></span>
             
@@ -299,7 +312,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -339,14 +352,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -376,7 +387,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -504,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Text Representation & TF-IDF
+    Text Representation &amp; TF-IDF
   
 
     
@@ -592,14 +603,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3">
         
           
           <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
@@ -629,7 +638,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -733,14 +742,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4">
         
           
           <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
@@ -770,7 +777,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -868,20 +875,20 @@
                 
   
   
+    
   
   
+  
     
     
     
     
-      
     
-    
-    <li class="md-nav__item md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" checked="">
         
           
           <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
@@ -902,7 +909,7 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="true">
           <label class="md-nav__title" for="__nav_2_5">
             <span class="md-nav__icon md-icon"></span>
             
@@ -911,7 +918,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -945,10 +952,37 @@
                 
   
   
+    
   
   
-    <li class="md-nav__item">
-      <a href="../15-fine-tuningIndoBERT.md" class="md-nav__link">
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fine-Tuning IndoBERT
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
         
   
   
@@ -964,6 +998,381 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-apa-yang-terjadi-saat-fine-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Apa yang Terjadi saat Fine-Tuning?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Apa yang Terjadi saat Fine-Tuning?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#istilah-penting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Istilah penting
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-menyiapkan-dataset-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Menyiapkan Dataset Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Menyiapkan Dataset Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-mengubah-label-menjadi-angka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Mengubah label menjadi angka
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-membagi-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Membagi data
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-tokenisasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Tokenisasi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Tokenisasi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-membuat-dataloader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Membuat DataLoader
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-memuat-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Memuat Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-fungsi-evaluasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Fungsi Evaluasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-training-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Training Loop
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Training Loop">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-memahami-setiap-langkah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Memahami setiap langkah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-evaluasi-pada-data-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Evaluasi pada Data Test
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Evaluasi pada Data Test">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-melihat-prediksi-yang-paling-ragu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Melihat prediksi yang paling ragu
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-mencoba-kalimat-baru" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Mencoba Kalimat Baru
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-menyimpan-dan-memuat-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Menyimpan dan Memuat Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-alternatif-trainer-dari-hugging-face" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Alternatif: Trainer dari Hugging Face
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-memilih-hyperparameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Memilih Hyperparameter
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-mengenali-overfitting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Mengenali Overfitting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-masalah-yang-sering-terjadi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Masalah yang Sering Terjadi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-learning-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Learning rate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-menambah-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Menambah data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membekukan-indobert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membekukan IndoBERT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-mencari-kelemahan-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Mencari kelemahan model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
     </li>
   
 
@@ -1043,14 +1452,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6">
         
           
           <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
@@ -1080,7 +1487,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1184,14 +1591,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7">
         
           
           <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
@@ -1221,7 +1626,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1315,6 +1720,89 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8">
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lanjutan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-lanjutan/24-jenis-bantuan-dan-lokasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jenis Bantuan dan Lokasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1332,20 +1820,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1372,7 +1855,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1384,14 +1867,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
         
           
           <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
@@ -1421,7 +1902,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1530,7 +2011,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1539,6 +2020,371 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-apa-yang-terjadi-saat-fine-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Apa yang Terjadi saat Fine-Tuning?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Apa yang Terjadi saat Fine-Tuning?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#istilah-penting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Istilah penting
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-menyiapkan-dataset-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Menyiapkan Dataset Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Menyiapkan Dataset Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#21-mengubah-label-menjadi-angka" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.1 Mengubah label menjadi angka
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#22-membagi-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2.2 Membagi data
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-tokenisasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Tokenisasi
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Tokenisasi">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-membuat-dataloader" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Membuat DataLoader
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-memuat-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Memuat Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-fungsi-evaluasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Fungsi Evaluasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-training-loop" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Training Loop
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Training Loop">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#61-memahami-setiap-langkah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Memahami setiap langkah
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-evaluasi-pada-data-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Evaluasi pada Data Test
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="7. Evaluasi pada Data Test">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#71-melihat-prediksi-yang-paling-ragu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Melihat prediksi yang paling ragu
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-mencoba-kalimat-baru" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Mencoba Kalimat Baru
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-menyimpan-dan-memuat-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Menyimpan dan Memuat Model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-alternatif-trainer-dari-hugging-face" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Alternatif: Trainer dari Hugging Face
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-memilih-hyperparameter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Memilih Hyperparameter
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-mengenali-overfitting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Mengenali Overfitting
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-masalah-yang-sering-terjadi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Masalah yang Sering Terjadi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-learning-rate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Learning rate
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-menambah-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Menambah data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membekukan-indobert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membekukan IndoBERT
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-mencari-kelemahan-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Mencari kelemahan model
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1556,6 +2402,64 @@
   
 
 
+  <nav class="md-path" aria-label="Navigation">
+    <ol class="md-path__list">
+      
+        
+  
+  
+    <li class="md-path__item">
+      <a href="../../.." class="md-path__link">
+        
+  <span class="md-ellipsis">
+    Home
+  </span>
+
+      </a>
+    </li>
+  
+
+      
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../../" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    Disaster AI System
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+    
+    
+      <li class="md-path__item">
+        <a href="../14-IndoBERT/" class="md-path__link">
+          
+  <span class="md-ellipsis">
+    IndoBert
+  </span>
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ol>
+  </nav>
+
               
               <article class="md-content__inner md-typeset">
                 
@@ -1563,9 +2467,752 @@
 
 
 
-  <h1>15 fine tuning IndoBERT</h1>
+<h1 id="fine-tuning-indobert-untuk-klasifikasi-tweet-darurat">Fine-Tuning IndoBERT untuk Klasifikasi Tweet Darurat</h1>
+<p>Pada materi ini kita melatih IndoBERT agar dapat membedakan <code>Emergency</code> dan <code>Non-Emergency</code>. Prosesnya dimulai dari membuat dataset latihan, melakukan tokenisasi, training, evaluasi, hingga menyimpan model untuk dipakai pada REST API.</p>
+<h2 id="tujuan-pembelajaran">Tujuan Pembelajaran</h2>
+<p>Setelah mempelajari materi ini, Anda diharapkan mampu:</p>
+<ol>
+<li>Menyiapkan dataset dan membaginya menjadi train, validation, dan test.</li>
+<li>Melakukan tokenisasi dalam bentuk batch.</li>
+<li>Menulis training loop fine-tuning dengan PyTorch.</li>
+<li>Memilih checkpoint terbaik memakai data validation.</li>
+<li>Mengevaluasi model pada data test.</li>
+<li>Menyimpan dan memuat kembali model.</li>
+<li>Mengenali overfitting dan memilih hyperparameter awal yang wajar.</li>
+</ol>
+<h2 id="prasyarat">Prasyarat</h2>
+<ul>
+<li>Materi <strong>IndoBERT</strong> dan <strong>Evaluasi NLP Klasifikasi Text</strong>.</li>
+<li>GPU sangat membantu, tetapi contoh kecil di materi ini dapat dijalankan pada CPU.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>torch<span class="w"> </span>transformers<span class="w"> </span>accelerate<span class="w"> </span>scikit-learn<span class="w"> </span>pandas
+</code></pre></div>
+<blockquote>
+<p><strong>Tidak memiliki GPU?</strong> Anda dapat memakai Google Colab dengan runtime GPU. Jangan mengunggah data pribadi atau data penelitian yang aksesnya dibatasi ke layanan pihak ketiga tanpa izin.</p>
+</blockquote>
+<h2 id="1-apa-yang-terjadi-saat-fine-tuning">1. Apa yang Terjadi saat Fine-Tuning?</h2>
+<div class="highlight"><pre><span></span><code>Tweet
+  ↓
+Tokenizer IndoBERT
+  ↓
+IndoBERT (bobot awal dari pre-training)      ← diperbarui sedikit
+  ↓
+Layer klasifikasi (bobot awal acak)          ← belajar dari nol
+  ↓
+Emergency / Non-Emergency
+</code></pre></div>
+<p>Learning rate dibuat kecil, misalnya <code>2e-5</code>, agar pengetahuan bahasa yang sudah dimiliki IndoBERT tidak rusak.</p>
+<h3 id="istilah-penting">Istilah penting</h3>
+<table>
+<thead>
+<tr>
+<th>Istilah</th>
+<th>Penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Epoch</td>
+<td>Satu kali melewati seluruh data training.</td>
+</tr>
+<tr>
+<td>Batch size</td>
+<td>Jumlah contoh yang diproses sebelum bobot diperbarui.</td>
+</tr>
+<tr>
+<td>Learning rate</td>
+<td>Besar langkah pembaruan bobot.</td>
+</tr>
+<tr>
+<td>Warmup</td>
+<td>Learning rate dinaikkan perlahan pada awal training.</td>
+</tr>
+<tr>
+<td>Checkpoint</td>
+<td>Salinan bobot model pada suatu waktu.</td>
+</tr>
+<tr>
+<td>Seed</td>
+<td>Angka awal pengacakan agar eksperimen lebih mudah diulang.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-menyiapkan-dataset-latihan">2. Menyiapkan Dataset Latihan</h2>
+<p>Dataset berikut berisi 80 kalimat <strong>buatan</strong> untuk belajar, terdiri dari 40 <code>Emergency</code> dan 40 <code>Non-Emergency</code>. Kalimat ini bukan tweet asli dan bukan data penelitian.</p>
+<p>Data sengaja memuat kasus sulit. Ada kalimat <code>Non-Emergency</code> yang memakai kata <em>tolong</em> atau <em>bantuan</em>, dan ada kalimat <code>Emergency</code> tanpa kata <em>tolong</em>.</p>
+<details class="example">
+<summary>Kode dataset latihan (klik untuk membuka)</summary>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
 
+<span class="n">emergency</span> <span class="o">=</span> <span class="s2">"""</span><span class="se">\</span>
+<span class="s2">Tolong, rumah kami terendam banjir dan kami tidak bisa keluar</span>
+<span class="s2">Kami terjebak di atap rumah, tolong kirim perahu karet</span>
+<span class="s2">Air sudah sedada, ada lansia dan bayi di dalam rumah</span>
+<span class="s2">Butuh evakuasi segera, longsor menutup jalan ke dusun kami</span>
+<span class="s2">Ada warga tertimbun longsor, mohon kirim alat berat</span>
+<span class="s2">Mohon bantuan obat, ibu saya sesak napas di pengungsian</span>
+<span class="s2">Posko kami kehabisan air bersih sejak kemarin</span>
+<span class="s2">Tiga hari belum ada makanan masuk ke desa kami</span>
+<span class="s2">Bayi kami butuh susu dan popok di posko darurat</span>
+<span class="s2">Istri saya mau melahirkan, jalan terputus, butuh ambulans</span>
+<span class="s2">Kakak saya hilang terseret arus, tolong bantu cari</span>
+<span class="s2">Kami 12 orang terisolasi di lantai dua sekolah</span>
+<span class="s2">Api sudah dekat rumah warga, butuh pemadam sekarang</span>
+<span class="s2">Bangunan runtuh dan masih ada orang di dalam</span>
+<span class="s2">Tolong jemput nenek kami, beliau tidak bisa berjalan</span>
+<span class="s2">Perahu belum datang, air terus naik ke lantai dua</span>
+<span class="s2">Butuh tenda, kami tidur di pinggir jalan setelah gempa</span>
+<span class="s2">Korban luka parah belum mendapat pertolongan medis</span>
+<span class="s2">Kami kehabisan insulin, mohon bantuan tenaga medis</span>
+<span class="s2">Anak saya terjepit reruntuhan, tolong cepat datang</span>
+<span class="s2">Listrik padam dan pasien di klinik butuh oksigen</span>
+<span class="s2">Rumah kami hanyut, kami berlindung di atas pohon</span>
+<span class="s2">Siapa pun yang punya perahu, tolong jemput keluarga kami</span>
+<span class="s2">Desa kami terisolasi, stok beras habis malam ini</span>
+<span class="s2">Mohon dikirim selimut, banyak anak kedinginan di tenda</span>
+<span class="s2">tlg kirim bantuan ke kampung kami, blm ada yg datang</span>
+<span class="s2">min tolong, air masuk rumah, ortu sy sakit ga bisa jalan</span>
+<span class="s2">Ada puluhan orang terjebak di masjid karena banjir bandang</span>
+<span class="s2">Kami butuh tim penyelamat, tebing di belakang rumah retak dan runtuh</span>
+<span class="s2">Dua orang tenggelam, segera kirim tim SAR</span>
+<span class="s2">Pengungsi mulai diare, kami perlu obat dan dokter</span>
+<span class="s2">Jembatan putus, orang sakit di desa kami tidak bisa dirujuk</span>
+<span class="s2">Tolong hubungi petugas, tetangga kami terkurung di dalam rumah</span>
+<span class="s2">Asap sangat tebal, kami sulit bernapas dan butuh masker</span>
+<span class="s2">Ayah saya tertimpa tembok saat gempa, butuh ambulans</span>
+<span class="s2">Kami masih menunggu evakuasi, baterai ponsel hampir habis</span>
+<span class="s2">Tidak ada air minum untuk 200 pengungsi di lapangan</span>
+<span class="s2">Mobil kami terseret banjir, masih ada penumpang di dalam</span>
+<span class="s2">Butuh kursi roda dan perahu untuk mengungsikan warga difabel</span>
+<span class="s2">Gelombang tinggi menghantam rumah, kami perlu dijemput sekarang</span>
+<span class="s2">"""</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
 
+<span class="n">non_emergency</span> <span class="o">=</span> <span class="s2">"""</span><span class="se">\</span>
+<span class="s2">Hujan turun sejak pagi di Kota Palu</span>
+<span class="s2">Saya sedang membaca berita tentang banjir</span>
+<span class="s2">Pemerintah membahas anggaran penanggulangan bencana</span>
+<span class="s2">Banjir di kecamatan sebelah sudah surut</span>
+<span class="s2">Jalan utama kembali dibuka setelah longsor dibersihkan</span>
+<span class="s2">Terima kasih atas bantuan yang sudah kami terima</span>
+<span class="s2">Semoga para korban gempa diberi kekuatan</span>
+<span class="s2">Tolong jangan buang sampah ke sungai agar tidak banjir</span>
+<span class="s2">BMKG mencatat gempa magnitudo 4,2 tidak berpotensi tsunami</span>
+<span class="s2">Webinar mitigasi bencana akan diadakan hari Sabtu</span>
+<span class="s2">Relawan menyalurkan bantuan ke posko pengungsian kemarin</span>
+<span class="s2">Tolong bagikan info jadwal donor darah minggu depan</span>
+<span class="s2">Cuaca hari ini cerah dan angin sepoi-sepoi</span>
+<span class="s2">Film tentang tsunami itu sangat mengharukan</span>
+<span class="s2">Mahasiswa meneliti pola banjir di Makassar</span>
+<span class="s2">Warga sudah kembali ke rumah setelah air surut</span>
+<span class="s2">Kapan proyek tanggul sungai ini selesai dibangun</span>
+<span class="s2">Listrik sudah menyala kembali di seluruh kota</span>
+<span class="s2">Kami membuka donasi untuk pembangunan sekolah</span>
+<span class="s2">Latihan evakuasi gempa di kantor berjalan lancar</span>
+<span class="s2">Harga beras naik setelah musim hujan</span>
+<span class="s2">Banjir tahun lalu menjadi pelajaran bagi kita semua</span>
+<span class="s2">Petugas memasang rambu jalur evakuasi di pantai</span>
+<span class="s2">Tolong rekomendasi jas hujan yang bagus dong</span>
+<span class="s2">Macet banget gara-gara genangan air di jalan</span>
+<span class="s2">Berita longsor tadi pagi ternyata hoaks</span>
+<span class="s2">Bupati meninjau lokasi bekas kebakaran</span>
+<span class="s2">Tim SAR mendapat penghargaan dari gubernur</span>
+<span class="s2">Alhamdulillah semua keluarga kami selamat dan sehat</span>
+<span class="s2">Sekolah libur karena halaman tergenang air</span>
+<span class="s2">Buku tentang mitigasi gempa ini bagus sekali</span>
+<span class="s2">Gunung itu kini berstatus normal</span>
+<span class="s2">Stok obat di posko sudah mencukupi</span>
+<span class="s2">Kemarin ikut pelatihan pertolongan pertama, seru sekali</span>
+<span class="s2">Hujan bikin kangen kampung halaman</span>
+<span class="s2">Diskusi publik soal tata kota dan banjir malam ini</span>
+<span class="s2">min, tolong info jam buka kantor BPBD ya</span>
+<span class="s2">Jembatan darurat sudah bisa dilewati kendaraan kecil</span>
+<span class="s2">Kebakaran hutan tahun ini menurun dibanding tahun lalu</span>
+<span class="s2">Evakuasi sudah selesai dan semua warga aman</span>
+<span class="s2">"""</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span><span class="o">.</span><span class="n">splitlines</span><span class="p">()</span>
+
+<span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"data"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span>
+    <span class="s2">"text"</span><span class="p">:</span> <span class="n">emergency</span> <span class="o">+</span> <span class="n">non_emergency</span><span class="p">,</span>
+    <span class="s2">"label"</span><span class="p">:</span> <span class="p">[</span><span class="s2">"Emergency"</span><span class="p">]</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">emergency</span><span class="p">)</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"Non-Emergency"</span><span class="p">]</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">non_emergency</span><span class="p">),</span>
+<span class="p">})</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span><span class="s2">"data/tweet_demo.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+</code></pre></div>
+</details>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/tweet_demo.csv"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Jumlah data:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"label"</span><span class="p">]</span><span class="o">.</span><span class="n">value_counts</span><span class="p">()</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">sample</span><span class="p">(</span><span class="mi">4</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Jumlah data: 80
+label
+Emergency        40
+Non-Emergency    40
+                                                       text         label
+               Tolong rekomendasi jas hujan yang bagus dong Non-Emergency
+ Ada puluhan orang terjebak di masjid karena banjir bandang     Emergency
+Jembatan putus, orang sakit di desa kami tidak bisa dirujuk     Emergency
+                 Sekolah libur karena halaman tergenang air Non-Emergency
+</code></pre></div>
+<p>File <code>data/tweet_demo.csv</code> juga dipakai pada materi selanjutnya.</p>
+<h3 id="21-mengubah-label-menjadi-angka">2.1 Mengubah label menjadi angka</h3>
+<div class="highlight"><pre><span></span><code><span class="n">label2id</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"Non-Emergency"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"Emergency"</span><span class="p">:</span> <span class="mi">1</span><span class="p">}</span>
+<span class="n">id2label</span> <span class="o">=</span> <span class="p">{</span><span class="mi">0</span><span class="p">:</span> <span class="s2">"Non-Emergency"</span><span class="p">,</span> <span class="mi">1</span><span class="p">:</span> <span class="s2">"Emergency"</span><span class="p">}</span>
+
+<span class="n">df</span><span class="p">[</span><span class="s2">"y"</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"label"</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">label2id</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"label"</span><span class="p">)[</span><span class="s2">"y"</span><span class="p">]</span><span class="o">.</span><span class="n">first</span><span class="p">()</span><span class="o">.</span><span class="n">to_string</span><span class="p">())</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>label
+Emergency        1
+Non-Emergency    0
+</code></pre></div>
+<h3 id="22-membagi-data">2.2 Membagi data</h3>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">train_test_split</span>
+
+<span class="n">train_df</span><span class="p">,</span> <span class="n">sisa</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span>
+    <span class="n">df</span><span class="p">,</span> <span class="n">test_size</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span> <span class="n">stratify</span><span class="o">=</span><span class="n">df</span><span class="p">[</span><span class="s2">"y"</span><span class="p">],</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+<span class="n">val_df</span><span class="p">,</span> <span class="n">test_df</span> <span class="o">=</span> <span class="n">train_test_split</span><span class="p">(</span>
+    <span class="n">sisa</span><span class="p">,</span> <span class="n">test_size</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">stratify</span><span class="o">=</span><span class="n">sisa</span><span class="p">[</span><span class="s2">"y"</span><span class="p">],</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">nama</span><span class="p">,</span> <span class="n">d</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">"train"</span><span class="p">,</span> <span class="n">train_df</span><span class="p">),</span> <span class="p">(</span><span class="s2">"validation"</span><span class="p">,</span> <span class="n">val_df</span><span class="p">),</span> <span class="p">(</span><span class="s2">"test"</span><span class="p">,</span> <span class="n">test_df</span><span class="p">)]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">nama</span><span class="si">:</span><span class="s2">10s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">d</span><span class="p">)</span><span class="si">:</span><span class="s2">2d</span><span class="si">}</span><span class="s2"> data | Emergency: </span><span class="si">{</span><span class="n">d</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>train      56 data | Emergency: 28
+validation 12 data | Emergency: 6
+test       12 data | Emergency: 6
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Bagian</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Train</td>
+<td>Memperbarui bobot model.</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>Memilih epoch dan hyperparameter.</td>
+</tr>
+<tr>
+<td>Test</td>
+<td>Evaluasi akhir; dipakai satu kali setelah semua keputusan dibuat.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-tokenisasi">3. Tokenisasi</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">torch</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoTokenizer</span>
+
+<span class="n">NAMA_MODEL</span> <span class="o">=</span> <span class="s2">"indobenchmark/indobert-base-p1"</span>
+<span class="n">REVISI</span> <span class="o">=</span> <span class="s2">"refs/pr/5"</span>          <span class="c1"># versi dengan bobot safetensors</span>
+
+<span class="n">tokenizer</span> <span class="o">=</span> <span class="n">AutoTokenizer</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">NAMA_MODEL</span><span class="p">)</span>
+
+<span class="n">panjang</span> <span class="o">=</span> <span class="n">train_df</span><span class="p">[</span><span class="s2">"text"</span><span class="p">]</span><span class="o">.</span><span class="n">apply</span><span class="p">(</span><span class="k">lambda</span> <span class="n">t</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">tokenizer</span><span class="p">(</span><span class="n">t</span><span class="p">)[</span><span class="s2">"input_ids"</span><span class="p">]))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Rata-rata token:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">panjang</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span> <span class="mi">1</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Token terpanjang:"</span><span class="p">,</span> <span class="n">panjang</span><span class="o">.</span><span class="n">max</span><span class="p">())</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Rata-rata token: 10.6
+Token terpanjang: 15
+</code></pre></div>
+<p>Semua kalimat jauh lebih pendek daripada 32 token, jadi <code>max_length=32</code> aman untuk data ini. Tweet asli dapat lebih panjang; ulangi pemeriksaan ini pada data Anda.</p>
+<h3 id="31-membuat-dataloader">3.1 Membuat DataLoader</h3>
+<p><code>DataLoader</code> membagi data menjadi batch. Fungsi <code>collate</code> melakukan tokenisasi dan padding untuk setiap batch.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">torch.utils.data</span><span class="w"> </span><span class="kn">import</span> <span class="n">DataLoader</span>
+
+<span class="n">MAX_LENGTH</span> <span class="o">=</span> <span class="mi">32</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">collate</span><span class="p">(</span><span class="n">baris</span><span class="p">):</span>
+    <span class="n">teks</span><span class="p">,</span> <span class="n">y</span> <span class="o">=</span> <span class="nb">zip</span><span class="p">(</span><span class="o">*</span><span class="n">baris</span><span class="p">)</span>
+    <span class="n">enc</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">teks</span><span class="p">),</span> <span class="n">padding</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">truncation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                    <span class="n">max_length</span><span class="o">=</span><span class="n">MAX_LENGTH</span><span class="p">,</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span>
+    <span class="n">enc</span><span class="p">[</span><span class="s2">"labels"</span><span class="p">]</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">tensor</span><span class="p">(</span><span class="n">y</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">enc</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">buat_loader</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">batch_size</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span> <span class="n">shuffle</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"text"</span><span class="p">],</span> <span class="n">d</span><span class="p">[</span><span class="s2">"y"</span><span class="p">]))</span>
+    <span class="k">return</span> <span class="n">DataLoader</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="n">batch_size</span><span class="o">=</span><span class="n">batch_size</span><span class="p">,</span> <span class="n">shuffle</span><span class="o">=</span><span class="n">shuffle</span><span class="p">,</span>
+                      <span class="n">collate_fn</span><span class="o">=</span><span class="n">collate</span><span class="p">)</span>
+
+<span class="n">batch</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="nb">iter</span><span class="p">(</span><span class="n">buat_loader</span><span class="p">(</span><span class="n">train_df</span><span class="p">)))</span>
+<span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">batch</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">k</span><span class="si">:</span><span class="s2">15s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="nb">tuple</span><span class="p">(</span><span class="n">v</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>input_ids       (8, 14)
+token_type_ids  (8, 14)
+attention_mask  (8, 14)
+labels          (8,)
+</code></pre></div>
+<h2 id="4-memuat-model">4. Memuat Model</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoModelForSequenceClassification</span><span class="p">,</span> <span class="n">set_seed</span>
+
+<span class="n">set_seed</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
+
+<span class="c1"># Memakai GPU NVIDIA jika tersedia; jika tidak, memakai CPU</span>
+<span class="n">device</span> <span class="o">=</span> <span class="s2">"cuda"</span> <span class="k">if</span> <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">is_available</span><span class="p">()</span> <span class="k">else</span> <span class="s2">"cpu"</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">AutoModelForSequenceClassification</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span>
+    <span class="n">NAMA_MODEL</span><span class="p">,</span>
+    <span class="n">revision</span><span class="o">=</span><span class="n">REVISI</span><span class="p">,</span>
+    <span class="n">use_safetensors</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">num_labels</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span>
+    <span class="n">id2label</span><span class="o">=</span><span class="n">id2label</span><span class="p">,</span>
+    <span class="n">label2id</span><span class="o">=</span><span class="n">label2id</span><span class="p">,</span>
+<span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Device:"</span><span class="p">,</span> <span class="n">device</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Parameter yang dilatih:"</span><span class="p">,</span>
+      <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">sum</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">numel</span><span class="p">()</span><span class="w"> </span><span class="k">for</span><span class="w"> </span><span class="n">p</span><span class="w"> </span><span class="ow">in</span><span class="w"> </span><span class="n">model</span><span class="o">.</span><span class="n">parameters</span><span class="p">()</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">p</span><span class="o">.</span><span class="n">requires_grad</span><span class="p">)</span><span class="si">:</span><span class="s2">,</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Device: cpu
+Parameter yang dilatih: 124,442,882
+</code></pre></div>
+<p>Peringatan bahwa <code>classifier</code> baru diinisialisasi adalah hal normal, karena layer tersebut memang belum pernah dilatih.</p>
+<h2 id="5-fungsi-evaluasi">5. Fungsi Evaluasi</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">accuracy_score</span><span class="p">,</span> <span class="n">f1_score</span><span class="p">,</span> <span class="n">recall_score</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">prediksi</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">d</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Mengembalikan probabilitas kelas Emergency."""</span>
+    <span class="n">model</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+    <span class="n">hasil</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+        <span class="k">for</span> <span class="n">batch</span> <span class="ow">in</span> <span class="n">buat_loader</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="n">batch_size</span><span class="o">=</span><span class="mi">16</span><span class="p">):</span>
+            <span class="n">batch</span> <span class="o">=</span> <span class="n">batch</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+            <span class="n">batch</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="s2">"labels"</span><span class="p">)</span>
+            <span class="n">logits</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">batch</span><span class="p">)</span><span class="o">.</span><span class="n">logits</span>
+            <span class="n">hasil</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">logits</span><span class="o">.</span><span class="n">softmax</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)[:,</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">cpu</span><span class="p">())</span>
+    <span class="k">return</span> <span class="n">torch</span><span class="o">.</span><span class="n">cat</span><span class="p">(</span><span class="n">hasil</span><span class="p">)</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">metrik</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">prob</span><span class="p">,</span> <span class="n">ambang</span><span class="o">=</span><span class="mf">0.5</span><span class="p">):</span>
+    <span class="n">pred</span> <span class="o">=</span> <span class="p">(</span><span class="n">prob</span> <span class="o">&gt;=</span> <span class="n">ambang</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span>
+        <span class="s2">"accuracy"</span><span class="p">:</span> <span class="n">accuracy_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">pred</span><span class="p">),</span>
+        <span class="s2">"recall_emergency"</span><span class="p">:</span> <span class="n">recall_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">pred</span><span class="p">),</span>
+        <span class="s2">"macro_f1"</span><span class="p">:</span> <span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">pred</span><span class="p">,</span> <span class="n">average</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">),</span>
+    <span class="p">}</span>
+
+<span class="n">awal</span> <span class="o">=</span> <span class="n">metrik</span><span class="p">(</span><span class="n">val_df</span><span class="p">[</span><span class="s2">"y"</span><span class="p">],</span> <span class="n">prediksi</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">val_df</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Sebelum training:"</span><span class="p">,</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">v</span><span class="p">),</span> <span class="mi">3</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">awal</span><span class="o">.</span><span class="n">items</span><span class="p">()})</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Sebelum training: {'accuracy': 0.5, 'recall_emergency': 1.0, 'macro_f1': 0.333}
+</code></pre></div>
+<p>Angka ini adalah titik awal sebelum model belajar.</p>
+<h2 id="6-training-loop">6. Training Loop</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">copy</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">torch.optim</span><span class="w"> </span><span class="kn">import</span> <span class="n">AdamW</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">get_linear_schedule_with_warmup</span>
+
+<span class="n">EPOCHS</span> <span class="o">=</span> <span class="mi">4</span>
+<span class="n">LR</span> <span class="o">=</span> <span class="mf">2e-5</span>
+
+<span class="n">set_seed</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
+<span class="n">train_loader</span> <span class="o">=</span> <span class="n">buat_loader</span><span class="p">(</span><span class="n">train_df</span><span class="p">,</span> <span class="n">shuffle</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">optimizer</span> <span class="o">=</span> <span class="n">AdamW</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">parameters</span><span class="p">(),</span> <span class="n">lr</span><span class="o">=</span><span class="n">LR</span><span class="p">,</span> <span class="n">weight_decay</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+<span class="n">total_step</span> <span class="o">=</span> <span class="n">EPOCHS</span> <span class="o">*</span> <span class="nb">len</span><span class="p">(</span><span class="n">train_loader</span><span class="p">)</span>
+<span class="n">scheduler</span> <span class="o">=</span> <span class="n">get_linear_schedule_with_warmup</span><span class="p">(</span>
+    <span class="n">optimizer</span><span class="p">,</span> <span class="n">num_warmup_steps</span><span class="o">=</span><span class="nb">int</span><span class="p">(</span><span class="mf">0.1</span> <span class="o">*</span> <span class="n">total_step</span><span class="p">),</span>
+    <span class="n">num_training_steps</span><span class="o">=</span><span class="n">total_step</span><span class="p">)</span>
+
+<span class="n">f1_terbaik</span><span class="p">,</span> <span class="n">bobot_terbaik</span> <span class="o">=</span> <span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="kc">None</span>
+
+<span class="k">for</span> <span class="n">epoch</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">EPOCHS</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+    <span class="n">model</span><span class="o">.</span><span class="n">train</span><span class="p">()</span>
+    <span class="n">total_loss</span> <span class="o">=</span> <span class="mi">0</span>
+    <span class="k">for</span> <span class="n">batch</span> <span class="ow">in</span> <span class="n">train_loader</span><span class="p">:</span>
+        <span class="n">batch</span> <span class="o">=</span> <span class="n">batch</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+        <span class="n">optimizer</span><span class="o">.</span><span class="n">zero_grad</span><span class="p">()</span>
+        <span class="n">loss</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">batch</span><span class="p">)</span><span class="o">.</span><span class="n">loss</span>            <span class="c1"># forward + hitung loss</span>
+        <span class="n">loss</span><span class="o">.</span><span class="n">backward</span><span class="p">()</span>                       <span class="c1"># hitung gradien</span>
+        <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">clip_grad_norm_</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">parameters</span><span class="p">(),</span> <span class="mf">1.0</span><span class="p">)</span>
+        <span class="n">optimizer</span><span class="o">.</span><span class="n">step</span><span class="p">()</span>                      <span class="c1"># perbarui bobot</span>
+        <span class="n">scheduler</span><span class="o">.</span><span class="n">step</span><span class="p">()</span>                      <span class="c1"># perbarui learning rate</span>
+        <span class="n">total_loss</span> <span class="o">+=</span> <span class="n">loss</span><span class="o">.</span><span class="n">item</span><span class="p">()</span>
+
+    <span class="n">m</span> <span class="o">=</span> <span class="n">metrik</span><span class="p">(</span><span class="n">val_df</span><span class="p">[</span><span class="s2">"y"</span><span class="p">],</span> <span class="n">prediksi</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">val_df</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Epoch </span><span class="si">{</span><span class="n">epoch</span><span class="si">}</span><span class="s2"> | loss train </span><span class="si">{</span><span class="n">total_loss</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">train_loader</span><span class="p">)</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> "</span>
+          <span class="sa">f</span><span class="s2">"| val macro-F1 </span><span class="si">{</span><span class="n">m</span><span class="p">[</span><span class="s1">'macro_f1'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> "</span>
+          <span class="sa">f</span><span class="s2">"| val recall Emergency </span><span class="si">{</span><span class="n">m</span><span class="p">[</span><span class="s1">'recall_emergency'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+    <span class="k">if</span> <span class="n">m</span><span class="p">[</span><span class="s2">"macro_f1"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">f1_terbaik</span><span class="p">:</span>            <span class="c1"># simpan checkpoint terbaik</span>
+        <span class="n">f1_terbaik</span> <span class="o">=</span> <span class="n">m</span><span class="p">[</span><span class="s2">"macro_f1"</span><span class="p">]</span>
+        <span class="n">bobot_terbaik</span> <span class="o">=</span> <span class="n">copy</span><span class="o">.</span><span class="n">deepcopy</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">state_dict</span><span class="p">())</span>
+
+<span class="n">model</span><span class="o">.</span><span class="n">load_state_dict</span><span class="p">(</span><span class="n">bobot_terbaik</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Macro-F1 validation terbaik:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">f1_terbaik</span><span class="p">),</span> <span class="mi">3</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Epoch 1 | loss train 0.6032 | val macro-F1 0.916 | val recall Emergency 0.833
+Epoch 2 | loss train 0.3161 | val macro-F1 1.000 | val recall Emergency 1.000
+Epoch 3 | loss train 0.1174 | val macro-F1 1.000 | val recall Emergency 1.000
+Epoch 4 | loss train 0.0532 | val macro-F1 1.000 | val recall Emergency 1.000
+Macro-F1 validation terbaik: 1.0
+</code></pre></div>
+<h3 id="61-memahami-setiap-langkah">6.1 Memahami setiap langkah</h3>
+<table>
+<thead>
+<tr>
+<th>Kode</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>optimizer.zero_grad()</code></td>
+<td>Menghapus gradien dari batch sebelumnya.</td>
+</tr>
+<tr>
+<td><code>model(**batch).loss</code></td>
+<td>Menghitung prediksi dan cross-entropy loss.</td>
+</tr>
+<tr>
+<td><code>loss.backward()</code></td>
+<td>Menghitung gradien.</td>
+</tr>
+<tr>
+<td><code>clip_grad_norm_</code></td>
+<td>Membatasi gradien agar tidak terlalu besar.</td>
+</tr>
+<tr>
+<td><code>optimizer.step()</code></td>
+<td>Memperbarui bobot.</td>
+</tr>
+<tr>
+<td><code>scheduler.step()</code></td>
+<td>Menyesuaikan learning rate.</td>
+</tr>
+</tbody>
+</table>
+<p>Checkpoint dipilih dengan <strong>validation</strong>, bukan test. Jika test dipakai untuk memilih, hasil akhirnya menjadi terlalu optimistis.</p>
+<h2 id="7-evaluasi-pada-data-test">7. Evaluasi pada Data Test</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">classification_report</span><span class="p">,</span> <span class="n">confusion_matrix</span>
+
+<span class="n">y_test</span> <span class="o">=</span> <span class="n">test_df</span><span class="p">[</span><span class="s2">"y"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+<span class="n">prob_test</span> <span class="o">=</span> <span class="n">prediksi</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">test_df</span><span class="p">)</span>
+<span class="n">pred_test</span> <span class="o">=</span> <span class="p">(</span><span class="n">prob_test</span> <span class="o">&gt;=</span> <span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">classification_report</span><span class="p">(</span>
+    <span class="n">y_test</span><span class="p">,</span> <span class="n">pred_test</span><span class="p">,</span> <span class="n">target_names</span><span class="o">=</span><span class="p">[</span><span class="s2">"Non-Emergency"</span><span class="p">,</span> <span class="s2">"Emergency"</span><span class="p">],</span> <span class="n">digits</span><span class="o">=</span><span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Confusion matrix (baris = aktual, kolom = prediksi):"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">confusion_matrix</span><span class="p">(</span><span class="n">y_test</span><span class="p">,</span> <span class="n">pred_test</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>               precision    recall  f1-score   support
+
+Non-Emergency      0.750     1.000     0.857         6
+    Emergency      1.000     0.667     0.800         6
+
+     accuracy                          0.833        12
+    macro avg      0.875     0.833     0.829        12
+ weighted avg      0.875     0.833     0.829        12
+
+Confusion matrix (baris = aktual, kolom = prediksi):
+[[6 0]
+ [2 4]]
+</code></pre></div>
+<p>Skor test lebih rendah daripada validation yang mencapai 1.000. Dua dari enam kalimat <code>Emergency</code> terlewat, atau disebut <em>false negative</em>. Perbedaan ini wajar pada data sekecil ini dan menunjukkan mengapa skor validation tidak boleh dilaporkan sebagai hasil akhir.</p>
+<div class="admonition warning">
+<p class="admonition-title">Jangan menarik kesimpulan dari 12 data</p>
+<p>Test set di atas hanya memuat 12 kalimat. Satu kesalahan saja mengubah accuracy sekitar 8 poin persentase. Kalimatnya juga buatan dan mirip satu sama lain. Penelitian sesungguhnya memerlukan test set yang jauh lebih besar dan berasal dari data nyata.</p>
+</div>
+<h3 id="71-melihat-prediksi-yang-paling-ragu">7.1 Melihat prediksi yang paling ragu</h3>
+<div class="highlight"><pre><span></span><code><span class="n">hasil</span> <span class="o">=</span> <span class="n">test_df</span><span class="p">[[</span><span class="s2">"text"</span><span class="p">,</span> <span class="s2">"label"</span><span class="p">]]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+<span class="n">hasil</span><span class="p">[</span><span class="s2">"p_emergency"</span><span class="p">]</span> <span class="o">=</span> <span class="n">prob_test</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
+<span class="n">hasil</span><span class="p">[</span><span class="s2">"benar"</span><span class="p">]</span> <span class="o">=</span> <span class="n">pred_test</span> <span class="o">==</span> <span class="n">y_test</span>
+<span class="n">hasil</span><span class="p">[</span><span class="s2">"ragu"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">prob_test</span> <span class="o">-</span> <span class="mf">0.5</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">hasil</span><span class="o">.</span><span class="n">sort_values</span><span class="p">(</span><span class="s2">"ragu"</span><span class="p">)</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">5</span><span class="p">)</span><span class="o">.</span><span class="n">iterrows</span><span class="p">():</span>
+    <span class="n">tanda</span> <span class="o">=</span> <span class="s2">"benar"</span> <span class="k">if</span> <span class="n">r</span><span class="p">[</span><span class="s2">"benar"</span><span class="p">]</span> <span class="k">else</span> <span class="s2">"SALAH"</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'p_emergency'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> | </span><span class="si">{</span><span class="n">tanda</span><span class="si">}</span><span class="s2"> | </span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'label'</span><span class="p">]</span><span class="si">:</span><span class="s2">13s</span><span class="si">}</span><span class="s2"> | </span><span class="si">{</span><span class="n">r</span><span class="p">[</span><span class="s1">'text'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>0.488 | benar | Non-Emergency | Tolong jangan buang sampah ke sungai agar tidak banjir
+0.485 | SALAH | Emergency     | Ada puluhan orang terjebak di masjid karena banjir bandang
+0.559 | benar | Emergency     | Listrik padam dan pasien di klinik butuh oksigen
+0.369 | benar | Non-Emergency | Alhamdulillah semua keluarga kami selamat dan sehat
+0.294 | SALAH | Emergency     | Korban luka parah belum mendapat pertolongan medis
+</code></pre></div>
+<p>“Ada puluhan orang terjebak di masjid karena banjir bandang” berada sedikit di bawah ambang 0,5 sehingga terlewat. Pada penelitian ini, kesalahan seperti itu lebih berisiko daripada alarm palsu. Pemilihan ambang dibahas pada materi <strong>Imbalanced Dataset</strong>.</p>
+<p>Membaca contoh secara langsung sering memberi petunjuk yang tidak terlihat dari angka metrik.</p>
+<h2 id="8-mencoba-kalimat-baru">8. Mencoba Kalimat Baru</h2>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">klasifikasi</span><span class="p">(</span><span class="n">teks</span><span class="p">):</span>
+    <span class="n">enc</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="n">teks</span><span class="p">,</span> <span class="n">truncation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="n">MAX_LENGTH</span><span class="p">,</span>
+                    <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+    <span class="n">model</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+    <span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">)</span><span class="o">.</span><span class="n">logits</span><span class="o">.</span><span class="n">softmax</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
+    <span class="n">i</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">argmax</span><span class="p">())</span>
+    <span class="k">return</span> <span class="n">id2label</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">]),</span> <span class="mi">3</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">teks</span> <span class="ow">in</span> <span class="p">[</span>
+    <span class="s2">"Tolong, kami terjebak di lantai dua, air terus naik"</span><span class="p">,</span>
+    <span class="s2">"BMKG memprakirakan hujan ringan besok"</span><span class="p">,</span>
+    <span class="s2">"Anak saya demam tinggi di pengungsian, belum ada dokter"</span><span class="p">,</span>
+    <span class="s2">"Terima kasih, bantuan sudah kami terima"</span><span class="p">,</span>
+<span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">klasifikasi</span><span class="p">(</span><span class="n">teks</span><span class="p">),</span> <span class="s2">"-"</span><span class="p">,</span> <span class="n">teks</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>('Emergency', 0.938) - Tolong, kami terjebak di lantai dua, air terus naik
+('Non-Emergency', 0.931) - BMKG memprakirakan hujan ringan besok
+('Emergency', 0.895) - Anak saya demam tinggi di pengungsian, belum ada dokter
+('Non-Emergency', 0.51) - Terima kasih, bantuan sudah kami terima
+</code></pre></div>
+<p>Perhatikan kalimat terakhir. Labelnya tepat, tetapi keyakinannya hanya sekitar 0,51, artinya model hampir menebak. Model tampaknya masih bingung dengan kata <em>bantuan</em> yang muncul pada kedua kelas.</p>
+<p>Angka di samping label adalah probabilitas dari model, bukan jaminan bahwa laporan tersebut benar.</p>
+<h2 id="9-menyimpan-dan-memuat-model">9. Menyimpan dan Memuat Model</h2>
+<p>Simpan model <strong>bersama tokenizer</strong>:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
+
+<span class="n">FOLDER</span> <span class="o">=</span> <span class="s2">"artifacts/indobert-emergency"</span>
+<span class="n">model</span><span class="o">.</span><span class="n">save_pretrained</span><span class="p">(</span><span class="n">FOLDER</span><span class="p">)</span>
+<span class="n">tokenizer</span><span class="o">.</span><span class="n">save_pretrained</span><span class="p">(</span><span class="n">FOLDER</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="nb">sorted</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="n">FOLDER</span><span class="p">)):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">f</span><span class="si">:</span><span class="s2">25s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">getsize</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">FOLDER</span><span class="si">}</span><span class="s1">/</span><span class="si">{</span><span class="n">f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="mi">1024</span><span class="o">**</span><span class="mi">2</span><span class="si">:</span><span class="s2">8.2f</span><span class="si">}</span><span class="s2"> MB"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>config.json                   0.00 MB
+model.safetensors           474.73 MB
+tokenizer.json                0.68 MB
+tokenizer_config.json         0.00 MB
+</code></pre></div>
+<p>Uji bahwa hasilnya sama setelah dimuat kembali:</p>
+<div class="highlight"><pre><span></span><code><span class="n">model_baru</span> <span class="o">=</span> <span class="n">AutoModelForSequenceClassification</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">FOLDER</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+<span class="n">prob_baru</span> <span class="o">=</span> <span class="n">prediksi</span><span class="p">(</span><span class="n">model_baru</span><span class="p">,</span> <span class="n">test_df</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Label tersimpan:"</span><span class="p">,</span> <span class="n">model_baru</span><span class="o">.</span><span class="n">config</span><span class="o">.</span><span class="n">id2label</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Prediksi sama  :"</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">allclose</span><span class="p">(</span><span class="n">prob_test</span><span class="p">,</span> <span class="n">prob_baru</span><span class="p">,</span> <span class="n">atol</span><span class="o">=</span><span class="mf">1e-5</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Label tersimpan: {0: 'Non-Emergency', 1: 'Emergency'}
+Prediksi sama  : True
+</code></pre></div>
+<p>Folder model berukuran ratusan MB, jadi jangan di-commit ke Git. Tambahkan <code>artifacts/</code> ke <code>.gitignore</code>.</p>
+<h2 id="10-alternatif-trainer-dari-hugging-face">10. Alternatif: Trainer dari Hugging Face</h2>
+<p><code>Trainer</code> membungkus training loop sehingga kode lebih singkat. Memahami training loop manual tetap penting agar Anda mengetahui apa yang dikerjakan <code>Trainer</code>.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">Trainer</span><span class="p">,</span> <span class="n">TrainingArguments</span><span class="p">,</span> <span class="n">DataCollatorWithPadding</span>
+
+<span class="k">class</span><span class="w"> </span><span class="nc">TweetDataset</span><span class="p">(</span><span class="n">torch</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">data</span><span class="o">.</span><span class="n">Dataset</span><span class="p">):</span>
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">d</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">enc</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"text"</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="n">truncation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                             <span class="n">max_length</span><span class="o">=</span><span class="n">MAX_LENGTH</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">y</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="s2">"y"</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">()</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__len__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
+        <span class="k">return</span> <span class="nb">len</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">y</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__getitem__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">i</span><span class="p">):</span>
+        <span class="k">return</span> <span class="p">{</span><span class="o">**</span><span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">v</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">enc</span><span class="o">.</span><span class="n">items</span><span class="p">()},</span> <span class="s2">"labels"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">y</span><span class="p">[</span><span class="n">i</span><span class="p">]}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">compute_metrics</span><span class="p">(</span><span class="n">p</span><span class="p">):</span>
+    <span class="n">pred</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">predictions</span><span class="o">.</span><span class="n">argmax</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">"macro_f1"</span><span class="p">:</span> <span class="n">f1_score</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">label_ids</span><span class="p">,</span> <span class="n">pred</span><span class="p">,</span> <span class="n">average</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">),</span>
+            <span class="s2">"recall_emergency"</span><span class="p">:</span> <span class="n">recall_score</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">label_ids</span><span class="p">,</span> <span class="n">pred</span><span class="p">)}</span>
+
+<span class="n">args</span> <span class="o">=</span> <span class="n">TrainingArguments</span><span class="p">(</span>
+    <span class="n">output_dir</span><span class="o">=</span><span class="s2">"artifacts/trainer"</span><span class="p">,</span>
+    <span class="n">num_train_epochs</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span>
+    <span class="n">learning_rate</span><span class="o">=</span><span class="mf">2e-5</span><span class="p">,</span>
+    <span class="n">per_device_train_batch_size</span><span class="o">=</span><span class="mi">8</span><span class="p">,</span>
+    <span class="n">weight_decay</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span>
+    <span class="n">eval_strategy</span><span class="o">=</span><span class="s2">"epoch"</span><span class="p">,</span>
+    <span class="n">save_strategy</span><span class="o">=</span><span class="s2">"no"</span><span class="p">,</span>
+    <span class="n">logging_strategy</span><span class="o">=</span><span class="s2">"no"</span><span class="p">,</span>
+    <span class="n">report_to</span><span class="o">=</span><span class="s2">"none"</span><span class="p">,</span>
+    <span class="n">disable_tqdm</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+    <span class="n">use_cpu</span><span class="o">=</span><span class="p">(</span><span class="n">device</span> <span class="o">==</span> <span class="s2">"cpu"</span><span class="p">),</span>
+    <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span>
+<span class="p">)</span>
+
+<span class="n">set_seed</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
+<span class="n">trainer</span> <span class="o">=</span> <span class="n">Trainer</span><span class="p">(</span>
+    <span class="n">model</span><span class="o">=</span><span class="n">AutoModelForSequenceClassification</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span>
+        <span class="n">NAMA_MODEL</span><span class="p">,</span> <span class="n">revision</span><span class="o">=</span><span class="n">REVISI</span><span class="p">,</span> <span class="n">use_safetensors</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+        <span class="n">num_labels</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">id2label</span><span class="o">=</span><span class="n">id2label</span><span class="p">,</span> <span class="n">label2id</span><span class="o">=</span><span class="n">label2id</span><span class="p">),</span>
+    <span class="n">args</span><span class="o">=</span><span class="n">args</span><span class="p">,</span>
+    <span class="n">train_dataset</span><span class="o">=</span><span class="n">TweetDataset</span><span class="p">(</span><span class="n">train_df</span><span class="p">),</span>
+    <span class="n">eval_dataset</span><span class="o">=</span><span class="n">TweetDataset</span><span class="p">(</span><span class="n">val_df</span><span class="p">),</span>
+    <span class="n">data_collator</span><span class="o">=</span><span class="n">DataCollatorWithPadding</span><span class="p">(</span><span class="n">tokenizer</span><span class="p">),</span>
+    <span class="n">compute_metrics</span><span class="o">=</span><span class="n">compute_metrics</span><span class="p">,</span>
+<span class="p">)</span>
+<span class="n">trainer</span><span class="o">.</span><span class="n">train</span><span class="p">()</span>
+
+<span class="n">m</span> <span class="o">=</span> <span class="n">trainer</span><span class="o">.</span><span class="n">evaluate</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Trainer, macro-F1 validation:"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">m</span><span class="p">[</span><span class="s2">"eval_macro_f1"</span><span class="p">]),</span> <span class="mi">3</span><span class="p">))</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Trainer, recall Emergency   :"</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">m</span><span class="p">[</span><span class="s2">"eval_recall_emergency"</span><span class="p">]),</span> <span class="mi">3</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>{'eval_loss': '0.5217', 'eval_macro_f1': '0.9161', 'eval_recall_emergency': '0.8333', 'eval_runtime': '0.066', 'eval_samples_per_second': '181.9', 'eval_steps_per_second': '30.31', 'epoch': '1'}
+{'eval_loss': '0.2541', 'eval_macro_f1': '1', 'eval_recall_emergency': '1', 'eval_runtime': '0.0492', 'eval_samples_per_second': '244.1', 'eval_steps_per_second': '40.69', 'epoch': '2'}
+{'eval_loss': '0.1683', 'eval_macro_f1': '0.9161', 'eval_recall_emergency': '0.8333', 'eval_runtime': '0.0495', 'eval_samples_per_second': '242.5', 'eval_steps_per_second': '40.41', 'epoch': '3'}
+{'eval_loss': '0.1388', 'eval_macro_f1': '0.9161', 'eval_recall_emergency': '0.8333', 'eval_runtime': '0.0494', 'eval_samples_per_second': '242.9', 'eval_steps_per_second': '40.48', 'epoch': '4'}
+{'train_runtime': '6.517', 'train_samples_per_second': '34.37', 'train_steps_per_second': '4.296', 'train_loss': '0.3379', 'epoch': '4'}
+{'eval_loss': '0.1388', 'eval_macro_f1': '0.9161', 'eval_recall_emergency': '0.8333', 'eval_runtime': '0.0476', 'eval_samples_per_second': '252.2', 'eval_steps_per_second': '42.03', 'epoch': '4'}
+Trainer, macro-F1 validation: 0.916
+Trainer, recall Emergency   : 0.833
+</code></pre></div>
+<p>Baris yang diawali <code>{</code> adalah log otomatis setiap epoch. Hasil <code>Trainer</code> dapat sedikit berbeda dari training loop manual karena urutan pengacakan dan pengaturan bawaannya tidak sama persis.</p>
+<h2 id="11-memilih-hyperparameter">11. Memilih Hyperparameter</h2>
+<table>
+<thead>
+<tr>
+<th>Hyperparameter</th>
+<th>Nilai awal</th>
+<th>Coba juga</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learning rate</td>
+<td><code>2e-5</code></td>
+<td><code>3e-5</code>, <code>5e-5</code></td>
+<td>Terlalu besar membuat training tidak stabil.</td>
+</tr>
+<tr>
+<td>Batch size</td>
+<td>16</td>
+<td>8, 32</td>
+<td>Kecilkan jika memori GPU penuh.</td>
+</tr>
+<tr>
+<td>Epoch</td>
+<td>3–4</td>
+<td>2–5</td>
+<td>Pantau skor validation.</td>
+</tr>
+<tr>
+<td>Max length</td>
+<td>64–128</td>
+<td>Sesuai data</td>
+<td>Periksa distribusi panjang token.</td>
+</tr>
+<tr>
+<td>Weight decay</td>
+<td>0.01</td>
+<td>0–0.1</td>
+<td>Membantu regularisasi.</td>
+</tr>
+</tbody>
+</table>
+<p>Ubah <strong>satu faktor dalam satu waktu</strong> agar penyebab perubahan hasil dapat diketahui.</p>
+<h2 id="12-mengenali-overfitting">12. Mengenali Overfitting</h2>
+<table>
+<thead>
+<tr>
+<th>Loss train</th>
+<th>Skor validation</th>
+<th>Kemungkinan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Turun</td>
+<td>Naik</td>
+<td>Model belajar dengan baik.</td>
+</tr>
+<tr>
+<td>Turun terus</td>
+<td>Turun atau berhenti</td>
+<td>Overfitting.</td>
+</tr>
+<tr>
+<td>Tetap tinggi</td>
+<td>Tetap rendah</td>
+<td>Underfitting, learning rate kurang tepat, atau label bermasalah.</td>
+</tr>
+</tbody>
+</table>
+<p>Cara mengurangi overfitting: tambah data, kurangi epoch, gunakan early stopping, dan perbaiki kualitas label.</p>
+<h2 id="13-masalah-yang-sering-terjadi">13. Masalah yang Sering Terjadi</h2>
+<table>
+<thead>
+<tr>
+<th>Gejala</th>
+<th>Solusi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>CUDA out of memory</code></td>
+<td>Kecilkan batch size atau <code>max_length</code>.</td>
+</tr>
+<tr>
+<td>Loss tidak turun</td>
+<td>Periksa label, learning rate, dan pasangan tokenizer–model.</td>
+</tr>
+<tr>
+<td>Semua prediksi satu kelas</td>
+<td>Periksa keseimbangan kelas dan urutan label.</td>
+</tr>
+<tr>
+<td>Hasil selalu berubah</td>
+<td>Tetapkan seed dan laporkan rata-rata beberapa seed.</td>
+</tr>
+<tr>
+<td>Skor nyaris sempurna</td>
+<td>Periksa duplikasi antara train dan test.</td>
+</tr>
+<tr>
+<td>Error <code>weights_only</code></td>
+<td>Gunakan <code>revision</code> dengan bobot safetensors seperti pada Bagian 4.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="14-latihan">14. Latihan</h2>
+<h3 id="latihan-1-learning-rate">Latihan 1 — Learning rate</h3>
+<p>Latih ulang dengan <code>LR = 5e-5</code> dan <code>LR = 1e-6</code>. Bandingkan loss setiap epoch.</p>
+<h3 id="latihan-2-menambah-data">Latihan 2 — Menambah data</h3>
+<p>Tulis sepuluh kalimat baru, lima untuk setiap kelas, dengan gaya bahasa informal. Tambahkan ke data <strong>train</strong>, lalu latih ulang.</p>
+<h3 id="latihan-3-membekukan-indobert">Latihan 3 — Membekukan IndoBERT</h3>
+<p>Bekukan bobot IndoBERT sebelum training, lalu bandingkan hasilnya:</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">model</span><span class="o">.</span><span class="n">bert</span><span class="o">.</span><span class="n">parameters</span><span class="p">():</span>
+    <span class="n">p</span><span class="o">.</span><span class="n">requires_grad</span> <span class="o">=</span> <span class="kc">False</span>
+</code></pre></div>
+<details class="tip">
+<summary>Petunjuk</summary>
+<p>Hanya layer klasifikasi yang belajar. Anda mungkin memerlukan learning rate lebih besar, misalnya <code>1e-3</code>, dan lebih banyak epoch.</p>
+</details>
+<h3 id="latihan-4-mencari-kelemahan-model">Latihan 4 — Mencari kelemahan model</h3>
+<p>Tulis lima kalimat yang menurut Anda dapat mengecoh model, misalnya sindiran atau kutipan berita. Catat mana yang salah.</p>
+<h2 id="15-checklist-penguasaan">15. Checklist Penguasaan</h2>
+<ul>
+<li>[ ] Saya dapat membagi data dengan stratifikasi.</li>
+<li>[ ] Saya memahami isi satu batch.</li>
+<li>[ ] Saya dapat menjelaskan setiap langkah training loop.</li>
+<li>[ ] Saya memilih checkpoint memakai validation, bukan test.</li>
+<li>[ ] Saya dapat membaca classification report dan confusion matrix.</li>
+<li>[ ] Saya menyimpan model bersama tokenizer.</li>
+<li>[ ] Saya memahami keterbatasan hasil dari dataset kecil.</li>
+</ul>
+<h2 id="16-ringkasan">16. Ringkasan</h2>
+<ul>
+<li>Fine-tuning memperbarui IndoBERT sedikit demi sedikit dan melatih layer klasifikasi dari awal.</li>
+<li>Gunakan learning rate kecil dan sedikit epoch.</li>
+<li>Validation dipakai untuk memilih model; test dipakai untuk evaluasi akhir.</li>
+<li>Simpan bobot, konfigurasi label, dan tokenizer dalam satu folder.</li>
+<li>Hasil di materi ini berasal dari data buatan yang kecil, bukan hasil penelitian.</li>
+<li>Langkah berikutnya adalah <strong>Eksperimen Penelitian</strong>: membandingkan IndoBERT dengan baseline secara adil.</li>
+</ul>
+<h2 id="referensi">Referensi</h2>
+<ul>
+<li>Devlin, J., dkk. (2019). <em>BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</em>. NAACL.</li>
+<li>Wilie, B., dkk. (2020). <em>IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding</em>. AACL-IJCNLP.</li>
+<li>Dokumentasi Hugging Face Transformers: <em>Text classification</em> dan <em>Trainer</em>.</li>
+</ul>
 
 
 
@@ -1586,9 +3233,9 @@
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   Back to top
 </button>
         
@@ -1596,6 +3243,44 @@
       
         <footer class="md-footer">
   
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
+        
+          
+          <a href="../14-IndoBERT/" class="md-footer__link md-footer__link--prev" aria-label="Previous: IndoBERT">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                IndoBERT
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../16-eksperimen-penelitian/" class="md-footer__link md-footer__link--next" aria-label="Next: Eksperimen Penelitian">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Eksperimen Penelitian
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
+            </div>
+          </a>
+        
+      </nav>
     
   
   <div class="md-footer-meta md-typeset">
@@ -1623,7 +3308,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
@@ -1633,5 +3318,7 @@
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

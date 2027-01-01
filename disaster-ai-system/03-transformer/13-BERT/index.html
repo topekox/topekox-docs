@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="en" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="en" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -51,7 +48,17 @@
 
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -69,6 +76,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#bert-bidirectional-encoder-representations-from-transformers" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -84,12 +96,12 @@
     <a href="../../.." title="Topekox Belajar" class="md-header__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -114,30 +126,30 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to system preference" type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
@@ -153,30 +165,30 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -206,7 +218,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -218,13 +230,13 @@
     <a href="../../.." title="Topekox Belajar" class="md-nav__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     Topekox Belajar
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -265,20 +277,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -305,7 +312,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -345,14 +352,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -382,7 +387,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -510,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Text Representation & TF-IDF
+    Text Representation &amp; TF-IDF
   
 
     
@@ -598,14 +603,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3">
         
           
           <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
@@ -635,7 +638,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -741,14 +744,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" checked="">
         
           
           <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
@@ -778,7 +779,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -849,6 +850,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BERT
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -866,6 +887,374 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-apa-itu-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Apa Itu BERT?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Apa Itu BERT?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-mengapa-dua-arah-penting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Mengapa dua arah penting?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-perbandingan-dengan-word2vec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Perbandingan dengan Word2Vec
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-ukuran-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Ukuran BERT
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-pre-training-dan-fine-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Pre-training dan Fine-tuning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-bagaimana-bert-dilatih" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Bagaimana BERT Dilatih?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Bagaimana BERT Dilatih?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-masked-language-modeling-mlm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Masked Language Modeling (MLM)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-next-sentence-prediction-nsp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Next Sentence Prediction (NSP)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-mencoba-tebak-kata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Mencoba tebak kata
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-tokenisasi-wordpiece" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Tokenisasi WordPiece
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Tokenisasi WordPiece">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-token-khusus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Token khusus
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-input-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Input BERT
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Input BERT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-tiga-embedding-dijumlahkan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Tiga embedding dijumlahkan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-truncation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Truncation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-output-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Output BERT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-membuktikan-contextual-embedding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Membuktikan Contextual Embedding
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-bert-untuk-klasifikasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. BERT untuk Klasifikasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-bert-dibandingkan-tf-idf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. BERT Dibandingkan TF-IDF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-tebak-kata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Tebak kata
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-tokenisasi-nama-daerah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Tokenisasi nama daerah
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membaca-mask" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membaca mask
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-kata-bermakna-ganda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Kata bermakna ganda
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -890,14 +1279,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5">
         
           
           <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
@@ -927,7 +1314,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -964,7 +1351,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../04-indobert/15-fine-tuningIndoBERT.md" class="md-nav__link">
+      <a href="../../04-indobert/15-fine-tuning-IndoBERT/" class="md-nav__link">
         
   
   
@@ -1059,14 +1446,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6">
         
           
           <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
@@ -1096,7 +1481,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1200,14 +1585,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7">
         
           
           <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
@@ -1237,7 +1620,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1331,6 +1714,89 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8">
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lanjutan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-lanjutan/24-jenis-bantuan-dan-lokasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jenis Bantuan dan Lokasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1348,20 +1814,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1388,7 +1849,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1400,14 +1861,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
         
           
           <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
@@ -1437,7 +1896,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1546,7 +2005,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1555,6 +2014,365 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-apa-itu-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Apa Itu BERT?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Apa Itu BERT?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-mengapa-dua-arah-penting" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Mengapa dua arah penting?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-perbandingan-dengan-word2vec" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 Perbandingan dengan Word2Vec
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-ukuran-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Ukuran BERT
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-pre-training-dan-fine-tuning" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Pre-training dan Fine-tuning
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-bagaimana-bert-dilatih" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Bagaimana BERT Dilatih?
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Bagaimana BERT Dilatih?">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-masked-language-modeling-mlm" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Masked Language Modeling (MLM)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-next-sentence-prediction-nsp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 Next Sentence Prediction (NSP)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-mencoba-tebak-kata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 Mencoba tebak kata
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-tokenisasi-wordpiece" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Tokenisasi WordPiece
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="4. Tokenisasi WordPiece">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#41-token-khusus" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4.1 Token khusus
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-input-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Input BERT
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Input BERT">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#51-tiga-embedding-dijumlahkan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.1 Tiga embedding dijumlahkan
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#52-truncation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5.2 Truncation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-output-bert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Output BERT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-membuktikan-contextual-embedding" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Membuktikan Contextual Embedding
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-bert-untuk-klasifikasi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. BERT untuk Klasifikasi
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-bert-dibandingkan-tf-idf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. BERT Dibandingkan TF-IDF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-tebak-kata" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Tebak kata
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-tokenisasi-nama-daerah" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Tokenisasi nama daerah
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membaca-mask" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membaca mask
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-kata-bermakna-ganda" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Kata bermakna ganda
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1572,7 +2390,7 @@
   
 
 
-  <nav class="md-path" aria-label="Navigation" >
+  <nav class="md-path" aria-label="Navigation">
     <ol class="md-path__list">
       
         
@@ -1637,9 +2455,555 @@
 
 
 
-  <h1>BERT</h1>
+<h1 id="bert-bidirectional-encoder-representations-from-transformers">BERT (Bidirectional Encoder Representations from Transformers)</h1>
+<p><strong>BERT</strong> adalah model Transformer encoder yang sudah dilatih lebih dahulu pada teks dalam jumlah besar. Kita tinggal menyesuaikannya untuk tugas tertentu, misalnya mendeteksi tweet permintaan bantuan. Memahami BERT adalah langkah terakhir sebelum IndoBERT, karena IndoBERT memakai arsitektur yang sama.</p>
+<h2 id="tujuan-pembelajaran">Tujuan Pembelajaran</h2>
+<p>Setelah mempelajari materi ini, Anda diharapkan mampu:</p>
+<ol>
+<li>Menjelaskan apa itu BERT dan arti <em>bidirectional</em>.</li>
+<li>Memahami pre-training dan fine-tuning.</li>
+<li>Menjelaskan Masked Language Modeling dan Next Sentence Prediction.</li>
+<li>Memahami WordPiece serta token khusus <code>[CLS]</code>, <code>[SEP]</code>, <code>[PAD]</code>, <code>[MASK]</code>, dan <code>[UNK]</code>.</li>
+<li>Membaca <code>input_ids</code>, <code>attention_mask</code>, dan <code>token_type_ids</code>.</li>
+<li>Mengambil contextual embedding dan membandingkannya.</li>
+</ol>
+<h2 id="prasyarat">Prasyarat</h2>
+<ul>
+<li>Materi <strong>Attention Mechanism</strong> dan <strong>Transformer</strong>.</li>
+<li>Koneksi internet untuk mengunduh model saat pertama kali dijalankan (sekitar 500 MB).</li>
+</ul>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>torch<span class="w"> </span>transformers
+</code></pre></div>
+<h2 id="1-apa-itu-bert">1. Apa Itu BERT?</h2>
+<p>BERT diperkenalkan oleh peneliti Google (Devlin dkk., 2019). Arti namanya:</p>
+<table>
+<thead>
+<tr>
+<th>Kata</th>
+<th>Arti</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bidirectional</td>
+<td>Melihat konteks dari kiri dan kanan.</td>
+</tr>
+<tr>
+<td>Encoder</td>
+<td>Memakai bagian encoder Transformer.</td>
+</tr>
+<tr>
+<td>Representations</td>
+<td>Menghasilkan vektor yang mewakili teks.</td>
+</tr>
+<tr>
+<td>from Transformers</td>
+<td>Berbasis arsitektur Transformer.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="11-mengapa-dua-arah-penting">1.1 Mengapa dua arah penting?</h3>
+<p>Perhatikan kata <em>bisa</em>:</p>
+<ul>
+<li>“Ular itu memiliki <strong>bisa</strong> yang mematikan.”</li>
+<li>“Tim medis <strong>bisa</strong> datang malam ini.”</li>
+</ul>
+<p>Pada kalimat pertama, petunjuknya ada di kiri (<em>ular</em>) dan di kanan (<em>mematikan</em>). BERT melihat keduanya sekaligus.</p>
+<h3 id="12-perbandingan-dengan-word2vec">1.2 Perbandingan dengan Word2Vec</h3>
+<table>
+<thead>
+<tr>
+<th>Aspek</th>
+<th>Word2Vec</th>
+<th>BERT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vektor kata <em>bisa</em></td>
+<td>Selalu sama</td>
+<td>Berubah sesuai kalimat</td>
+</tr>
+<tr>
+<td>Jenis embedding</td>
+<td>Statis</td>
+<td>Kontekstual</td>
+</tr>
+<tr>
+<td>Kata tidak dikenal</td>
+<td>Tidak memiliki vektor</td>
+<td>Dipecah menjadi subword</td>
+</tr>
+</tbody>
+</table>
+<h3 id="13-ukuran-bert">1.3 Ukuran BERT</h3>
+<table>
+<thead>
+<tr>
+<th>Konfigurasi</th>
+<th style="text-align: right;">BERT-base</th>
+<th style="text-align: right;">BERT-large</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jumlah encoder layer</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">24</td>
+</tr>
+<tr>
+<td>Dimensi vektor</td>
+<td style="text-align: right;">768</td>
+<td style="text-align: right;">1024</td>
+</tr>
+<tr>
+<td>Jumlah attention head</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">16</td>
+</tr>
+<tr>
+<td>Parameter (versi asli)</td>
+<td style="text-align: right;">± 110 juta</td>
+<td style="text-align: right;">± 340 juta</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-pre-training-dan-fine-tuning">2. Pre-training dan Fine-tuning</h2>
+<div class="highlight"><pre><span></span><code>TAHAP 1: PRE-TRAINING (sudah dilakukan oleh pembuat model)
+Teks tanpa label dalam jumlah besar
+        ↓
+Model belajar pola bahasa
 
+TAHAP 2: FINE-TUNING (dilakukan oleh kita)
+Dataset kecil berlabel
+        ↓
+Model menyesuaikan diri untuk tugas khusus
+</code></pre></div>
+<p>Analoginya, pre-training seperti seseorang yang sudah lancar berbahasa Indonesia. Fine-tuning seperti melatih orang itu selama beberapa hari untuk menyortir laporan bencana. Anda tidak perlu mengajarinya membaca dari awal.</p>
+<p>Pendekatan ini disebut <strong>transfer learning</strong>.</p>
+<h2 id="3-bagaimana-bert-dilatih">3. Bagaimana BERT Dilatih?</h2>
+<h3 id="31-masked-language-modeling-mlm">3.1 Masked Language Modeling (MLM)</h3>
+<p>Sebagian token ditutup, lalu model diminta menebaknya:</p>
+<div class="highlight"><pre><span></span><code>Input : rumah warga terendam [MASK] sejak pagi
+Target: banjir
+</code></pre></div>
+<p>Tidak ada manusia yang memberi label. Jawabannya berasal dari teks itu sendiri. Cara ini disebut <strong>self-supervised learning</strong>.</p>
+<p>Pada BERT asli, sekitar 15% token dipilih, lalu:</p>
+<ul>
+<li>80% diganti <code>[MASK]</code>;</li>
+<li>10% diganti token acak;</li>
+<li>10% dibiarkan.</li>
+</ul>
+<h3 id="32-next-sentence-prediction-nsp">3.2 Next Sentence Prediction (NSP)</h3>
+<p>Model menerima dua kalimat dan menebak apakah kalimat kedua memang lanjutan kalimat pertama:</p>
+<table>
+<thead>
+<tr>
+<th>Kalimat A</th>
+<th>Kalimat B</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Banjir merendam desa kami.</td>
+<td>Warga mengungsi ke balai desa.</td>
+<td>Lanjutan</td>
+</tr>
+<tr>
+<td>Banjir merendam desa kami.</td>
+<td>Harga tiket konser naik.</td>
+<td>Bukan lanjutan</td>
+</tr>
+</tbody>
+</table>
+<h3 id="33-mencoba-tebak-kata">3.3 Mencoba tebak kata</h3>
+<p>Kita gunakan <code>indolem/indobert-base-uncased</code>, salah satu model BERT berbahasa Indonesia.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">torch</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoTokenizer</span><span class="p">,</span> <span class="n">AutoModelForMaskedLM</span>
 
+<span class="n">nama_mlm</span> <span class="o">=</span> <span class="s2">"indolem/indobert-base-uncased"</span>
+<span class="n">revisi_mlm</span> <span class="o">=</span> <span class="s2">"refs/pr/2"</span>          <span class="c1"># versi dengan bobot safetensors</span>
+
+<span class="n">tok_mlm</span> <span class="o">=</span> <span class="n">AutoTokenizer</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">nama_mlm</span><span class="p">)</span>
+<span class="n">model_mlm</span> <span class="o">=</span> <span class="n">AutoModelForMaskedLM</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span>
+    <span class="n">nama_mlm</span><span class="p">,</span> <span class="n">revision</span><span class="o">=</span><span class="n">revisi_mlm</span><span class="p">,</span> <span class="n">use_safetensors</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">model_mlm</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tebak</span><span class="p">(</span><span class="n">kalimat</span><span class="p">,</span> <span class="n">k</span><span class="o">=</span><span class="mi">5</span><span class="p">):</span>
+    <span class="n">enc</span> <span class="o">=</span> <span class="n">tok_mlm</span><span class="p">(</span><span class="n">kalimat</span><span class="p">,</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span>
+    <span class="n">posisi</span> <span class="o">=</span> <span class="p">(</span><span class="n">enc</span><span class="p">[</span><span class="s2">"input_ids"</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="o">==</span> <span class="n">tok_mlm</span><span class="o">.</span><span class="n">mask_token_id</span><span class="p">)</span><span class="o">.</span><span class="n">nonzero</span><span class="p">()[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">]</span>
+    <span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+        <span class="n">logits</span> <span class="o">=</span> <span class="n">model_mlm</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">)</span><span class="o">.</span><span class="n">logits</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="n">posisi</span><span class="p">]</span>
+    <span class="n">prob</span><span class="p">,</span> <span class="n">ids</span> <span class="o">=</span> <span class="n">logits</span><span class="o">.</span><span class="n">softmax</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">topk</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">kalimat</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">p</span><span class="p">,</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">prob</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="n">ids</span><span class="o">.</span><span class="n">tolist</span><span class="p">()):</span>
+        <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">tok_mlm</span><span class="o">.</span><span class="n">convert_ids_to_tokens</span><span class="p">(</span><span class="n">i</span><span class="p">)</span><span class="si">:</span><span class="s2">15s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">p</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">tebak</span><span class="p">(</span><span class="s2">"rumah warga terendam [MASK] sejak pagi."</span><span class="p">)</span>
+<span class="n">tebak</span><span class="p">(</span><span class="s2">"korban gempa membutuhkan [MASK] segera."</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>rumah warga terendam [MASK] sejak pagi.
+  banjir          0.849
+  air             0.014
+  lumpur          0.014
+  genangan        0.011
+  ##i             0.007
+korban gempa membutuhkan [MASK] segera.
+  bantuan         0.443
+  pertolongan     0.301
+  penanganan      0.018
+  rekonstruksi    0.008
+  korban          0.007
+</code></pre></div>
+<p>Model belum pernah kita latih untuk bencana, tetapi sudah mengenal hubungan <em>terendam</em> dengan <em>banjir</em>. Pengetahuan inilah yang kita manfaatkan saat fine-tuning.</p>
+<p>Model juga dapat keliru. Coba pertanyaan fakta:</p>
+<div class="highlight"><pre><span></span><code><span class="n">tebak</span><span class="p">(</span><span class="s2">"ibu kota indonesia adalah [MASK]."</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>ibu kota indonesia adalah [MASK].
+  .               0.308
+  indonesia       0.140
+  a               0.033
+  jakarta         0.024
+  no              0.013
+</code></pre></div>
+<p><em>Jakarta</em> bukan tebakan teratas. BERT mempelajari <strong>pola kata</strong>, bukan menyimpan fakta yang dijamin benar.</p>
+<blockquote>
+<p><strong>Mengapa ada <code>revision</code> dan <code>use_safetensors</code>?</strong> Bobot utama model ini disimpan dalam format pickle lama yang ditolak PyTorch versi baru karena berisiko menjalankan kode asing. <code>safetensors</code> adalah format yang lebih aman. Parameter <code>revision</code> memilih versi repositori yang menyediakan format tersebut.</p>
+</blockquote>
+<h2 id="4-tokenisasi-wordpiece">4. Tokenisasi WordPiece</h2>
+<p>BERT tidak memakai satu ID untuk setiap kata utuh. Kata yang jarang muncul dipecah menjadi <strong>subword</strong>. Tanda <code>##</code> berarti potongan itu menyambung ke potongan sebelumnya.</p>
+<p>Mulai bagian ini kita memakai <code>indobenchmark/indobert-base-p1</code>, model utama pada materi IndoBERT.</p>
+<div class="highlight"><pre><span></span><code><span class="n">nama</span> <span class="o">=</span> <span class="s2">"indobenchmark/indobert-base-p1"</span>
+<span class="n">tokenizer</span> <span class="o">=</span> <span class="n">AutoTokenizer</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">nama</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">teks</span> <span class="ow">in</span> <span class="p">[</span>
+    <span class="s2">"Tolong bantu, rumah kami terendam banjir!"</span><span class="p">,</span>
+    <span class="s2">"butuh perahu karet di Biringkanaya"</span><span class="p">,</span>
+    <span class="s2">"tlg evakuasi, air udh sedada bgt"</span><span class="p">,</span>
+<span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">teks</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"  -&gt;"</span><span class="p">,</span> <span class="n">tokenizer</span><span class="o">.</span><span class="n">tokenize</span><span class="p">(</span><span class="n">teks</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Tolong bantu, rumah kami terendam banjir!
+  -&gt; ['tolong', 'bantu', ',', 'rumah', 'kami', 'terendam', 'banjir', '!']
+butuh perahu karet di Biringkanaya
+  -&gt; ['butuh', 'perahu', 'karet', 'di', 'bir', '##ingkan', '##aya']
+tlg evakuasi, air udh sedada bgt
+  -&gt; ['tlg', 'evakuasi', ',', 'air', 'udh', 'sed', '##ada', 'bgt']
+</code></pre></div>
+<p>Perhatikan:</p>
+<ul>
+<li>Nama daerah <em>Biringkanaya</em> dipecah menjadi beberapa subword, bukan hilang menjadi <code>[UNK]</code>.</li>
+<li>Huruf besar menjadi huruf kecil karena model ini <em>uncased</em>.</li>
+<li>Tanda baca menjadi token tersendiri.</li>
+</ul>
+<h3 id="41-token-khusus">4.1 Token khusus</h3>
+<table>
+<thead>
+<tr>
+<th>Token</th>
+<th>Fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>[CLS]</code></td>
+<td>Diletakkan di awal; vektornya sering dipakai untuk klasifikasi.</td>
+</tr>
+<tr>
+<td><code>[SEP]</code></td>
+<td>Penanda akhir kalimat atau pemisah dua kalimat.</td>
+</tr>
+<tr>
+<td><code>[PAD]</code></td>
+<td>Pengisi agar panjang teks dalam satu batch sama.</td>
+</tr>
+<tr>
+<td><code>[MASK]</code></td>
+<td>Penutup token saat MLM.</td>
+</tr>
+<tr>
+<td><code>[UNK]</code></td>
+<td>Token yang tidak dikenal.</td>
+</tr>
+</tbody>
+</table>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"[CLS]"</span><span class="p">,</span> <span class="s2">"[SEP]"</span><span class="p">,</span> <span class="s2">"[PAD]"</span><span class="p">,</span> <span class="s2">"[MASK]"</span><span class="p">,</span> <span class="s2">"[UNK]"</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">t</span><span class="si">:</span><span class="s2">7s</span><span class="si">}</span><span class="s2"> ID = </span><span class="si">{</span><span class="n">tokenizer</span><span class="o">.</span><span class="n">convert_tokens_to_ids</span><span class="p">(</span><span class="n">t</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>[CLS]   ID = 2
+[SEP]   ID = 3
+[PAD]   ID = 0
+[MASK]  ID = 4
+[UNK]   ID = 1
+</code></pre></div>
+<p>Nomor ID berbeda untuk setiap model. Karena itu, <strong>tokenizer dan model harus berasal dari nama yang sama</strong>.</p>
+<h2 id="5-input-bert">5. Input BERT</h2>
+<div class="highlight"><pre><span></span><code><span class="n">teks</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"Tolong kirim perahu karet!"</span><span class="p">,</span>
+    <span class="s2">"Hujan reda"</span><span class="p">,</span>
+<span class="p">]</span>
+
+<span class="n">enc</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="n">teks</span><span class="p">,</span> <span class="n">padding</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">truncation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">16</span><span class="p">,</span>
+                <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span>
+
+<span class="k">for</span> <span class="n">nama_kolom</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"input_ids"</span><span class="p">,</span> <span class="s2">"token_type_ids"</span><span class="p">,</span> <span class="s2">"attention_mask"</span><span class="p">]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">nama_kolom</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="n">enc</span><span class="p">[</span><span class="n">nama_kolom</span><span class="p">])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Token kalimat 2:"</span><span class="p">,</span> <span class="n">tokenizer</span><span class="o">.</span><span class="n">convert_ids_to_tokens</span><span class="p">(</span><span class="n">enc</span><span class="p">[</span><span class="s2">"input_ids"</span><span class="p">][</span><span class="mi">1</span><span class="p">]))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>input_ids
+tensor([[    2,  3854,  2785,  8039,  6145, 30457,     3],
+        [    2,  3175, 27426,     3,     0,     0,     0]])
+token_type_ids
+tensor([[0, 0, 0, 0, 0, 0, 0],
+        [0, 0, 0, 0, 0, 0, 0]])
+attention_mask
+tensor([[1, 1, 1, 1, 1, 1, 1],
+        [1, 1, 1, 1, 0, 0, 0]])
+Token kalimat 2: ['[CLS]', 'hujan', 'reda', '[SEP]', '[PAD]', '[PAD]', '[PAD]']
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Penjelasan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>input_ids</code></td>
+<td>Nomor setiap token dalam vocabulary.</td>
+</tr>
+<tr>
+<td><code>attention_mask</code></td>
+<td>1 untuk token asli, 0 untuk padding.</td>
+</tr>
+<tr>
+<td><code>token_type_ids</code></td>
+<td>0 untuk kalimat A, 1 untuk kalimat B. Untuk satu kalimat, semuanya 0.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="51-tiga-embedding-dijumlahkan">5.1 Tiga embedding dijumlahkan</h3>
+<div class="highlight"><pre><span></span><code>Token embedding + Segment embedding + Position embedding
+                       ↓
+                  Encoder BERT
+</code></pre></div>
+<h3 id="52-truncation">5.2 Truncation</h3>
+<p>Teks yang melebihi <code>max_length</code> akan dipotong:</p>
+<div class="highlight"><pre><span></span><code><span class="n">panjang</span> <span class="o">=</span> <span class="s2">"tolong "</span> <span class="o">*</span> <span class="mi">30</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Tanpa batas :"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">tokenizer</span><span class="p">(</span><span class="n">panjang</span><span class="p">)[</span><span class="s2">"input_ids"</span><span class="p">]),</span> <span class="s2">"token"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"max_length=16:"</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">tokenizer</span><span class="p">(</span><span class="n">panjang</span><span class="p">,</span> <span class="n">truncation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">max_length</span><span class="o">=</span><span class="mi">16</span><span class="p">)[</span><span class="s2">"input_ids"</span><span class="p">]),</span> <span class="s2">"token"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Tanpa batas : 32 token
+max_length=16: 16 token
+</code></pre></div>
+<p>Bagian akhir yang terpotong tidak dilihat model. Jika permintaan bantuan ditulis di akhir teks, informasinya bisa hilang. Periksa distribusi panjang token sebelum menentukan <code>max_length</code>.</p>
+<h2 id="6-output-bert">6. Output BERT</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoModel</span>
+
+<span class="n">model</span> <span class="o">=</span> <span class="n">AutoModel</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span>
+    <span class="n">nama</span><span class="p">,</span> <span class="n">revision</span><span class="o">=</span><span class="s2">"refs/pr/5"</span><span class="p">,</span> <span class="n">use_safetensors</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">model</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+
+<span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+    <span class="n">out</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"last_hidden_state:"</span><span class="p">,</span> <span class="n">out</span><span class="o">.</span><span class="n">last_hidden_state</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"pooler_output    :"</span><span class="p">,</span> <span class="n">out</span><span class="o">.</span><span class="n">pooler_output</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>last_hidden_state: torch.Size([2, 7, 768])
+pooler_output    : torch.Size([2, 768])
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Output</th>
+<th>Shape</th>
+<th>Kegunaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>last_hidden_state</code></td>
+<td><code>(batch, token, 768)</code></td>
+<td>Satu vektor untuk setiap token; cocok untuk NER.</td>
+</tr>
+<tr>
+<td><code>pooler_output</code></td>
+<td><code>(batch, 768)</code></td>
+<td>Vektor <code>[CLS]</code> yang diolah lagi; dipakai untuk klasifikasi.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-membuktikan-contextual-embedding">7. Membuktikan Contextual Embedding</h2>
+<p>Kita ambil vektor kata <em>bisa</em> dari empat kalimat, lalu menghitung cosine similarity.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">torch.nn.functional</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">F</span>
+
+<span class="n">kalimat</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="s2">"tim medis bisa datang malam ini"</span><span class="p">,</span>        <span class="c1"># bisa = dapat</span>
+    <span class="s2">"kami bisa membantu korban banjir"</span><span class="p">,</span>       <span class="c1"># bisa = dapat</span>
+    <span class="s2">"ular itu memiliki bisa yang mematikan"</span><span class="p">,</span>  <span class="c1"># bisa = racun</span>
+    <span class="s2">"bisa ular kobra sangat berbahaya"</span><span class="p">,</span>       <span class="c1"># bisa = racun</span>
+<span class="p">]</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">vektor_kata</span><span class="p">(</span><span class="n">teks</span><span class="p">,</span> <span class="n">kata</span><span class="p">):</span>
+    <span class="n">e</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="p">(</span><span class="n">teks</span><span class="p">,</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span>
+    <span class="n">token</span> <span class="o">=</span> <span class="n">tokenizer</span><span class="o">.</span><span class="n">convert_ids_to_tokens</span><span class="p">(</span><span class="n">e</span><span class="p">[</span><span class="s2">"input_ids"</span><span class="p">][</span><span class="mi">0</span><span class="p">])</span>
+    <span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+        <span class="k">return</span> <span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">e</span><span class="p">)</span><span class="o">.</span><span class="n">last_hidden_state</span><span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="n">token</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="n">kata</span><span class="p">)]</span>
+
+<span class="n">V</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">stack</span><span class="p">([</span><span class="n">vektor_kata</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="s2">"bisa"</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">kalimat</span><span class="p">])</span>
+<span class="n">sim</span> <span class="o">=</span> <span class="n">F</span><span class="o">.</span><span class="n">cosine_similarity</span><span class="p">(</span><span class="n">V</span><span class="p">[:,</span> <span class="kc">None</span><span class="p">],</span> <span class="n">V</span><span class="p">[</span><span class="kc">None</span><span class="p">],</span> <span class="n">dim</span><span class="o">=-</span><span class="mi">1</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"        K1     K2     K3     K4"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">baris</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">sim</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="mi">1</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"K</span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">  "</span> <span class="o">+</span> <span class="s2">"  "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">v</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">baris</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>        K1     K2     K3     K4
+K1  1.000  0.587  0.276  0.403
+K2  0.587  1.000  0.265  0.404
+K3  0.276  0.265  1.000  0.584
+K4  0.403  0.404  0.584  1.000
+</code></pre></div>
+<p>Kalimat dengan makna sama (K1–K2 dan K3–K4) lebih mirip daripada kalimat dengan makna berbeda. Pada Word2Vec, semua nilai akan sama dengan 1 karena kata <em>bisa</em> hanya memiliki satu vektor.</p>
+<h2 id="8-bert-untuk-klasifikasi">8. BERT untuk Klasifikasi</h2>
+<p>Untuk klasifikasi, sebuah layer linear ditambahkan di atas vektor <code>[CLS]</code>:</p>
+<div class="highlight"><pre><span></span><code>[CLS] tolong kirim perahu [SEP]
+  ↓
+BERT (12 layer)
+  ↓
+Vektor [CLS] (768)
+  ↓
+Dropout + Linear (768 → 2)
+  ↓
+Logits: [Non-Emergency, Emergency]
+</code></pre></div>
+<p>Hugging Face menyediakannya sebagai <code>AutoModelForSequenceClassification</code>:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="n">AutoModelForSequenceClassification</span>
+
+<span class="n">torch</span><span class="o">.</span><span class="n">manual_seed</span><span class="p">(</span><span class="mi">42</span><span class="p">)</span>
+<span class="n">clf</span> <span class="o">=</span> <span class="n">AutoModelForSequenceClassification</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span>
+    <span class="n">nama</span><span class="p">,</span> <span class="n">revision</span><span class="o">=</span><span class="s2">"refs/pr/5"</span><span class="p">,</span> <span class="n">use_safetensors</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">num_labels</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+<span class="n">clf</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+
+<span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+    <span class="n">logits</span> <span class="o">=</span> <span class="n">clf</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">)</span><span class="o">.</span><span class="n">logits</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Logits shape:"</span><span class="p">,</span> <span class="n">logits</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">t</span><span class="p">,</span> <span class="n">p</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">teks</span><span class="p">,</span> <span class="n">logits</span><span class="o">.</span><span class="n">softmax</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">tolist</span><span class="p">()):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">t</span><span class="si">:</span><span class="s2">28s</span><span class="si">}</span><span class="s2"> [</span><span class="si">{</span><span class="n">p</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">p</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">]"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Layer klasifikasi:"</span><span class="p">,</span> <span class="n">clf</span><span class="o">.</span><span class="n">classifier</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Logits shape: torch.Size([2, 2])
+Tolong kirim perahu karet!   [0.433, 0.567]
+Hujan reda                   [0.440, 0.560]
+Layer klasifikasi: Linear(in_features=768, out_features=2, bias=True)
+</code></pre></div>
+<p>Probabilitas ini <strong>belum bermakna</strong>. Layer klasifikasi masih acak, sehingga Transformers biasanya menampilkan peringatan bahwa <code>classifier.weight</code> dan <code>classifier.bias</code> baru diinisialisasi. Itu normal: layer tersebut baru akan belajar saat fine-tuning.</p>
+<h2 id="9-bert-dibandingkan-tf-idf">9. BERT Dibandingkan TF-IDF</h2>
+<table>
+<thead>
+<tr>
+<th>Aspek</th>
+<th>TF-IDF + SVM</th>
+<th>BERT</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Memahami konteks</td>
+<td>Terbatas</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Urutan kata</td>
+<td>Hanya lewat n-gram</td>
+<td>Ya</td>
+</tr>
+<tr>
+<td>Kebutuhan komputasi</td>
+<td>Ringan</td>
+<td>Berat; GPU sangat membantu</td>
+</tr>
+<tr>
+<td>Kecepatan prediksi</td>
+<td>Sangat cepat</td>
+<td>Lebih lambat</td>
+</tr>
+<tr>
+<td>Preprocessing</td>
+<td>Sering memerlukan pembersihan</td>
+<td>Umumnya minimal</td>
+</tr>
+<tr>
+<td>Mudah dijelaskan</td>
+<td>Relatif mudah</td>
+<td>Lebih sulit</td>
+</tr>
+</tbody>
+</table>
+<p>BERT sering unggul, tetapi tidak otomatis lebih baik di setiap dataset. Penelitian yang baik tetap membandingkannya dengan baseline.</p>
+<h2 id="10-kesalahan-umum">10. Kesalahan Umum</h2>
+<ol>
+<li>Memakai tokenizer dari model yang berbeda.</li>
+<li>Melakukan stemming atau stopword removal secara agresif sebelum BERT, sehingga konteks seperti <em>tidak</em> hilang.</li>
+<li>Lupa mengirim <code>attention_mask</code>.</li>
+<li>Memakai prediksi sebelum fine-tuning.</li>
+<li>Tidak menetapkan <code>max_length</code> sehingga teks panjang menyebabkan error atau memori penuh.</li>
+<li>Lupa <code>torch.no_grad()</code> saat prediksi sehingga memori terbuang.</li>
+</ol>
+<h2 id="11-latihan">11. Latihan</h2>
+<h3 id="latihan-1-tebak-kata">Latihan 1 — Tebak kata</h3>
+<p>Uji fungsi <code>tebak()</code> dengan “warga mengungsi karena [MASK].” Tulis lima tebakan teratas dan nilai apakah masuk akal.</p>
+<h3 id="latihan-2-tokenisasi-nama-daerah">Latihan 2 — Tokenisasi nama daerah</h3>
+<p>Tokenisasi lima nama kecamatan di daerah Anda. Nama mana yang dipecah menjadi subword?</p>
+<h3 id="latihan-3-membaca-mask">Latihan 3 — Membaca mask</h3>
+<p>Sebuah kalimat memiliki <code>attention_mask = [1, 1, 1, 1, 0, 0]</code>. Berapa token asli termasuk token khusus? Berapa token kata?</p>
+<details class="success">
+<summary>Kunci jawaban</summary>
+<p>Ada 4 token asli, 2 di antaranya <code>[CLS]</code> dan <code>[SEP]</code>, sehingga tersisa 2 token kata atau subword.</p>
+</details>
+<h3 id="latihan-4-kata-bermakna-ganda">Latihan 4 — Kata bermakna ganda</h3>
+<p>Ulangi Bagian 7 dengan kata <em>bulan</em> (bulan di langit dan bulan kalender). Pastikan kata itu menjadi satu token utuh.</p>
+<h2 id="12-checklist-penguasaan">12. Checklist Penguasaan</h2>
+<ul>
+<li>[ ] Saya dapat menjelaskan arti bidirectional.</li>
+<li>[ ] Saya dapat membedakan pre-training dan fine-tuning.</li>
+<li>[ ] Saya memahami MLM dan NSP.</li>
+<li>[ ] Saya memahami subword dan tanda <code>##</code>.</li>
+<li>[ ] Saya dapat membaca tiga input BERT.</li>
+<li>[ ] Saya memahami shape output BERT.</li>
+<li>[ ] Saya dapat menjelaskan contextual embedding.</li>
+<li>[ ] Saya siap mempelajari IndoBERT.</li>
+</ul>
+<h2 id="13-ringkasan">13. Ringkasan</h2>
+<ul>
+<li>BERT adalah Transformer encoder yang memahami konteks dari dua arah.</li>
+<li>Pre-training mempelajari bahasa dari teks tanpa label; fine-tuning menyesuaikannya untuk tugas khusus.</li>
+<li>WordPiece memecah kata jarang menjadi subword.</li>
+<li>Vektor BERT bergantung pada konteks kalimat.</li>
+<li>Untuk klasifikasi, layer tambahan di atas <code>[CLS]</code> harus dilatih terlebih dahulu.</li>
+<li>Langkah berikutnya adalah <strong>IndoBERT</strong>, BERT yang dilatih pada teks bahasa Indonesia.</li>
+</ul>
+<h2 id="referensi">Referensi</h2>
+<ul>
+<li>Devlin, J., Chang, M.-W., Lee, K., &amp; Toutanova, K. (2019). <em>BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding</em>. NAACL.</li>
+<li>Koto, F., Rahimi, A., Lau, J. H., &amp; Baldwin, T. (2020). <em>IndoLEM and IndoBERT: A Benchmark Dataset and Pre-trained Language Model for Indonesian NLP</em>. COLING.</li>
+<li>Dokumentasi Hugging Face Transformers.</li>
+</ul>
 
 
 
@@ -1660,9 +3024,9 @@
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   Back to top
 </button>
         
@@ -1672,13 +3036,13 @@
   
     
       
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
           <a href="../12-transformer/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Transformer">
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
             </div>
             <div class="md-footer__title">
               <span class="md-footer__direction">
@@ -1703,7 +3067,7 @@
             </div>
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
             </div>
           </a>
         
@@ -1735,7 +3099,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
@@ -1745,5 +3109,7 @@
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>

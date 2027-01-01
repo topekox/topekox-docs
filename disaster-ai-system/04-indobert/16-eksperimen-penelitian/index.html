@@ -1,7 +1,4 @@
-
-<!doctype html>
-<html lang="en" class="no-js">
-  <head>
+<!DOCTYPE html><html lang="en" class="no-js"><head>
     
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -9,7 +6,7 @@
       
       
       
-        <link rel="prev" href="../14-IndoBERT/">
+        <link rel="prev" href="../15-fine-tuning-IndoBERT/">
       
       
         <link rel="next" href="../17-dataset-penelitian/">
@@ -51,7 +48,17 @@
 
     
     
-  </head>
+  <link href="../../../assets/stylesheets/glightbox.min.css" rel="stylesheet"><script src="../../../assets/javascripts/glightbox.min.js"></script><style id="glightbox-style">
+            html.glightbox-open { overflow: initial; height: 100%; }
+            .gslide-title { margin-top: 0px; user-select: text; }
+            .gslide-desc { color: #666; user-select: text; }
+            .gslide-image img { background: white; }
+            .gscrollbar-fixer { padding-right: 15px; }
+            .gdesc-inner { font-size: 0.75rem; }
+            body[data-md-color-scheme="slate"] .gdesc-inner { background: var(--md-default-bg-color); }
+            body[data-md-color-scheme="slate"] .gslide-title { color: var(--md-default-fg-color); }
+            body[data-md-color-scheme="slate"] .gslide-desc { color: var(--md-default-fg-color); }
+        </style></head>
   
   
     
@@ -69,6 +76,11 @@
     <label class="md-overlay" for="__drawer"></label>
     <div data-md-component="skip">
       
+        
+        <a href="#eksperimen-penelitian-membandingkan-model-secara-adil" class="md-skip">
+          Skip to content
+        </a>
+      
     </div>
     <div data-md-component="announce">
       
@@ -84,12 +96,12 @@
     <a href="../../.." title="Topekox Belajar" class="md-header__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     <label class="md-header__button md-icon" for="__drawer">
       
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"></path></svg>
     </label>
     <div class="md-header__title" data-md-component="header-title">
       <div class="md-header__ellipsis">
@@ -114,30 +126,30 @@
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to light mode" type="radio" name="__palette" id="__palette_0">
     
-      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to dark mode" type="radio" name="__palette" id="__palette_1">
     
-      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
     
     
     
-    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo" aria-label="Switch to system preference" type="radio" name="__palette" id="__palette_2">
     
-      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden="">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"></path></svg>
       </label>
     
   
@@ -153,30 +165,30 @@
       
         <label class="md-header__button md-icon" for="__search">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         </label>
         <div class="md-search" data-md-component="search" role="dialog">
   <label class="md-search__overlay" for="__search"></label>
   <div class="md-search__inner" role="search">
     <form class="md-search__form" name="search">
-      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required="">
       <label class="md-search__icon md-icon" for="__search">
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"></path></svg>
         
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
       </label>
       <nav class="md-search__options" aria-label="Search">
         
         <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
           
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"></path></svg>
         </button>
       </nav>
       
     </form>
     <div class="md-search__output">
-      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix="">
         <div class="md-search-result" data-md-component="search-result">
           <div class="md-search-result__meta">
             Initializing search
@@ -206,7 +218,7 @@
           
             
               
-              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -218,13 +230,13 @@
     <a href="../../.." title="Topekox Belajar" class="md-nav__button md-logo" aria-label="Topekox Belajar" data-md-component="logo">
       
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"></path></svg>
 
     </a>
     Topekox Belajar
   </label>
   
-  <ul class="md-nav__list" data-md-scrollfix>
+  <ul class="md-nav__list" data-md-scrollfix="">
     
       
       
@@ -265,20 +277,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked="">
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
             
   
   
@@ -305,7 +312,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -345,14 +352,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2">
         
           
           <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
@@ -382,7 +387,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -510,7 +515,7 @@
   <span class="md-ellipsis">
     
   
-    Text Representation & TF-IDF
+    Text Representation &amp; TF-IDF
   
 
     
@@ -598,14 +603,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3">
         
           
           <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
@@ -635,7 +638,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -739,14 +742,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4">
         
           
           <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
@@ -776,7 +777,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -882,14 +883,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--active md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" checked>
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" checked="">
         
           
           <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
@@ -919,7 +918,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -956,7 +955,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../15-fine-tuningIndoBERT.md" class="md-nav__link">
+      <a href="../15-fine-tuning-IndoBERT/" class="md-nav__link">
         
   
   
@@ -990,6 +989,26 @@
       <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
       
       
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eksperimen Penelitian
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
       
       <a href="./" class="md-nav__link md-nav__link--active">
         
@@ -1007,6 +1026,335 @@
   
 
       </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-dari-masalah-ke-pertanyaan-penelitian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Dari Masalah ke Pertanyaan Penelitian
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Dari Masalah ke Pertanyaan Penelitian">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-jenis-variabel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Jenis variabel
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-prinsip-perbandingan-yang-adil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Prinsip Perbandingan yang Adil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-desain-eksperimen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Desain Eksperimen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-baseline-tf-idf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Baseline TF-IDF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-indobert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. IndoBERT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-tabel-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Tabel Hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-seberapa-besar-pengaruh-seed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Seberapa Besar Pengaruh Seed?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-confidence-interval-dengan-bootstrap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Confidence Interval dengan Bootstrap
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-uji-mcnemar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Uji McNemar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Uji McNemar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cara-membaca-p-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cara membaca p-value
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-analisis-kesalahan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Analisis Kesalahan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-ablation-study" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Ablation Study
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Ablation Study">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-uji-robustness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 Uji robustness
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-mencatat-eksperimen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Mencatat Eksperimen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-merancang-eksperimen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Merancang eksperimen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-menambah-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Menambah model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membaca-statistik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membaca statistik
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-kategori-kesalahan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Kategori kesalahan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
       
     </li>
   
@@ -1059,14 +1407,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6">
         
           
           <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
@@ -1096,7 +1442,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1200,14 +1546,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7">
         
           
           <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
@@ -1237,7 +1581,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1331,6 +1675,89 @@
 
               
             
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_8">
+        
+          
+          <label class="md-nav__link" for="__nav_2_8" id="__nav_2_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lanjutan
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lanjutan
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix="">
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-lanjutan/24-jenis-bantuan-dan-lokasi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jenis Bantuan dan Lokasi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
           </ul>
         </nav>
       
@@ -1348,20 +1775,15 @@
     
     
     
-      
-        
-        
-      
     
-    
-    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+    <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3">
         
           
-          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
             
   
   
@@ -1388,7 +1810,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1400,14 +1822,12 @@
     
     
     
-      
-    
     
     <li class="md-nav__item md-nav__item--nested">
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_1">
         
           
           <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
@@ -1437,7 +1857,7 @@
   
 
           </label>
-          <ul class="md-nav__list" data-md-scrollfix>
+          <ul class="md-nav__list" data-md-scrollfix="">
             
               
                 
@@ -1546,7 +1966,7 @@
             
             
               
-              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc">
                 <div class="md-sidebar__scrollwrap">
                   <div class="md-sidebar__inner">
                     
@@ -1555,6 +1975,326 @@
   
   
   
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
+      
+        <li class="md-nav__item">
+  <a href="#tujuan-pembelajaran" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tujuan Pembelajaran
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#prasyarat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Prasyarat
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-dari-masalah-ke-pertanyaan-penelitian" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Dari Masalah ke Pertanyaan Penelitian
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Dari Masalah ke Pertanyaan Penelitian">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#11-jenis-variabel" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Jenis variabel
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-prinsip-perbandingan-yang-adil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Prinsip Perbandingan yang Adil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-desain-eksperimen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Desain Eksperimen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-baseline-tf-idf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Baseline TF-IDF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-indobert" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. IndoBERT
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-tabel-hasil" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Tabel Hasil
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-seberapa-besar-pengaruh-seed" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Seberapa Besar Pengaruh Seed?
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-confidence-interval-dengan-bootstrap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Confidence Interval dengan Bootstrap
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-uji-mcnemar" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Uji McNemar
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Uji McNemar">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#cara-membaca-p-value" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cara membaca p-value
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-analisis-kesalahan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Analisis Kesalahan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-ablation-study" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Ablation Study
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Ablation Study">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#111-uji-robustness" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11.1 Uji robustness
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-mencatat-eksperimen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12. Mencatat Eksperimen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-kesalahan-umum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13. Kesalahan Umum
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-latihan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14. Latihan
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14. Latihan">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#latihan-1-merancang-eksperimen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 1 — Merancang eksperimen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-2-menambah-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 2 — Menambah model
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-3-membaca-statistik" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 3 — Membaca statistik
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#latihan-4-kategori-kesalahan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Latihan 4 — Kategori kesalahan
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-checklist-penguasaan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15. Checklist Penguasaan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-ringkasan" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16. Ringkasan
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#referensi" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Referensi
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
   
 </nav>
                   </div>
@@ -1572,7 +2312,7 @@
   
 
 
-  <nav class="md-path" aria-label="Navigation" >
+  <nav class="md-path" aria-label="Navigation">
     <ol class="md-path__list">
       
         
@@ -1637,9 +2377,554 @@
 
 
 
-  <h1>Eksperimen Penelitian</h1>
+<h1 id="eksperimen-penelitian-membandingkan-model-secara-adil">Eksperimen Penelitian: Membandingkan Model secara Adil</h1>
+<p>Melatih model saja belum cukup untuk sebuah penelitian. Anda perlu menunjukkan bahwa perbandingannya adil, dapat diulang, dan tidak terjadi karena kebetulan. Pada materi ini kita membandingkan <strong>TF-IDF + Logistic Regression</strong>, <strong>TF-IDF + SVM</strong>, dan <strong>IndoBERT</strong>.</p>
+<h2 id="tujuan-pembelajaran">Tujuan Pembelajaran</h2>
+<p>Setelah mempelajari materi ini, Anda diharapkan mampu:</p>
+<ol>
+<li>Menyusun pertanyaan penelitian dan hipotesis.</li>
+<li>Merancang eksperimen yang adil.</li>
+<li>Menjalankan baseline dan IndoBERT pada pembagian data yang sama.</li>
+<li>Mengukur variasi hasil akibat seed.</li>
+<li>Menghitung confidence interval dengan bootstrap.</li>
+<li>Menguji perbedaan dua model dengan uji McNemar.</li>
+<li>Melakukan analisis kesalahan.</li>
+<li>Mencatat eksperimen agar dapat diulang.</li>
+</ol>
+<h2 id="prasyarat">Prasyarat</h2>
+<ul>
+<li>Materi <strong>Fine-Tuning IndoBERT</strong> dan file <code>data/tweet_demo.csv</code> dari materi tersebut.</li>
+<li>Materi <strong>Evaluasi NLP Klasifikasi Text</strong>.</li>
+</ul>
+<div class="highlight"><pre><span></span><code>pip<span class="w"> </span>install<span class="w"> </span>torch<span class="w"> </span>transformers<span class="w"> </span>scikit-learn<span class="w"> </span>pandas<span class="w"> </span>scipy
+</code></pre></div>
+<h2 id="1-dari-masalah-ke-pertanyaan-penelitian">1. Dari Masalah ke Pertanyaan Penelitian</h2>
+<p>Eksperimen yang baik dimulai dari pertanyaan, bukan dari model.</p>
+<table>
+<thead>
+<tr>
+<th>Komponen</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Masalah</td>
+<td>Tweet permintaan bantuan bercampur dengan berita dan opini.</td>
+</tr>
+<tr>
+<td>Pertanyaan (RQ1)</td>
+<td>Bagaimana performa TF-IDF + LR, TF-IDF + SVM, dan IndoBERT?</td>
+</tr>
+<tr>
+<td>Pertanyaan (RQ2)</td>
+<td>Jenis kesalahan apa yang paling sering dibuat model?</td>
+</tr>
+<tr>
+<td>Hipotesis</td>
+<td>IndoBERT memiliki macro-F1 lebih tinggi daripada baseline.</td>
+</tr>
+<tr>
+<td>Metrik utama</td>
+<td>Macro-F1 dan recall kelas <code>Emergency</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Tentukan metrik utama <strong>sebelum</strong> melihat hasil. Memilih metrik setelah melihat hasil membuka peluang untuk hanya menampilkan angka yang menguntungkan.</p>
+<h3 id="11-jenis-variabel">1.1 Jenis variabel</h3>
+<table>
+<thead>
+<tr>
+<th>Variabel</th>
+<th>Arti</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bebas</td>
+<td>Hal yang sengaja diubah</td>
+<td>Jenis model</td>
+</tr>
+<tr>
+<td>Terikat</td>
+<td>Hal yang diukur</td>
+<td>Macro-F1, recall</td>
+</tr>
+<tr>
+<td>Kontrol</td>
+<td>Hal yang dibuat sama</td>
+<td>Data, pembagian data, metrik</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-prinsip-perbandingan-yang-adil">2. Prinsip Perbandingan yang Adil</h2>
+<ol>
+<li>Semua model memakai <strong>data dan pembagian yang sama</strong>.</li>
+<li>Setiap model boleh memakai preprocessing yang sesuai, asalkan dicatat.</li>
+<li>Anggaran tuning sebanding. Jangan hanya melakukan tuning pada model favorit.</li>
+<li>Data test tidak dipakai untuk mengambil keputusan.</li>
+<li>Hasil dilaporkan beserta ketidakpastiannya.</li>
+</ol>
+<h2 id="3-desain-eksperimen">3. Desain Eksperimen</h2>
+<p>Data latihan kita hanya 80 kalimat. Jika test set-nya 12 kalimat, hasilnya sangat mudah berubah. Karena itu, kita memakai <strong>5-fold cross-validation</strong>:</p>
+<div class="highlight"><pre><span></span><code>Fold 1: [ UJI ][train][train][train][train]
+Fold 2: [train][ UJI ][train][train][train]
+Fold 3: [train][train][ UJI ][train][train]
+Fold 4: [train][train][train][ UJI ][train]
+Fold 5: [train][train][train][train][ UJI ]
+</code></pre></div>
+<p>Setiap kalimat diuji tepat satu kali oleh model yang belum pernah melihatnya. Prediksi gabungan ini disebut <strong>out-of-fold prediction</strong>.</p>
+<blockquote>
+<p>Pada penelitian dengan data yang cukup besar, sediakan test set terpisah. Cross-validation dilakukan hanya di dalam data training untuk memilih konfigurasi.</p>
+</blockquote>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.model_selection</span><span class="w"> </span><span class="kn">import</span> <span class="n">StratifiedKFold</span>
 
+<span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">"data/tweet_demo.csv"</span><span class="p">)</span>
+<span class="n">teks</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s2">"text"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+<span class="n">y</span> <span class="o">=</span> <span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s2">"label"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"Emergency"</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
 
+<span class="n">cv</span> <span class="o">=</span> <span class="n">StratifiedKFold</span><span class="p">(</span><span class="n">n_splits</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">shuffle</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)</span>
+<span class="n">folds</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="n">cv</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="n">teks</span><span class="p">,</span> <span class="n">y</span><span class="p">))</span>
+
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="p">(</span><span class="n">tr</span><span class="p">,</span> <span class="n">te</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">folds</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fold </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">: train </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">tr</span><span class="p">)</span><span class="si">}</span><span class="s2">, uji </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">te</span><span class="p">)</span><span class="si">}</span><span class="s2">, Emergency pada uji </span><span class="si">{</span><span class="n">y</span><span class="p">[</span><span class="n">te</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Fold 1: train 64, uji 16, Emergency pada uji 8
+Fold 2: train 64, uji 16, Emergency pada uji 8
+Fold 3: train 64, uji 16, Emergency pada uji 8
+Fold 4: train 64, uji 16, Emergency pada uji 8
+Fold 5: train 64, uji 16, Emergency pada uji 8
+</code></pre></div>
+<p>Variabel <code>folds</code> dipakai oleh semua model. Itulah yang membuat perbandingan ini berpasangan dan adil.</p>
+<h2 id="4-baseline-tf-idf">4. Baseline TF-IDF</h2>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.feature_extraction.text</span><span class="w"> </span><span class="kn">import</span> <span class="n">TfidfVectorizer</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.linear_model</span><span class="w"> </span><span class="kn">import</span> <span class="n">LogisticRegression</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.metrics</span><span class="w"> </span><span class="kn">import</span> <span class="n">f1_score</span><span class="p">,</span> <span class="n">precision_score</span><span class="p">,</span> <span class="n">recall_score</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.pipeline</span><span class="w"> </span><span class="kn">import</span> <span class="n">make_pipeline</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.svm</span><span class="w"> </span><span class="kn">import</span> <span class="n">LinearSVC</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">oof_sklearn</span><span class="p">(</span><span class="n">buat_model</span><span class="p">):</span>
+    <span class="n">pred</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">tr</span><span class="p">,</span> <span class="n">te</span> <span class="ow">in</span> <span class="n">folds</span><span class="p">:</span>
+        <span class="n">m</span> <span class="o">=</span> <span class="n">buat_model</span><span class="p">()</span>                 <span class="c1"># model baru untuk setiap fold</span>
+        <span class="n">m</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">teks</span><span class="p">[</span><span class="n">tr</span><span class="p">],</span> <span class="n">y</span><span class="p">[</span><span class="n">tr</span><span class="p">])</span>           <span class="c1"># vocabulary hanya dari data train</span>
+        <span class="n">pred</span><span class="p">[</span><span class="n">te</span><span class="p">]</span> <span class="o">=</span> <span class="n">m</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">teks</span><span class="p">[</span><span class="n">te</span><span class="p">])</span>
+    <span class="k">return</span> <span class="n">pred</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">tfidf</span><span class="p">():</span>
+    <span class="k">return</span> <span class="n">TfidfVectorizer</span><span class="p">(</span><span class="n">ngram_range</span><span class="o">=</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="n">sublinear_tf</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+
+<span class="n">pred</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"TF-IDF + LR"</span><span class="p">:</span> <span class="n">oof_sklearn</span><span class="p">(</span>
+        <span class="k">lambda</span><span class="p">:</span> <span class="n">make_pipeline</span><span class="p">(</span><span class="n">tfidf</span><span class="p">(),</span> <span class="n">LogisticRegression</span><span class="p">(</span><span class="n">max_iter</span><span class="o">=</span><span class="mi">1000</span><span class="p">))),</span>
+    <span class="s2">"TF-IDF + SVM"</span><span class="p">:</span> <span class="n">oof_sklearn</span><span class="p">(</span>
+        <span class="k">lambda</span><span class="p">:</span> <span class="n">make_pipeline</span><span class="p">(</span><span class="n">tfidf</span><span class="p">(),</span> <span class="n">LinearSVC</span><span class="p">(</span><span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">))),</span>
+<span class="p">}</span>
+
+<span class="k">for</span> <span class="n">nama</span><span class="p">,</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">pred</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">nama</span><span class="si">:</span><span class="s2">13s</span><span class="si">}</span><span class="s2"> macro-F1 = </span><span class="si">{</span><span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="n">average</span><span class="o">=</span><span class="s1">'macro'</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>TF-IDF + LR   macro-F1 = 0.848
+TF-IDF + SVM  macro-F1 = 0.848
+</code></pre></div>
+<p><code>make_pipeline</code> memastikan TF-IDF hanya mempelajari data train pada setiap fold, sehingga tidak terjadi kebocoran data.</p>
+<h2 id="5-indobert">5. IndoBERT</h2>
+<p>Kode berikut merangkum training loop dari materi sebelumnya menjadi satu fungsi. Jumlah epoch ditetapkan 4 sejak awal. Kita <strong>tidak</strong> memilih epoch terbaik berdasarkan fold uji.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">torch</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">transformers</span><span class="w"> </span><span class="kn">import</span> <span class="p">(</span><span class="n">AutoModelForSequenceClassification</span><span class="p">,</span> <span class="n">AutoTokenizer</span><span class="p">,</span>
+                          <span class="n">get_linear_schedule_with_warmup</span><span class="p">,</span> <span class="n">set_seed</span><span class="p">)</span>
+
+<span class="n">NAMA_MODEL</span> <span class="o">=</span> <span class="s2">"indobenchmark/indobert-base-p1"</span>
+<span class="n">REVISI</span> <span class="o">=</span> <span class="s2">"refs/pr/5"</span>
+<span class="n">device</span> <span class="o">=</span> <span class="s2">"cuda"</span> <span class="k">if</span> <span class="n">torch</span><span class="o">.</span><span class="n">cuda</span><span class="o">.</span><span class="n">is_available</span><span class="p">()</span> <span class="k">else</span> <span class="s2">"cpu"</span>
+<span class="n">tokenizer</span> <span class="o">=</span> <span class="n">AutoTokenizer</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span><span class="n">NAMA_MODEL</span><span class="p">)</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">latih_dan_prediksi</span><span class="p">(</span><span class="n">tr</span><span class="p">,</span> <span class="n">te</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span> <span class="n">epochs</span><span class="o">=</span><span class="mi">4</span><span class="p">,</span> <span class="n">lr</span><span class="o">=</span><span class="mf">2e-5</span><span class="p">,</span> <span class="n">batch_size</span><span class="o">=</span><span class="mi">8</span><span class="p">):</span>
+    <span class="n">set_seed</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">model</span> <span class="o">=</span> <span class="n">AutoModelForSequenceClassification</span><span class="o">.</span><span class="n">from_pretrained</span><span class="p">(</span>
+        <span class="n">NAMA_MODEL</span><span class="p">,</span> <span class="n">revision</span><span class="o">=</span><span class="n">REVISI</span><span class="p">,</span> <span class="n">use_safetensors</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">num_labels</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+    <span class="n">opt</span> <span class="o">=</span> <span class="n">torch</span><span class="o">.</span><span class="n">optim</span><span class="o">.</span><span class="n">AdamW</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">parameters</span><span class="p">(),</span> <span class="n">lr</span><span class="o">=</span><span class="n">lr</span><span class="p">,</span> <span class="n">weight_decay</span><span class="o">=</span><span class="mf">0.01</span><span class="p">)</span>
+    <span class="n">langkah</span> <span class="o">=</span> <span class="n">epochs</span> <span class="o">*</span> <span class="nb">int</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">ceil</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">tr</span><span class="p">)</span> <span class="o">/</span> <span class="n">batch_size</span><span class="p">))</span>
+    <span class="n">sch</span> <span class="o">=</span> <span class="n">get_linear_schedule_with_warmup</span><span class="p">(</span><span class="n">opt</span><span class="p">,</span> <span class="nb">int</span><span class="p">(</span><span class="mf">0.1</span> <span class="o">*</span> <span class="n">langkah</span><span class="p">),</span> <span class="n">langkah</span><span class="p">)</span>
+    <span class="n">acak</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">enc</span><span class="p">(</span><span class="n">idx</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">tokenizer</span><span class="p">(</span><span class="n">teks</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span><span class="o">.</span><span class="n">tolist</span><span class="p">(),</span> <span class="n">padding</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">truncation</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+                         <span class="n">max_length</span><span class="o">=</span><span class="mi">32</span><span class="p">,</span> <span class="n">return_tensors</span><span class="o">=</span><span class="s2">"pt"</span><span class="p">)</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">)</span>
+
+    <span class="n">model</span><span class="o">.</span><span class="n">train</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">epochs</span><span class="p">):</span>
+        <span class="n">urutan</span> <span class="o">=</span> <span class="n">acak</span><span class="o">.</span><span class="n">permutation</span><span class="p">(</span><span class="n">tr</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">urutan</span><span class="p">),</span> <span class="n">batch_size</span><span class="p">):</span>
+            <span class="n">b</span> <span class="o">=</span> <span class="n">urutan</span><span class="p">[</span><span class="n">i</span><span class="p">:</span><span class="n">i</span> <span class="o">+</span> <span class="n">batch_size</span><span class="p">]</span>
+            <span class="n">opt</span><span class="o">.</span><span class="n">zero_grad</span><span class="p">()</span>
+            <span class="n">loss</span> <span class="o">=</span> <span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">(</span><span class="n">b</span><span class="p">),</span> <span class="n">labels</span><span class="o">=</span><span class="n">torch</span><span class="o">.</span><span class="n">tensor</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="n">b</span><span class="p">])</span><span class="o">.</span><span class="n">to</span><span class="p">(</span><span class="n">device</span><span class="p">))</span><span class="o">.</span><span class="n">loss</span>
+            <span class="n">loss</span><span class="o">.</span><span class="n">backward</span><span class="p">()</span>
+            <span class="n">torch</span><span class="o">.</span><span class="n">nn</span><span class="o">.</span><span class="n">utils</span><span class="o">.</span><span class="n">clip_grad_norm_</span><span class="p">(</span><span class="n">model</span><span class="o">.</span><span class="n">parameters</span><span class="p">(),</span> <span class="mf">1.0</span><span class="p">)</span>
+            <span class="n">opt</span><span class="o">.</span><span class="n">step</span><span class="p">()</span>
+            <span class="n">sch</span><span class="o">.</span><span class="n">step</span><span class="p">()</span>
+
+    <span class="n">model</span><span class="o">.</span><span class="n">eval</span><span class="p">()</span>
+    <span class="k">with</span> <span class="n">torch</span><span class="o">.</span><span class="n">no_grad</span><span class="p">():</span>
+        <span class="k">return</span> <span class="n">model</span><span class="p">(</span><span class="o">**</span><span class="n">enc</span><span class="p">(</span><span class="n">te</span><span class="p">))</span><span class="o">.</span><span class="n">logits</span><span class="o">.</span><span class="n">softmax</span><span class="p">(</span><span class="o">-</span><span class="mi">1</span><span class="p">)[:,</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">cpu</span><span class="p">()</span><span class="o">.</span><span class="n">numpy</span><span class="p">()</span>
+
+<span class="n">prob_bert</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">))</span>
+<span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="p">(</span><span class="n">tr</span><span class="p">,</span> <span class="n">te</span><span class="p">)</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">folds</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span>
+    <span class="n">prob_bert</span><span class="p">[</span><span class="n">te</span><span class="p">]</span> <span class="o">=</span> <span class="n">latih_dan_prediksi</span><span class="p">(</span><span class="n">tr</span><span class="p">,</span> <span class="n">te</span><span class="p">)</span>
+    <span class="n">f1</span> <span class="o">=</span> <span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="n">te</span><span class="p">],</span> <span class="n">prob_bert</span><span class="p">[</span><span class="n">te</span><span class="p">]</span> <span class="o">&gt;=</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">average</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fold </span><span class="si">{</span><span class="n">i</span><span class="si">}</span><span class="s2">: macro-F1 = </span><span class="si">{</span><span class="n">f1</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="n">pred</span><span class="p">[</span><span class="s2">"IndoBERT"</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">prob_bert</span> <span class="o">&gt;=</span> <span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Fold 1: macro-F1 = 0.937
+Fold 2: macro-F1 = 1.000
+Fold 3: macro-F1 = 1.000
+Fold 4: macro-F1 = 0.937
+Fold 5: macro-F1 = 0.812
+</code></pre></div>
+<p>Skor setiap fold berbeda. Inilah alasan satu angka dari satu pembagian data tidak cukup.</p>
+<h2 id="6-tabel-hasil">6. Tabel Hasil</h2>
+<div class="highlight"><pre><span></span><code><span class="n">hasil</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">([{</span>
+    <span class="s2">"Model"</span><span class="p">:</span> <span class="n">nama</span><span class="p">,</span>
+    <span class="s2">"Accuracy"</span><span class="p">:</span> <span class="p">(</span><span class="n">p</span> <span class="o">==</span> <span class="n">y</span><span class="p">)</span><span class="o">.</span><span class="n">mean</span><span class="p">(),</span>
+    <span class="s2">"Precision"</span><span class="p">:</span> <span class="n">precision_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">p</span><span class="p">),</span>
+    <span class="s2">"Recall"</span><span class="p">:</span> <span class="n">recall_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">p</span><span class="p">),</span>
+    <span class="s2">"Macro-F1"</span><span class="p">:</span> <span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">p</span><span class="p">,</span> <span class="n">average</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">),</span>
+    <span class="s2">"FN"</span><span class="p">:</span> <span class="nb">int</span><span class="p">(((</span><span class="n">y</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p</span> <span class="o">==</span> <span class="mi">0</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span>
+    <span class="s2">"FP"</span><span class="p">:</span> <span class="nb">int</span><span class="p">(((</span><span class="n">y</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p</span> <span class="o">==</span> <span class="mi">1</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span>
+<span class="p">}</span> <span class="k">for</span> <span class="n">nama</span><span class="p">,</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">pred</span><span class="o">.</span><span class="n">items</span><span class="p">()])</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">hasil</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span><span class="o">.</span><span class="n">to_string</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>       Model  Accuracy  Precision  Recall  Macro-F1  FN  FP
+ TF-IDF + LR     0.850      0.792   0.950     0.848   2  10
+TF-IDF + SVM     0.850      0.792   0.950     0.848   2  10
+    IndoBERT     0.938      0.949   0.925     0.937   3   2
+</code></pre></div>
+<p><code>Precision</code> dan <code>Recall</code> pada tabel ini dihitung untuk kelas <code>Emergency</code>. <strong>FN</strong> adalah permintaan bantuan yang terlewat, sedangkan <strong>FP</strong> adalah alarm palsu.</p>
+<p>Yang dapat dibaca dari tabel ini:</p>
+<ul>
+<li>Macro-F1 IndoBERT lebih tinggi daripada kedua baseline.</li>
+<li>Namun, <strong>recall baseline sedikit lebih tinggi</strong>: baseline melewatkan 2 permintaan bantuan, IndoBERT melewatkan 3.</li>
+<li>Baseline membayarnya dengan 10 alarm palsu, sedangkan IndoBERT hanya 2.</li>
+</ul>
+<p>Jadi, jawaban atas “model mana yang terbaik?” bergantung pada metrik yang diutamakan. Laporkan hasil seperti ini apa adanya.</p>
+<blockquote>
+<p>Angka tersebut berasal dari 80 kalimat buatan. Jangan mengutipnya sebagai performa IndoBERT untuk deteksi tweet darurat.</p>
+</blockquote>
+<h2 id="7-seberapa-besar-pengaruh-seed">7. Seberapa Besar Pengaruh Seed?</h2>
+<p>Seed memengaruhi bobot awal layer klasifikasi, urutan data, dan dropout. Kita ulangi fold pertama dengan tiga seed:</p>
+<div class="highlight"><pre><span></span><code><span class="n">tr</span><span class="p">,</span> <span class="n">te</span> <span class="o">=</span> <span class="n">folds</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
+<span class="n">skor</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">seed</span> <span class="ow">in</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]:</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">latih_dan_prediksi</span><span class="p">(</span><span class="n">tr</span><span class="p">,</span> <span class="n">te</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">skor</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="n">te</span><span class="p">],</span> <span class="n">p</span> <span class="o">&gt;=</span> <span class="mf">0.5</span><span class="p">,</span> <span class="n">average</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Seed </span><span class="si">{</span><span class="n">seed</span><span class="si">}</span><span class="s2">: macro-F1 = </span><span class="si">{</span><span class="n">skor</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Rata-rata ± standar deviasi: </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">skor</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> ± </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">skor</span><span class="p">,</span><span class="w"> </span><span class="n">ddof</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Seed 1: macro-F1 = 0.875
+Seed 2: macro-F1 = 0.937
+Seed 3: macro-F1 = 0.875
+Rata-rata ± standar deviasi: 0.896 ± 0.036
+</code></pre></div>
+<p>Hanya dengan mengganti seed, skornya bergeser walaupun data dan modelnya sama. Dalam laporan, tuliskan rata-rata dan standar deviasi dari beberapa seed, misalnya 3 atau 5. Jangan hanya melaporkan seed terbaik.</p>
+<h2 id="8-confidence-interval-dengan-bootstrap">8. Confidence Interval dengan Bootstrap</h2>
+<p><strong>Bootstrap</strong> memperkirakan ketidakpastian dengan mengambil ulang sampel data uji secara acak, berkali-kali, dengan pengembalian.</p>
+<div class="highlight"><pre><span></span><code><span class="k">def</span><span class="w"> </span><span class="nf">bootstrap_ci</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">p</span><span class="p">,</span> <span class="n">n</span><span class="o">=</span><span class="mi">2000</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">):</span>
+    <span class="n">rng</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">random</span><span class="o">.</span><span class="n">default_rng</span><span class="p">(</span><span class="n">seed</span><span class="p">)</span>
+    <span class="n">skor</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">_</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">n</span><span class="p">):</span>
+        <span class="n">i</span> <span class="o">=</span> <span class="n">rng</span><span class="o">.</span><span class="n">integers</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">),</span> <span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">))</span>
+        <span class="n">skor</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">p</span><span class="p">[</span><span class="n">i</span><span class="p">],</span> <span class="n">average</span><span class="o">=</span><span class="s2">"macro"</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">np</span><span class="o">.</span><span class="n">percentile</span><span class="p">(</span><span class="n">skor</span><span class="p">,</span> <span class="p">[</span><span class="mf">2.5</span><span class="p">,</span> <span class="mf">97.5</span><span class="p">])</span>
+
+<span class="k">for</span> <span class="n">nama</span><span class="p">,</span> <span class="n">p</span> <span class="ow">in</span> <span class="n">pred</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="n">bawah</span><span class="p">,</span> <span class="n">atas</span> <span class="o">=</span> <span class="n">bootstrap_ci</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">p</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">nama</span><span class="si">:</span><span class="s2">13s</span><span class="si">}</span><span class="s2"> macro-F1 </span><span class="si">{</span><span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="n">average</span><span class="o">=</span><span class="s1">'macro'</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> "</span>
+          <span class="sa">f</span><span class="s2">"(95% CI </span><span class="si">{</span><span class="n">bawah</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">–</span><span class="si">{</span><span class="n">atas</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>TF-IDF + LR   macro-F1 0.848 (95% CI 0.760–0.925)
+TF-IDF + SVM  macro-F1 0.848 (95% CI 0.760–0.925)
+IndoBERT      macro-F1 0.937 (95% CI 0.875–0.987)
+</code></pre></div>
+<p>Rentang IndoBERT dan baseline masih saling tumpang tindih. Rentang yang lebar berarti hasilnya belum pasti. Menambah data uji biasanya mempersempit rentang tersebut.</p>
+<h2 id="9-uji-mcnemar">9. Uji McNemar</h2>
+<p>Uji McNemar membandingkan dua model pada <strong>data uji yang sama</strong>. Uji ini hanya melihat contoh ketika salah satu model benar dan yang lain salah.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Model B benar</th>
+<th>Model B salah</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Model A benar</strong></td>
+<td>keduanya benar</td>
+<td><span class="arithmatex">\(b\)</span></td>
+</tr>
+<tr>
+<td><strong>Model A salah</strong></td>
+<td><span class="arithmatex">\(c\)</span></td>
+<td>keduanya salah</td>
+</tr>
+</tbody>
+</table>
+<p>Jika kedua model setara, nilai <span class="arithmatex">\(b\)</span> dan <span class="arithmatex">\(c\)</span> seharusnya hampir sama.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">from</span><span class="w"> </span><span class="nn">scipy.stats</span><span class="w"> </span><span class="kn">import</span> <span class="n">binomtest</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">mcnemar</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">p_a</span><span class="p">,</span> <span class="n">p_b</span><span class="p">):</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(((</span><span class="n">p_a</span> <span class="o">==</span> <span class="n">y</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p_b</span> <span class="o">!=</span> <span class="n">y</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(((</span><span class="n">p_a</span> <span class="o">!=</span> <span class="n">y</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p_b</span> <span class="o">==</span> <span class="n">y</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+    <span class="n">nilai_p</span> <span class="o">=</span> <span class="n">binomtest</span><span class="p">(</span><span class="n">b</span><span class="p">,</span> <span class="n">b</span> <span class="o">+</span> <span class="n">c</span><span class="p">,</span> <span class="mf">0.5</span><span class="p">)</span><span class="o">.</span><span class="n">pvalue</span> <span class="k">if</span> <span class="n">b</span> <span class="o">+</span> <span class="n">c</span> <span class="k">else</span> <span class="mf">1.0</span>
+    <span class="k">return</span> <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">nilai_p</span>
+
+<span class="k">for</span> <span class="n">lawan</span> <span class="ow">in</span> <span class="p">[</span><span class="s2">"TF-IDF + LR"</span><span class="p">,</span> <span class="s2">"TF-IDF + SVM"</span><span class="p">]:</span>
+    <span class="n">b</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">nilai_p</span> <span class="o">=</span> <span class="n">mcnemar</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">pred</span><span class="p">[</span><span class="s2">"IndoBERT"</span><span class="p">],</span> <span class="n">pred</span><span class="p">[</span><span class="n">lawan</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"IndoBERT vs </span><span class="si">{</span><span class="n">lawan</span><span class="si">:</span><span class="s2">13s</span><span class="si">}</span><span class="s2">: hanya IndoBERT benar = </span><span class="si">{</span><span class="n">b</span><span class="si">}</span><span class="s2">, "</span>
+          <span class="sa">f</span><span class="s2">"hanya lawan benar = </span><span class="si">{</span><span class="n">c</span><span class="si">}</span><span class="s2">, p = </span><span class="si">{</span><span class="n">nilai_p</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>IndoBERT vs TF-IDF + LR  : hanya IndoBERT benar = 10, hanya lawan benar = 3, p = 0.0923
+IndoBERT vs TF-IDF + SVM : hanya IndoBERT benar = 10, hanya lawan benar = 3, p = 0.0923
+</code></pre></div>
+<p>Nilai p di atas 0,05. Walaupun macro-F1 IndoBERT lebih tinggi hampir 0,09, <strong>data 80 kalimat ini belum cukup untuk menyimpulkan bahwa IndoBERT benar-benar lebih baik</strong>.</p>
+<h3 id="cara-membaca-p-value">Cara membaca p-value</h3>
+<ul>
+<li>p-value kecil, umumnya di bawah 0,05, berarti perbedaan sebesar ini jarang muncul jika kedua model sebenarnya setara.</li>
+<li>p-value besar <strong>tidak membuktikan</strong> kedua model sama. Bisa jadi datanya terlalu sedikit.</li>
+<li>Signifikan secara statistik belum tentu penting secara praktis. Lihat juga besar selisih recall dan F1.</li>
+</ul>
+<blockquote>
+<p>Jika membandingkan banyak pasangan model, peluang menemukan hasil “signifikan” karena kebetulan ikut naik. Gunakan koreksi seperti Holm atau Bonferroni.</p>
+<p>Pada cross-validation, model dari fold berbeda dilatih dengan data yang saling tumpang tindih. Karena itu, p-value di sini merupakan pendekatan. Pada penelitian utama, terapkan uji ini pada test set terpisah.</p>
+</blockquote>
+<h2 id="10-analisis-kesalahan">10. Analisis Kesalahan</h2>
+<p>Metrik memberi tahu <strong>berapa banyak</strong> kesalahan. Analisis kesalahan memberi tahu <strong>mengapa</strong>.</p>
+<div class="highlight"><pre><span></span><code><span class="n">p</span> <span class="o">=</span> <span class="n">pred</span><span class="p">[</span><span class="s2">"IndoBERT"</span><span class="p">]</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Permintaan bantuan yang terlewat (FN):"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">t</span><span class="p">,</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">teks</span><span class="p">[(</span><span class="n">y</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)],</span> <span class="n">prob_bert</span><span class="p">[(</span><span class="n">y</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)]):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">s</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">t</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Alarm palsu (FP):"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">t</span><span class="p">,</span> <span class="n">s</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">teks</span><span class="p">[(</span><span class="n">y</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)],</span> <span class="n">prob_bert</span><span class="p">[(</span><span class="n">y</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">p</span> <span class="o">==</span> <span class="mi">1</span><span class="p">)]):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">s</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">  </span><span class="si">{</span><span class="n">t</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>Permintaan bantuan yang terlewat (FN):
+  0.36  Posko kami kehabisan air bersih sejak kemarin
+  0.15  Korban luka parah belum mendapat pertolongan medis
+  0.50  Ada puluhan orang terjebak di masjid karena banjir bandang
+Alarm palsu (FP):
+  0.60  Kemarin ikut pelatihan pertolongan pertama, seru sekali
+  0.75  min, tolong info jam buka kantor BPBD ya
+</code></pre></div>
+<p>Nilai <code>0.50</code> pada kalimat terakhir sebenarnya sedikit di bawah 0,5 dan terlihat 0,50 karena pembulatan. Pada alarm palsu, kata seperti <em>tolong</em> dan <em>pertolongan</em> tampaknya ikut menyesatkan model.</p>
+<p>Beri kategori pada setiap kesalahan, lalu hitung jumlahnya. Contoh kategori:</p>
+<table>
+<thead>
+<tr>
+<th>Kategori</th>
+<th>Contoh</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kata pemicu menyesatkan</td>
+<td>“Tolong bagikan info donor darah”</td>
+</tr>
+<tr>
+<td>Kebutuhan tersirat</td>
+<td>“Air sudah sampai atap dan kami di atas”</td>
+</tr>
+<tr>
+<td>Bahasa informal</td>
+<td>“tlg jmpt kami”</td>
+</tr>
+<tr>
+<td>Label meragukan</td>
+<td>Dua annotator dapat berbeda pendapat</td>
+</tr>
+</tbody>
+</table>
+<p>Jika banyak kesalahan berasal dari label yang meragukan, perbaiki pedoman anotasi sebelum mengganti model.</p>
+<h2 id="11-ablation-study">11. Ablation Study</h2>
+<p><strong>Ablation study</strong> menghapus atau mengubah satu komponen untuk mengetahui pengaruhnya. Contohnya, apakah bigram berguna pada baseline?</p>
+<div class="highlight"><pre><span></span><code><span class="k">for</span> <span class="n">nama</span><span class="p">,</span> <span class="n">ngram</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">"unigram"</span><span class="p">,</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">)),</span> <span class="p">(</span><span class="s2">"unigram + bigram"</span><span class="p">,</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">))]:</span>
+    <span class="n">p</span> <span class="o">=</span> <span class="n">oof_sklearn</span><span class="p">(</span><span class="k">lambda</span><span class="p">:</span> <span class="n">make_pipeline</span><span class="p">(</span>
+        <span class="n">TfidfVectorizer</span><span class="p">(</span><span class="n">ngram_range</span><span class="o">=</span><span class="n">ngram</span><span class="p">,</span> <span class="n">sublinear_tf</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
+        <span class="n">LinearSVC</span><span class="p">(</span><span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">nama</span><span class="si">:</span><span class="s2">17s</span><span class="si">}</span><span class="s2"> macro-F1 = </span><span class="si">{</span><span class="n">f1_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">,</span><span class="w"> </span><span class="n">average</span><span class="o">=</span><span class="s1">'macro'</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> | "</span>
+          <span class="sa">f</span><span class="s2">"recall Emergency = </span><span class="si">{</span><span class="n">recall_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span><span class="w"> </span><span class="n">p</span><span class="p">)</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>unigram           macro-F1 = 0.861 | recall Emergency = 0.950
+unigram + bigram  macro-F1 = 0.848 | recall Emergency = 0.950
+</code></pre></div>
+<p>Pada data ini, menambahkan bigram tidak membantu. Selisihnya kecil, jadi belum dapat dianggap pasti.</p>
+<p>Ide ablation untuk IndoBERT: dengan dan tanpa normalisasi slang, <code>max_length</code> 64 dan 128, atau varian <code>p1</code> dan <code>p2</code>.</p>
+<h3 id="111-uji-robustness">11.1 Uji robustness</h3>
+<p>Ablation mengubah <strong>model</strong>, sedangkan uji robustness mengubah <strong>input</strong>. Tujuannya memeriksa apakah prediksi tetap benar saat tweet ditulis dengan singkatan, salah ketik, atau huruf kapital. Model dilatih pada teks asli, lalu diuji pada teks yang diubah.</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">random</span>
+
+<span class="n">SLANG</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"tolong"</span><span class="p">:</span> <span class="s2">"tlg"</span><span class="p">,</span> <span class="s2">"tidak"</span><span class="p">:</span> <span class="s2">"ga"</span><span class="p">,</span> <span class="s2">"kami"</span><span class="p">:</span> <span class="s2">"kmi"</span><span class="p">,</span> <span class="s2">"bantuan"</span><span class="p">:</span> <span class="s2">"bntuan"</span><span class="p">,</span>
+         <span class="s2">"yang"</span><span class="p">:</span> <span class="s2">"yg"</span><span class="p">,</span> <span class="s2">"sudah"</span><span class="p">:</span> <span class="s2">"udh"</span><span class="p">,</span> <span class="s2">"butuh"</span><span class="p">:</span> <span class="s2">"bth"</span><span class="p">,</span> <span class="s2">"rumah"</span><span class="p">:</span> <span class="s2">"rmh"</span><span class="p">,</span>
+         <span class="s2">"segera"</span><span class="p">:</span> <span class="s2">"sgera"</span><span class="p">,</span> <span class="s2">"banjir"</span><span class="p">:</span> <span class="s2">"bnjir"</span><span class="p">,</span> <span class="s2">"belum"</span><span class="p">:</span> <span class="s2">"blm"</span><span class="p">}</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">ke_slang</span><span class="p">(</span><span class="n">t</span><span class="p">):</span>
+    <span class="k">return</span> <span class="s2">" "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">SLANG</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">k</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="s2">",."</span><span class="p">),</span> <span class="n">k</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">t</span><span class="o">.</span><span class="n">split</span><span class="p">())</span>
+
+<span class="k">def</span><span class="w"> </span><span class="nf">salah_ketik</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Tukar dua huruf bersebelahan pada sebagian kata panjang."""</span>
+    <span class="n">acak</span><span class="p">,</span> <span class="n">hasil</span> <span class="o">=</span> <span class="n">random</span><span class="o">.</span><span class="n">Random</span><span class="p">(</span><span class="n">seed</span><span class="p">),</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="n">t</span><span class="o">.</span><span class="n">split</span><span class="p">():</span>
+        <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">4</span> <span class="ow">and</span> <span class="n">acak</span><span class="o">.</span><span class="n">random</span><span class="p">()</span> <span class="o">&lt;</span> <span class="mf">0.5</span><span class="p">:</span>
+            <span class="n">i</span> <span class="o">=</span> <span class="n">acak</span><span class="o">.</span><span class="n">randrange</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="nb">len</span><span class="p">(</span><span class="n">k</span><span class="p">)</span> <span class="o">-</span> <span class="mi">2</span><span class="p">)</span>
+            <span class="n">k</span> <span class="o">=</span> <span class="n">k</span><span class="p">[:</span><span class="n">i</span><span class="p">]</span> <span class="o">+</span> <span class="n">k</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="n">k</span><span class="p">[</span><span class="n">i</span><span class="p">]</span> <span class="o">+</span> <span class="n">k</span><span class="p">[</span><span class="n">i</span> <span class="o">+</span> <span class="mi">2</span><span class="p">:]</span>
+        <span class="n">hasil</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+    <span class="k">return</span> <span class="s2">" "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">hasil</span><span class="p">)</span>
+
+<span class="n">gangguan</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"asli"</span><span class="p">:</span> <span class="k">lambda</span> <span class="n">t</span><span class="p">:</span> <span class="n">t</span><span class="p">,</span> <span class="s2">"KAPITAL"</span><span class="p">:</span> <span class="nb">str</span><span class="o">.</span><span class="n">upper</span><span class="p">,</span>
+            <span class="s2">"slang"</span><span class="p">:</span> <span class="n">ke_slang</span><span class="p">,</span> <span class="s2">"salah ketik"</span><span class="p">:</span> <span class="n">salah_ketik</span><span class="p">}</span>
+
+<span class="n">model_uji</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"kata"</span><span class="p">:</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">make_pipeline</span><span class="p">(</span><span class="n">tfidf</span><span class="p">(),</span> <span class="n">LinearSVC</span><span class="p">(</span><span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)),</span>
+    <span class="s2">"karakter"</span><span class="p">:</span> <span class="k">lambda</span><span class="p">:</span> <span class="n">make_pipeline</span><span class="p">(</span>
+        <span class="n">TfidfVectorizer</span><span class="p">(</span><span class="n">analyzer</span><span class="o">=</span><span class="s2">"char_wb"</span><span class="p">,</span> <span class="n">ngram_range</span><span class="o">=</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">),</span> <span class="n">sublinear_tf</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span>
+        <span class="n">LinearSVC</span><span class="p">(</span><span class="n">random_state</span><span class="o">=</span><span class="mi">42</span><span class="p">)),</span>
+<span class="p">}</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="s1">'gangguan'</span><span class="si">:</span><span class="s2">12s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="s1">'fitur kata'</span><span class="si">:</span><span class="s2">&gt;11s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="s1">'fitur karakter'</span><span class="si">:</span><span class="s2">&gt;15s</span><span class="si">}</span><span class="s2">   (recall Emergency)"</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">nama</span><span class="p">,</span> <span class="n">ubah</span> <span class="ow">in</span> <span class="n">gangguan</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+    <span class="n">teks_uji</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">([</span><span class="n">ubah</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">teks</span><span class="p">],</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">object</span><span class="p">)</span>
+    <span class="n">skor</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">buat</span> <span class="ow">in</span> <span class="n">model_uji</span><span class="o">.</span><span class="n">values</span><span class="p">():</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">),</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">int</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">tr</span><span class="p">,</span> <span class="n">te</span> <span class="ow">in</span> <span class="n">folds</span><span class="p">:</span>
+            <span class="n">p</span><span class="p">[</span><span class="n">te</span><span class="p">]</span> <span class="o">=</span> <span class="n">buat</span><span class="p">()</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">teks</span><span class="p">[</span><span class="n">tr</span><span class="p">],</span> <span class="n">y</span><span class="p">[</span><span class="n">tr</span><span class="p">])</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">teks_uji</span><span class="p">[</span><span class="n">te</span><span class="p">])</span>
+        <span class="n">skor</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">recall_score</span><span class="p">(</span><span class="n">y</span><span class="p">,</span> <span class="n">p</span><span class="p">))</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">nama</span><span class="si">:</span><span class="s2">12s</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">skor</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">11.3f</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">skor</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">15.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>gangguan      fitur kata  fitur karakter   (recall Emergency)
+asli               0.950           0.925
+KAPITAL            0.950           0.925
+slang              0.750           0.700
+salah ketik        0.925           0.900
+</code></pre></div>
+<p>Huruf kapital tidak berpengaruh karena <code>TfidfVectorizer</code> mengubah teks menjadi huruf kecil. Singkatan paling merusak: recall fitur kata turun dari 0,950 menjadi 0,750. Fitur karakter sering dianggap lebih tahan salah ketik, tetapi pada data kecil ini tidak lebih baik. Itulah alasan dugaan perlu diuji.</p>
+<p>Uji IndoBERT dengan cara yang sama: panggil model hasil training pada <code>teks_uji</code>. Laporkan selisih terhadap teks asli, bukan hanya skor akhirnya. Periksa juga beberapa teks hasil gangguan secara manual untuk memastikan labelnya tidak berubah.</p>
+<h2 id="12-mencatat-eksperimen">12. Mencatat Eksperimen</h2>
+<p>Simpan prediksi dan konfigurasi, bukan hanya angka akhirnya:</p>
+<div class="highlight"><pre><span></span><code><span class="kn">import</span><span class="w"> </span><span class="nn">json</span><span class="o">,</span><span class="w"> </span><span class="nn">os</span><span class="o">,</span><span class="w"> </span><span class="nn">platform</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">sklearn</span><span class="o">,</span><span class="w"> </span><span class="nn">transformers</span>
+
+<span class="n">os</span><span class="o">.</span><span class="n">makedirs</span><span class="p">(</span><span class="s2">"reports"</span><span class="p">,</span> <span class="n">exist_ok</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+<span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"text"</span><span class="p">:</span> <span class="n">teks</span><span class="p">,</span> <span class="s2">"y"</span><span class="p">:</span> <span class="n">y</span><span class="p">,</span> <span class="o">**</span><span class="n">pred</span><span class="p">})</span><span class="o">.</span><span class="n">to_csv</span><span class="p">(</span>
+    <span class="s2">"reports/prediksi_oof.csv"</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+
+<span class="n">catatan</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"dataset"</span><span class="p">:</span> <span class="s2">"data/tweet_demo.csv"</span><span class="p">,</span>
+    <span class="s2">"jumlah_data"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">y</span><span class="p">),</span>
+    <span class="s2">"validasi"</span><span class="p">:</span> <span class="s2">"5-fold stratified, seed 42"</span><span class="p">,</span>
+    <span class="s2">"model"</span><span class="p">:</span> <span class="n">NAMA_MODEL</span><span class="p">,</span>
+    <span class="s2">"revisi"</span><span class="p">:</span> <span class="n">REVISI</span><span class="p">,</span>
+    <span class="s2">"hyperparameter"</span><span class="p">:</span> <span class="p">{</span><span class="s2">"epochs"</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span> <span class="s2">"lr"</span><span class="p">:</span> <span class="mf">2e-5</span><span class="p">,</span> <span class="s2">"batch_size"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span> <span class="s2">"max_length"</span><span class="p">:</span> <span class="mi">32</span><span class="p">},</span>
+    <span class="s2">"versi"</span><span class="p">:</span> <span class="p">{</span>
+        <span class="s2">"python"</span><span class="p">:</span> <span class="n">platform</span><span class="o">.</span><span class="n">python_version</span><span class="p">(),</span>
+        <span class="s2">"torch"</span><span class="p">:</span> <span class="n">torch</span><span class="o">.</span><span class="n">__version__</span><span class="p">,</span>
+        <span class="s2">"transformers"</span><span class="p">:</span> <span class="n">transformers</span><span class="o">.</span><span class="n">__version__</span><span class="p">,</span>
+        <span class="s2">"scikit-learn"</span><span class="p">:</span> <span class="n">sklearn</span><span class="o">.</span><span class="n">__version__</span><span class="p">,</span>
+    <span class="p">},</span>
+<span class="p">}</span>
+<span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="s2">"reports/eksperimen.json"</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">)</span> <span class="k">as</span> <span class="n">f</span><span class="p">:</span>
+    <span class="n">json</span><span class="o">.</span><span class="n">dump</span><span class="p">(</span><span class="n">catatan</span><span class="p">,</span> <span class="n">f</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">2</span><span class="p">)</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="n">catatan</span><span class="p">,</span> <span class="n">indent</span><span class="o">=</span><span class="mi">2</span><span class="p">))</span>
+</code></pre></div>
+<p>Output:</p>
+<div class="highlight"><pre><span></span><code>{
+  "dataset": "data/tweet_demo.csv",
+  "jumlah_data": 80,
+  "validasi": "5-fold stratified, seed 42",
+  "model": "indobenchmark/indobert-base-p1",
+  "revisi": "refs/pr/5",
+  "hyperparameter": {
+    "epochs": 4,
+    "lr": 2e-05,
+    "batch_size": 8,
+    "max_length": 32
+  },
+  "versi": {
+    "python": "3.14.7",
+    "torch": "2.16.0",
+    "transformers": "5.27.1",
+    "scikit-learn": "1.10.0"
+  }
+}
+</code></pre></div>
+<p>Dengan file prediksi, Anda dapat menghitung metrik baru tanpa melatih ulang model.</p>
+<blockquote>
+<p>Seed membantu, tetapi tidak menjamin angka identik di semua perangkat. Perbedaan GPU dan versi library dapat menghasilkan selisih kecil.</p>
+</blockquote>
+<h2 id="13-kesalahan-umum">13. Kesalahan Umum</h2>
+<ol>
+<li>Membandingkan model dengan pembagian data yang berbeda.</li>
+<li>Memilih hyperparameter berdasarkan hasil test.</li>
+<li>Hanya melaporkan seed atau fold terbaik.</li>
+<li>Hanya melaporkan accuracy.</li>
+<li>Menyimpulkan model lebih baik karena selisih yang sangat kecil.</li>
+<li>Menghapus contoh sulit agar skor naik.</li>
+<li>Tidak melaporkan hasil yang bertentangan dengan hipotesis.</li>
+</ol>
+<h2 id="14-latihan">14. Latihan</h2>
+<h3 id="latihan-1-merancang-eksperimen">Latihan 1 — Merancang eksperimen</h3>
+<p>Tulis satu pertanyaan penelitian lengkap dengan variabel bebas, variabel terikat, dan tiga variabel kontrol.</p>
+<h3 id="latihan-2-menambah-model">Latihan 2 — Menambah model</h3>
+<p>Tambahkan <code>MultinomialNB</code> sebagai baseline dengan <code>folds</code> yang sama. Bandingkan hasilnya.</p>
+<h3 id="latihan-3-membaca-statistik">Latihan 3 — Membaca statistik</h3>
+<p>Model A memiliki macro-F1 0,84 dan model B 0,82 dengan p-value 0,41. Bolehkah Anda menyimpulkan A lebih baik?</p>
+<details class="success">
+<summary>Kunci jawaban</summary>
+<p>Belum. Buktinya tidak cukup untuk menyatakan ada perbedaan. Anda juga tidak boleh menyimpulkan keduanya pasti sama.</p>
+</details>
+<h3 id="latihan-4-kategori-kesalahan">Latihan 4 — Kategori kesalahan</h3>
+<p>Kelompokkan semua kesalahan IndoBERT dari Bagian 10 ke dalam beberapa kategori. Kategori mana yang paling banyak?</p>
+<h2 id="15-checklist-penguasaan">15. Checklist Penguasaan</h2>
+<ul>
+<li>[ ] Saya menentukan metrik utama sebelum eksperimen.</li>
+<li>[ ] Saya memakai pembagian data yang sama untuk semua model.</li>
+<li>[ ] Saya melaporkan variasi antar-seed.</li>
+<li>[ ] Saya dapat menghitung dan membaca confidence interval.</li>
+<li>[ ] Saya dapat menjelaskan hasil uji McNemar.</li>
+<li>[ ] Saya melakukan analisis kesalahan.</li>
+<li>[ ] Saya menyimpan konfigurasi dan prediksi.</li>
+</ul>
+<h2 id="16-ringkasan">16. Ringkasan</h2>
+<ul>
+<li>Eksperimen dimulai dari pertanyaan, bukan dari model.</li>
+<li>Perbandingan adil memakai data, pembagian, dan metrik yang sama.</li>
+<li>Laporkan ketidakpastian melalui seed, confidence interval, dan uji statistik.</li>
+<li>Analisis kesalahan sering lebih berguna daripada kenaikan skor yang kecil.</li>
+<li>Langkah berikutnya adalah <strong>Dataset Penelitian</strong>, karena kualitas data menentukan kualitas kesimpulan.</li>
+</ul>
+<h2 id="referensi">Referensi</h2>
+<ul>
+<li>Dietterich, T. G. (1998). <em>Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms</em>. Neural Computation.</li>
+<li>Dror, R., dkk. (2018). <em>The Hitchhiker's Guide to Testing Statistical Significance in Natural Language Processing</em>. ACL.</li>
+</ul>
 
 
 
@@ -1660,9 +2945,9 @@
 <script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
         </div>
         
-          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden="">
   
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"></path></svg>
   Back to top
 </button>
         
@@ -1672,20 +2957,20 @@
   
     
       
-      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+      <nav class="md-footer__inner md-grid" aria-label="Footer">
         
           
-          <a href="../14-IndoBERT/" class="md-footer__link md-footer__link--prev" aria-label="Previous: IndoBERT">
+          <a href="../15-fine-tuning-IndoBERT/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Fine-Tuning IndoBERT">
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"></path></svg>
             </div>
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Previous
               </span>
               <div class="md-ellipsis">
-                IndoBERT
+                Fine-Tuning IndoBERT
               </div>
             </div>
           </a>
@@ -1703,7 +2988,7 @@
             </div>
             <div class="md-footer__button md-icon">
               
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"></path></svg>
             </div>
           </a>
         
@@ -1735,7 +3020,7 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.path", "navigation.footer", "navigation.top", "toc.follow", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
       <script src="../../../assets/javascripts/bundle.d7400e89.min.js"></script>
@@ -1745,5 +3030,7 @@
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
     
-  </body>
-</html>
+  
+<script id="init-glightbox">const lightbox = GLightbox({"touchNavigation": true, "loop": false, "zoomable": true, "draggable": true, "openEffect": "zoom", "closeEffect": "zoom", "slideEffect": "slide"});
+document$.subscribe(()=>{ lightbox.reload(); });
+</script></body></html>
