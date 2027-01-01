@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Alur cerita The Canterville Ghost, Chapter 3 dalam empat adegan</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="176" rx="12" fill="#ffffff"/>
+<rect x="8" y="10" width="144" height="156" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<g transform="translate(49 31) scale(2.58333)" fill="#3f51b5"><path d="M17.5 12a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 17.5 9a1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5m-3-4A1.5 1.5 0 0 1 13 6.5 1.5 1.5 0 0 1 14.5 5 1.5 1.5 0 0 1 16 6.5 1.5 1.5 0 0 1 14.5 8m-5 0A1.5 1.5 0 0 1 8 6.5 1.5 1.5 0 0 1 9.5 5 1.5 1.5 0 0 1 11 6.5 1.5 1.5 0 0 1 9.5 8m-3 4A1.5 1.5 0 0 1 5 10.5 1.5 1.5 0 0 1 6.5 9 1.5 1.5 0 0 1 8 10.5 1.5 1.5 0 0 1 6.5 12M12 3a9 9 0 0 0-9 9 9 9 0 0 0 9 9 1.5 1.5 0 0 0 1.5-1.5c0-.39-.15-.74-.39-1-.23-.27-.38-.62-.38-1a1.5 1.5 0 0 1 1.5-1.5H16a5 5 0 0 0 5-5c0-4.42-4.03-8-9-8"/></g>
+<text x="80" y="116" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">colors</text>
+<text x="80" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">noda warna-warni</text>
+<line x1="154" y1="88" x2="165" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="168" y="10" width="144" height="156" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(209 31) scale(2.58333)" fill="#c2620a"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5z"/></g>
+<text x="240" y="116" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">armor</text>
+<text x="240" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">jatuh</text>
+<line x1="314" y1="88" x2="325" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="328" y="10" width="144" height="156" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<g transform="translate(369 31) scale(2.58333)" fill="#2e7d32"><path d="m22 2-4.61 1.75-6.93 6.93L14 14.22l6.92-6.93C22.43 5.78 22 2 22 2M8.33 10l-1.41 1.39 1.41 1.41-5.65 5.66L6.21 22l5.66-5.66 1.41 1.42 1.42-1.42z"/></g>
+<text x="400" y="116" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">revenge plan</text>
+<text x="400" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">rencana</text>
+<line x1="474" y1="88" x2="485" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="488" y="10" width="144" height="156" rx="12" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<g transform="translate(529 31) scale(2.58333)" fill="#7b3fa0"><path d="M6.5 6c.97 0 1.87.5 2.61 1.38.55-.59 1.2-1.02 1.89-1.23V4a2 2 0 0 1 2-2h2v2h-2v2.15c.69.21 1.34.64 1.89 1.23C15.63 6.5 16.53 6 17.5 6 20 6 22 9.36 22 13.5S20 21 17.5 21c-.97 0-1.87-.5-2.61-1.38C14.08 20.5 13.08 21 12 21s-2.08-.5-2.89-1.38C8.37 20.5 7.47 21 6.5 21 4 21 2 17.64 2 13.5S4 6 6.5 6"/></g>
+<text x="560" y="116" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">fake ghost</text>
+<text x="560" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">hantu palsu</text>
+</svg>

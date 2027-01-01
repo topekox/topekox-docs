@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 176" width="640" height="176" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Alur cerita The Interlopers dalam empat adegan</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="13" markerHeight="13" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="640" height="176" rx="12" fill="#ffffff"/>
+<rect x="8" y="10" width="144" height="156" rx="12" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<g transform="translate(49 31) scale(2.58333)" fill="#3f51b5"><path d="m6.2 2.44 11.9 11.9 2.12-2.12 1.41 1.41-2.47 2.47 3.18 3.18c.39.39.39 1.02 0 1.41l-.71.71a.996.996 0 0 1-1.41 0L17 18.23l-2.44 2.47-1.41-1.41 2.12-2.12-11.9-11.9V2.44zM15.89 10l4.74-4.74V2.44H17.8l-4.74 4.74zm-4.95 5-2.83-2.87-2.21 2.21-2.12-2.12-1.41 1.41 2.47 2.47-3.18 3.19a.996.996 0 0 0 0 1.41l.71.71c.39.39 1.02.39 1.41 0L7 18.23l2.44 2.47 1.41-1.41-2.12-2.12z"/></g>
+<text x="80" y="116" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">enemies</text>
+<text x="80" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">dua musuh</text>
+<line x1="154" y1="88" x2="165" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="168" y="10" width="144" height="156" rx="12" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<g transform="translate(209 31) scale(2.58333)" fill="#c2620a"><path d="M11 21v-4.26c-.47.17-.97.26-1.5.26C7 17 5 15 5 12.5c0-1.27.5-2.41 1.36-3.23C6.13 8.73 6 8.13 6 7.5 6 5 8 3 10.5 3c1.56 0 2.94.8 3.75 2h.25a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5q-.75 0-1.5-.21V21z"/></g>
+<text x="240" y="116" font-size="18" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">fallen tree</text>
+<text x="240" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">pohon tumbang</text>
+<line x1="314" y1="88" x2="325" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="328" y="10" width="144" height="156" rx="12" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<g transform="translate(369 31) scale(2.58333)" fill="#2e7d32"><path d="M11 6h3l3.29-3.3a1 1 0 0 1 1.42 0l2.58 2.59a1 1 0 0 1 0 1.41L19 9h-8v2a1 1 0 0 1-1 1 1 1 0 0 1-1-1V8a2 2 0 0 1 2-2m-6 5v4l-2.29 2.29a1 1 0 0 0 0 1.41l2.58 2.59a1 1 0 0 0 1.42 0L11 17h4a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h1a1 1 0 0 0 1-1v-1h-7v1a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9Z"/></g>
+<text x="400" y="116" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">peace</text>
+<text x="400" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">berdamai</text>
+<line x1="474" y1="88" x2="485" y2="88" stroke="#5b6270" stroke-width="3" stroke-linecap="round" marker-end="url(#m)"/>
+<rect x="488" y="10" width="144" height="156" rx="12" fill="#ecdcf5" stroke="#7b3fa0" stroke-width="1.5"/>
+<g transform="translate(529 31) scale(2.58333)" fill="#7b3fa0"><path d="M8.35 3c1.18-.17 2.43 1.12 2.79 2.9.36 1.77-.29 3.35-1.47 3.53-1.17.18-2.43-1.11-2.8-2.89-.37-1.77.3-3.35 1.48-3.54m7.15 0c1.19.19 1.85 1.77 1.5 3.54-.38 1.78-1.63 3.07-2.81 2.89-1.19-.18-1.84-1.76-1.47-3.53.36-1.78 1.61-3.07 2.78-2.9M3 7.6c1.14-.49 2.69.4 3.5 1.95.76 1.58.5 3.24-.63 3.73s-2.67-.39-3.46-1.96S1.9 8.08 3 7.6m18 0c1.1.48 1.38 2.15.59 3.72s-2.33 2.45-3.46 1.96-1.39-2.15-.63-3.73C18.31 8 19.86 7.11 21 7.6m-1.67 10.78c.04.94-.68 1.98-1.54 2.37-1.79.82-3.91-.88-5.9-.88s-4.13 1.77-5.89.88c-1-.49-1.69-1.79-1.56-2.87.18-1.49 1.97-2.29 3.03-3.38 1.41-1.41 2.41-4.06 4.42-4.06 2 0 3.06 2.61 4.41 4.06 1.11 1.22 2.96 2.25 3.03 3.88"/></g>
+<text x="560" y="116" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">wolves</text>
+<text x="560" y="142" font-size="15" fill="#2b303b" text-anchor="middle" dominant-baseline="central">serigala datang</text>
+</svg>
