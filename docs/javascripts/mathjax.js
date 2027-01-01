@@ -11,9 +11,5 @@ window.MathJax = {
   }
 };
 
-document$.subscribe(() => {
-  MathJax.startup.output.clearCache();
-  MathJax.typesetClear();
-  MathJax.texReset();
-  MathJax.typesetPromise();
-});
+// MathJax typesets the page once on startup. Calling typesetPromise() here as
+// well rendered every formula twice; only needed if navigation.instant is enabled.

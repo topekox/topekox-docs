@@ -44,6 +44,8 @@ markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
   - pymdownx.details
+  - pymdownx.tasklist:
+      custom_checkbox: true
 
 nav:
   - Home: index.md

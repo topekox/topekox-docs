@@ -46,6 +46,14 @@ Dokumentasi ini berfungsi sebagai knowledge base pribadi yang dapat diakses kapa
 
 <div class="grid cards" markdown>
 
+-   **BERT Research**
+
+    Membedah cara kerja BERT, dari memecah kata sampai memilih varian model.
+
+    1. [Pengantar](bert-research/index.md)
+    2. [Konsep BERT dan WordPiece](bert-research/01-konsep-bert-dan-wordpiece.md)
+    3. [Di Dalam Encoder BERT](bert-research/03-di-dalam-encoder-bert.md)
+
 -   **English — Beginner**
 
     Materi bahasa Inggris tingkat pemula, dari perkenalan diri sampai mendeskripsikan seseorang.
