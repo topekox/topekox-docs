@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" width="820" height="500" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Enam langkah self-attention</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="820" height="500" rx="12" fill="#ffffff"/>
+<text x="20" y="48.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">Kata</text>
+<rect x="180" y="28" width="230" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="295.0" y="47.0" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air</text>
+<rect x="470" y="28" width="230" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="585.0" y="47.0" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">naik</text>
+<text x="20" y="112.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">1. Proyeksi</text>
+<text x="20" y="180.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">2. Skor q·k</text>
+<text x="20" y="240.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">3. Bagi √dₖ</text>
+<text x="20" y="300.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">4. Softmax</text>
+<text x="20" y="360.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">5. Kali value</text>
+<text x="20" y="436.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">6. Jumlahkan</text>
+<line x1="295" y1="66" x2="295" y2="90" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="180" y="94" width="70" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5"/>
+<text x="215.0" y="112.0" font-size="16" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">q₁</text>
+<rect x="260" y="94" width="70" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="295.0" y="112.0" font-size="16" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">k₁</text>
+<rect x="340" y="94" width="70" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="375.0" y="112.0" font-size="16" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">v₁</text>
+<line x1="295" y1="130" x2="295" y2="160" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="210" y="163" width="170" height="34" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="295.0" y="180.0" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central">q₁ · k₁ = 112</text>
+<line x1="295" y1="197" x2="295" y2="222" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="210" y="225" width="170" height="32" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="295.0" y="241.0" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central">14</text>
+<line x1="295" y1="257" x2="295" y2="282" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="210" y="285" width="170" height="32" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="295.0" y="301.0" font-size="16" fill="#8f6b00" text-anchor="middle" dominant-baseline="central" font-weight="600">0,88</text>
+<line x1="295" y1="317" x2="295" y2="342" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="210" y="345" width="170" height="32" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="295.0" y="361.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central">0,88 × v₁</text>
+<line x1="295" y1="377" x2="395" y2="414" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<line x1="585" y1="66" x2="585" y2="90" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="470" y="94" width="70" height="36" rx="6" fill="#ecdcfa" stroke="#7b3fb0" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="505.0" y="112.0" font-size="16" fill="#7b3fb0" text-anchor="middle" dominant-baseline="central" font-weight="600">q₂</text>
+<rect x="550" y="94" width="70" height="36" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="585.0" y="112.0" font-size="16" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">k₂</text>
+<rect x="630" y="94" width="70" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="665.0" y="112.0" font-size="16" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">v₂</text>
+<line x1="585" y1="130" x2="585" y2="160" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="500" y="163" width="170" height="34" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="585.0" y="180.0" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central">q₁ · k₂ = 96</text>
+<line x1="585" y1="197" x2="585" y2="222" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="500" y="225" width="170" height="32" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="585.0" y="241.0" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central">12</text>
+<line x1="585" y1="257" x2="585" y2="282" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="500" y="285" width="170" height="32" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="585.0" y="301.0" font-size="16" fill="#8f6b00" text-anchor="middle" dominant-baseline="central" font-weight="600">0,12</text>
+<line x1="585" y1="317" x2="585" y2="342" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="500" y="345" width="170" height="32" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="585.0" y="361.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central">0,12 × v₂</text>
+<line x1="585" y1="377" x2="485" y2="414" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="345" y="418" width="190" height="38" rx="6" fill="#fbd5d5" stroke="#b3261e" stroke-width="1.5"/>
+<text x="440.0" y="437.0" font-size="15" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">z₁ (hasil untuk “air”)</text>
+<text x="410" y="482.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">Contoh untuk kata “air” dengan dₖ = 64. q₂ baru dipakai saat memproses kata “naik”.</text>
+</svg>

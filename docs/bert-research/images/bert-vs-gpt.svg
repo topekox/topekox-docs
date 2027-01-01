@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Arah perhatian GPT dan BERT</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="800" height="300" rx="12" fill="#ffffff"/>
+<text x="200" y="30.0" font-size="18" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">GPT: hanya ke kiri</text>
+<rect x="20" y="196" width="84" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="62.0" y="215.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">warga</text>
+<line x1="62" y1="196" x2="222" y2="108" stroke="#3f51b5" stroke-width="2" opacity="1" marker-end="url(#m)"/>
+<rect x="112" y="196" width="84" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="154.0" y="215.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">butuh</text>
+<line x1="154" y1="196" x2="234" y2="108" stroke="#3f51b5" stroke-width="2" opacity="1" marker-end="url(#m)"/>
+<rect x="204" y="196" width="84" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="246.0" y="215.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">perahu</text>
+<line x1="246" y1="196" x2="246" y2="108" stroke="#5b6270" stroke-width="2" opacity="1" marker-end="url(#m)"/>
+<rect x="296" y="196" width="84" height="38" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="338.0" y="215.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">karet</text>
+<text x="338" y="252.0" font-size="13" fill="#5b6270" text-anchor="middle" dominant-baseline="central">ditutup mask</text>
+<rect x="196" y="66" width="100" height="38" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="246.0" y="85.0" font-size="16" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">perahu</text>
+<text x="600" y="30.0" font-size="18" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">BERT: dua arah</text>
+<rect x="420" y="196" width="84" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="462.0" y="215.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">warga</text>
+<line x1="462" y1="196" x2="622" y2="108" stroke="#3f51b5" stroke-width="2" opacity="1" marker-end="url(#m)"/>
+<rect x="512" y="196" width="84" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="554.0" y="215.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">butuh</text>
+<line x1="554" y1="196" x2="634" y2="108" stroke="#3f51b5" stroke-width="2" opacity="1" marker-end="url(#m)"/>
+<rect x="604" y="196" width="84" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="646.0" y="215.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">perahu</text>
+<line x1="646" y1="196" x2="646" y2="108" stroke="#5b6270" stroke-width="2" opacity="1" marker-end="url(#m)"/>
+<rect x="696" y="196" width="84" height="38" rx="6" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="738.0" y="215.0" font-size="15" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">karet</text>
+<line x1="738" y1="196" x2="658" y2="108" stroke="#3f51b5" stroke-width="2" opacity="1" marker-end="url(#m)"/>
+<rect x="596" y="66" width="100" height="38" rx="6" fill="#ffe3c2" stroke="#c2620a" stroke-width="1.5"/>
+<text x="646.0" y="85.0" font-size="16" fill="#c2620a" text-anchor="middle" dominant-baseline="central" font-weight="600">perahu</text>
+<line x1="400" y1="20" x2="400" y2="270" stroke="#c9cdd6" stroke-width="1" opacity="1"/>
+<text x="400" y="282.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">Kata yang boleh dilihat saat memproses “perahu”</text>
+</svg>

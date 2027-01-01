@@ -26,7 +26,7 @@ Sistem klasifikasi teks berbahasa Indonesia untuk membantu mengidentifikasi twee
 
 ## Peta Materi
 
-Pelajari secara berurutan. Materi 01–07 cukup untuk membuat baseline, sedangkan 11–17 membahas IndoBERT sampai eksperimen.
+Pelajari secara berurutan. Materi 01–07 cukup untuk membuat baseline, sedangkan 11–17 membahas IndoBERT sampai eksperimen. Untuk mendalami cara kerja BERT, baca [BERT Research](../bert-research/index.md) setelah materi 13.
 
 | No. | Materi | Yang dipelajari |
 |---:|---|---|

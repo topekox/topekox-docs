@@ -481,6 +481,7 @@ Ulangi Bagian 7 dengan kata *bulan* (bulan di langit dan bulan kalender). Pastik
 - Vektor BERT bergantung pada konteks kalimat.
 - Untuk klasifikasi, layer tambahan di atas `[CLS]` harus dilatih terlebih dahulu.
 - Langkah berikutnya adalah **IndoBERT**, BERT yang dilatih pada teks bahasa Indonesia.
+- Untuk memahami cara kerja BERT lebih dalam, baca bab [BERT Research](../../bert-research/index.md).
 
 ## Referensi
 

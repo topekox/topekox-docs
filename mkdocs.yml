@@ -82,6 +82,16 @@ nav:
     - Lanjutan:
       - "Jenis Bantuan dan Lokasi": disaster-ai-system/07-lanjutan/24-jenis-bantuan-dan-lokasi.md
 
+  - BERT Research:
+    - "Intro": bert-research/index.md
+    - "Konsep BERT dan WordPiece": bert-research/01-konsep-bert-dan-wordpiece.md
+    - "Fine-Tuning BERT": bert-research/02-fine-tuning-bert.md
+    - "Di Dalam Encoder BERT": bert-research/03-di-dalam-encoder-bert.md
+    - "Pre-training: MLM dan NSP": bert-research/04-pre-training-mlm-nsp.md
+    - "Merakit BERT Mini": bert-research/05-merakit-bert-mini.md
+    - "Memakai Keluaran BERT": bert-research/06-memakai-keluaran-bert.md
+    - "Keluarga BERT": bert-research/07-keluarga-bert.md
+
   - English:
     - Beginner:
       - "Lesson 1: Nice to Meet You": english/beginner/leasson-1.md

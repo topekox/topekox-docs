@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Masked language model</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="820" height="350" rx="12" fill="#ffffff"/>
+<text x="16" y="42.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">Asli</text>
+<text x="16" y="122.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">Input</text>
+<text x="16" y="206.0" font-size="15" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">Target</text>
+<rect x="90" y="24" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="137.0" y="42.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">warga</text>
+<line x1="137" y1="60" x2="137" y2="100" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="90" y="104" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="137.0" y="122.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">warga</text>
+<text x="137" y="206.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">–</text>
+<rect x="193" y="24" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="240.0" y="42.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">butuh</text>
+<line x1="240" y1="60" x2="240" y2="100" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="193" y="104" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="240.0" y="122.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">butuh</text>
+<text x="240" y="206.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">–</text>
+<rect x="296" y="24" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="343.0" y="42.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">perahu</text>
+<line x1="343" y1="60" x2="343" y2="100" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="296" y="104" width="94" height="36" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="343.0" y="122.0" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central" font-weight="600">[MASK]</text>
+<line x1="343" y1="140" x2="343" y2="184" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="296" y="188" width="94" height="36" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="343.0" y="206.0" font-size="15" fill="#8f6b00" text-anchor="middle" dominant-baseline="central" font-weight="600">perahu</text>
+<text x="343" y="240.0" font-size="14" fill="#8f6b00" text-anchor="middle" dominant-baseline="central">ditutup</text>
+<rect x="399" y="24" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="446.0" y="42.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">karet</text>
+<line x1="446" y1="60" x2="446" y2="100" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="399" y="104" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="446.0" y="122.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">karet</text>
+<text x="446" y="206.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">–</text>
+<rect x="502" y="24" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="549.0" y="42.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">di</text>
+<line x1="549" y1="60" x2="549" y2="100" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="502" y="104" width="94" height="36" rx="6" fill="#fbd5d5" stroke="#b3261e" stroke-width="1.5"/>
+<text x="549.0" y="122.0" font-size="15" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">apel</text>
+<line x1="549" y1="140" x2="549" y2="184" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="502" y="188" width="94" height="36" rx="6" fill="#fbd5d5" stroke="#b3261e" stroke-width="1.5"/>
+<text x="549.0" y="206.0" font-size="15" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">di</text>
+<text x="549" y="240.0" font-size="14" fill="#b3261e" text-anchor="middle" dominant-baseline="central">diacak</text>
+<rect x="605" y="24" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="652.0" y="42.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">desa</text>
+<line x1="652" y1="60" x2="652" y2="100" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="605" y="104" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="652.0" y="122.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">desa</text>
+<text x="652" y="206.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">–</text>
+<rect x="708" y="24" width="94" height="36" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="755.0" y="42.0" font-size="15" fill="#5b6270" text-anchor="middle" dominant-baseline="central">kami</text>
+<line x1="755" y1="60" x2="755" y2="100" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="708" y="104" width="94" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="755.0" y="122.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">kami</text>
+<line x1="755" y1="140" x2="755" y2="184" stroke="#5b6270" stroke-width="1.6" opacity="1" marker-end="url(#m)"/>
+<rect x="708" y="188" width="94" height="36" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="755.0" y="206.0" font-size="15" fill="#22783c" text-anchor="middle" dominant-baseline="central" font-weight="600">kami</text>
+<text x="755" y="240.0" font-size="14" fill="#22783c" text-anchor="middle" dominant-baseline="central">dibiarkan</text>
+<rect x="90" y="276" width="605.2" height="30" rx="6" fill="#eceef2" stroke="#5b6270" stroke-width="1.5"/>
+<text x="392.6" y="291.0" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central">85% tidak dipilih</text>
+<rect x="695.1999999999999" y="276" width="85.4" height="30" rx="6" fill="#fff3bf" stroke="#8f6b00" stroke-width="1.5"/>
+<text x="737.9" y="291.0" font-size="14" fill="#8f6b00" text-anchor="middle" dominant-baseline="central">12%</text>
+<rect x="780.6399999999999" y="276" width="10.7" height="30" rx="6" fill="#fbd5d5" stroke="#b3261e" stroke-width="1.5"/>
+<rect x="791.3199999999998" y="276" width="10.7" height="30" rx="6" fill="#d6f0dc" stroke="#22783c" stroke-width="1.5"/>
+<text x="90" y="328.0" font-size="14" fill="#5b6270" text-anchor="start" dominant-baseline="central">Proporsi semua token. Kuning: ditutup 12%; merah: diacak 1,5%; hijau: dibiarkan 1,5%.</text>
+</svg>
