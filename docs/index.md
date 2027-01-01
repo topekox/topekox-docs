@@ -62,6 +62,22 @@ Dokumentasi ini berfungsi sebagai knowledge base pribadi yang dapat diakses kapa
     2. [Lesson 2: How Are You?](english/beginner/leasson-2.md)
     3. [Lesson 3: What Does She Look Like?](english/beginner/leasson-3.md)
 
+-   **English — Speak Better**
+
+    Berbicara lebih alami: pengucapan, ungkapan alternatif, idiom, dan kosakata yang lebih kuat.
+
+    1. [Lesson 1: Silent Letters](english/speaking/leasson-1.md)
+    2. [Lesson 2: Better Ways to Say It](english/speaking/leasson-2.md)
+    3. [Lesson 3: Five Popular English Idioms](english/speaking/leasson-3.md)
+
+-   **English — Story Collection**
+
+    Belajar bahasa Inggris lewat 35 bab cerita, dari cerita anak sampai sastra klasik.
+
+    1. [Story 2: The Invisible Girl](english/stories/story-2.md)
+    2. [Story 16: The Diamond Necklace](english/stories/story-16.md)
+    3. [Story 30: The Canterville Ghost](english/stories/story-30.md)
+
 </div>
 
 ## Tujuan Dokumentasi

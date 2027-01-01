@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Rancangan proyek mini</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="860" height="350" rx="12" fill="#ffffff"/>
+<rect x="14" y="70" width="130" height="130" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(60.0 92.0) scale(1.5833333333333333)" fill="#4a5160" d="M5 3h2v2H5v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5h2v2H5c-1.07-.27-2-.9-2-2v-4a2 2 0 0 0-2-2H0v-2h1a2 2 0 0 0 2-2V5a2 2 0 0 1 2-2m14 0a2 2 0 0 1 2 2v4a2 2 0 0 0 2 2h1v2h-1a2 2 0 0 0-2 2v4a2 2 0 0 1-2 2h-2v-2h2v-5a2 2 0 0 1 2-2 2 2 0 0 1-2-2V5h-2V3zm-7 12a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m-4 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m8 0a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1"/>
+<text x="79.0" y="146.0" font-size="16" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">JSON Lines</text>
+<text x="79.0" y="167.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">per tanggal</text>
+<rect x="184" y="70" width="130" height="130" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<path transform="translate(230.0 92.0) scale(1.5833333333333333)" fill="#3f51b5" d="M20 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33m0-6h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2V6h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0C17.22 5.53 18.61 6 20 6m0 12h2v2h-2c-1.38 0-2.74-.35-4-1-2.5 1.3-5.5 1.3-8 0-1.26.65-2.63 1-4 1H2v-2h2c1.39 0 2.78-.47 4-1.33 2.44 1.71 5.56 1.71 8 0 1.22.86 2.61 1.33 4 1.33"/>
+<text x="249.0" y="146.0" font-size="16" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Data lake</text>
+<text x="249.0" y="167.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">folder partisi</text>
+<rect x="354" y="70" width="140" height="130" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<path transform="translate(405.0 92.0) scale(1.5833333333333333)" fill="#b85c00" d="M12 15.5A3.5 3.5 0 0 1 8.5 12 3.5 3.5 0 0 1 12 8.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 1-3.5 3.5m7.43-2.53c.04-.32.07-.64.07-.97s-.03-.66-.07-1l2.11-1.63c.19-.15.24-.42.12-.64l-2-3.46c-.12-.22-.39-.31-.61-.22l-2.49 1c-.52-.39-1.06-.73-1.69-.98l-.37-2.65A.506.506 0 0 0 14 2h-4c-.25 0-.46.18-.5.42l-.37 2.65c-.63.25-1.17.59-1.69.98l-2.49-1c-.22-.09-.49 0-.61.22l-2 3.46c-.13.22-.07.49.12.64L4.57 11c-.04.34-.07.67-.07 1s.03.65.07.97l-2.11 1.66c-.19.15-.25.42-.12.64l2 3.46c.12.22.39.3.61.22l2.49-1.01c.52.4 1.06.74 1.69.99l.37 2.65c.04.24.25.42.5.42h4c.25 0 .46-.18.5-.42l.37-2.65c.63-.26 1.17-.59 1.69-.99l2.49 1.01c.22.08.49 0 .61-.22l2-3.46c.12-.22.07-.49-.12-.64z"/>
+<text x="424.0" y="146.0" font-size="16" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">Python</text>
+<text x="424.0" y="167.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">validasi, seragam</text>
+<rect x="534" y="24" width="160" height="222" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<text x="614" y="46" font-size="16" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Warehouse</text>
+<rect x="546" y="66" width="136" height="44" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<text x="614" y="88" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">dim_kabupaten</text>
+<rect x="546" y="122" width="136" height="44" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<text x="614" y="144" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">fakta_laporan</text>
+<rect x="546" y="178" width="136" height="44" rx="6" fill="#ffffff" stroke="#4a5160" stroke-width="1.5"/>
+<text x="614" y="200" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">fakta_kebutuhan</text>
+<rect x="734" y="70" width="112" height="130" rx="10" fill="#ecdcf7" stroke="#7b3fa0" stroke-width="1.5"/>
+<path transform="translate(771.0 92.0) scale(1.5833333333333333)" fill="#7b3fa0" d="M22 21H2V3h2v16h2v-9h4v9h2V6h4v13h2v-5h4z"/>
+<text x="790.0" y="146.0" font-size="16" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">Laporan</text>
+<text x="790.0" y="167.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">per hari</text>
+<path d="M146 135L181 135" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M316 135L351 135" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M496 135L531 135" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M696 135L731 135" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M424 202L424 256" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="344" y="260" width="160" height="70" rx="10" fill="#ffdcdc" stroke="#b3261e" stroke-width="1.5"/>
+<text x="424.0" y="283.0" font-size="16" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">Karantina</text>
+<text x="424.0" y="304.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">baris + alasan</text>
+<text x="520" y="295" font-size="14.5" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="600">dibaca = masuk + karantina</text>
+</svg>

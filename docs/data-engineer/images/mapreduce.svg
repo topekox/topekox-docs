@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" width="860" height="440" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Alur MapReduce</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="860" height="440" rx="12" fill="#ffffff"/>
+<text x="88" y="24" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Data di node</text>
+<text x="300" y="24" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Map</text>
+<text x="535" y="24" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Shuffle</text>
+<text x="765" y="24" font-size="17" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="600">Reduce</text>
+<rect x="12" y="48" width="160" height="108" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(23.0 57.0) scale(0.9166666666666666)" fill="#4a5160" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/>
+<text x="50" y="68" font-size="13" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="600">Node 1</text>
+<text x="92" y="100" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">butuh air dan obat</text>
+<text x="92" y="126" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">butuh air</text>
+<path d="M174 102L232 102" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="236" y="52.0" width="126" height="30" rx="15" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="299" y="67.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air 1</text>
+<path d="M364 67.0L452 102" stroke="#3f51b5" stroke-width="1.4"/>
+<rect x="236" y="87.0" width="126" height="30" rx="15" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="299" y="102.0" font-size="14" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">obat 1</text>
+<path d="M364 102.0L452 230" stroke="#b85c00" stroke-width="1.4"/>
+<rect x="236" y="122.0" width="126" height="30" rx="15" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="299" y="137.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air 1</text>
+<path d="M364 137.0L452 102" stroke="#3f51b5" stroke-width="1.4"/>
+<rect x="12" y="176" width="160" height="108" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(23.0 185.0) scale(0.9166666666666666)" fill="#4a5160" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/>
+<text x="50" y="196" font-size="13" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="600">Node 2</text>
+<text x="92" y="228" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">butuh selimut</text>
+<text x="92" y="254" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">obat habis</text>
+<path d="M174 230L232 230" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="236" y="197.5" width="126" height="30" rx="15" fill="#ecdcf7" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="299" y="212.5" font-size="14" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">selimut 1</text>
+<path d="M364 212.5L452 358" stroke="#7b3fa0" stroke-width="1.4"/>
+<rect x="236" y="232.5" width="126" height="30" rx="15" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="299" y="247.5" font-size="14" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">obat 1</text>
+<path d="M364 247.5L452 230" stroke="#b85c00" stroke-width="1.4"/>
+<rect x="12" y="304" width="160" height="108" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(23.0 313.0) scale(0.9166666666666666)" fill="#4a5160" d="M4 1h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1m0 8h16a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-4a1 1 0 0 1 1-1M9 5h1V3H9zm0 8h1v-2H9zm0 8h1v-2H9zM5 3v2h2V3zm0 8v2h2v-2zm0 8v2h2v-2z"/>
+<text x="50" y="324" font-size="13" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="600">Node 3</text>
+<text x="92" y="356" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">air kotor</text>
+<text x="92" y="382" font-size="13.5" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">butuh selimut dan air</text>
+<path d="M174 358L232 358" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="236" y="308.0" width="126" height="30" rx="15" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="299" y="323.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air 1</text>
+<path d="M364 323.0L452 102" stroke="#3f51b5" stroke-width="1.4"/>
+<rect x="236" y="343.0" width="126" height="30" rx="15" fill="#ecdcf7" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="299" y="358.0" font-size="14" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">selimut 1</text>
+<path d="M364 358.0L452 358" stroke="#7b3fa0" stroke-width="1.4"/>
+<rect x="236" y="378.0" width="126" height="30" rx="15" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="299" y="393.0" font-size="14" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air 1</text>
+<path d="M364 393.0L452 102" stroke="#3f51b5" stroke-width="1.4"/>
+<rect x="454" y="62" width="164" height="80" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="536.0" y="89.0" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air</text>
+<text x="536.0" y="112.0" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">1, 1, 1, 1</text>
+<path d="M620 102L694 102" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="698" y="62" width="140" height="80" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<text x="768.0" y="102.0" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">air = 4</text>
+<rect x="454" y="190" width="164" height="80" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="536.0" y="217.0" font-size="17" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">obat</text>
+<text x="536.0" y="240.0" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">1, 1</text>
+<path d="M620 230L694 230" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="698" y="190" width="140" height="80" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="768.0" y="230.0" font-size="18" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">obat = 2</text>
+<rect x="454" y="318" width="164" height="80" rx="10" fill="#ecdcf7" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="536.0" y="345.0" font-size="17" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">selimut</text>
+<text x="536.0" y="368.0" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">1, 1</text>
+<path d="M620 358L694 358" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="698" y="318" width="140" height="80" rx="10" fill="#ecdcf7" stroke="#7b3fa0" stroke-width="1.5"/>
+<text x="768.0" y="358.0" font-size="18" fill="#7b3fa0" text-anchor="middle" dominant-baseline="central" font-weight="600">selimut = 2</text>
+</svg>

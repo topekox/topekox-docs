@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" width="860" height="350" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Tiga tahap ETL</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="860" height="350" rx="12" fill="#ffffff"/>
+<rect x="16" y="60" width="140" height="130" rx="10" fill="#eef0f4" stroke="#4a5160" stroke-width="1.5"/>
+<path transform="translate(67.0 82.0) scale(1.5833333333333333)" fill="#4a5160" d="M12 3C7.58 3 4 4.79 4 7s3.58 4 8 4 8-1.79 8-4-3.58-4-8-4M4 9v3c0 2.21 3.58 4 8 4s8-1.79 8-4V9c0 2.21-3.58 4-8 4s-8-1.79-8-4m0 5v3c0 2.21 3.58 4 8 4s8-1.79 8-4v-3c0 2.21-3.58 4-8 4s-8-1.79-8-4"/>
+<text x="86.0" y="136.0" font-size="16" fill="#4a5160" text-anchor="middle" dominant-baseline="central" font-weight="600">Sumber</text>
+<text x="86.0" y="157.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">aplikasi, sensor</text>
+<rect x="200" y="60" width="140" height="130" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<path transform="translate(251.0 80.5) scale(1.5833333333333333)" fill="#3f51b5" d="M2 12h2v5h16v-5h2v5c0 1.11-.89 2-2 2H4a2 2 0 0 1-2-2zM12 2 6.46 7.46l1.42 1.42L11 5.75V15h2V5.75l3.13 3.13 1.42-1.43z"/>
+<text x="270.0" y="135.5" font-size="18" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Extract</text>
+<text x="270.0" y="158.5" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">mengambil</text>
+<rect x="384" y="24" width="170" height="202" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<path transform="translate(444.0 55.5) scale(2.0833333333333335)" fill="#b85c00" d="m19.36 2.72 1.42 1.42-5.72 5.71c1.07 1.54 1.22 3.39.32 4.59L9.06 8.12c1.2-.9 3.05-.75 4.59.32zM5.93 17.57c-2.01-2.01-3.24-4.41-3.58-6.65l4.88-2.09 7.44 7.44-2.09 4.88c-2.24-.34-4.64-1.57-6.65-3.58"/>
+<text x="469.0" y="122.5" font-size="18" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">Transform</text>
+<text x="469.0" y="145.5" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">membersihkan</text>
+<text x="469.0" y="164.5" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">menyeragamkan</text>
+<text x="469.0" y="183.5" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">menggabungkan</text>
+<rect x="598" y="60" width="110" height="130" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<path transform="translate(634.0 80.5) scale(1.5833333333333333)" fill="#2e7d32" d="M2 12h2v5h16v-5h2v5c0 1.11-.89 2-2 2H4a2 2 0 0 1-2-2zm10 3 5.55-5.46-1.42-1.41L13 11.25V2h-2v9.25L7.88 8.13 6.46 9.55z"/>
+<text x="653.0" y="135.5" font-size="18" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Load</text>
+<text x="653.0" y="158.5" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">memuat</text>
+<rect x="738" y="60" width="108" height="130" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<path transform="translate(773.0 94.5) scale(1.5833333333333333)" fill="#2e7d32" d="M6 19h2v2H6zm6-16L2 8v13h2v-8h16v8h2V8zm-4 8H4V9h4zm6 0h-4V9h4zm6 0h-4V9h4zM6 15h2v2H6zm4 0h2v2h-2zm0 4h2v2h-2zm4 0h2v2h-2z"/>
+<text x="792.0" y="148.0" font-size="15" fill="#2e7d32" text-anchor="middle" dominant-baseline="central" font-weight="600">Warehouse</text>
+<path d="M158 125L197 125" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M342 125L381 125" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M556 125L595 125" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M710 125L735 125" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<path d="M469 228L469 268" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<rect x="384" y="272" width="170" height="60" rx="10" fill="#ffdcdc" stroke="#b3261e" stroke-width="1.5"/>
+<text x="469.0" y="290.0" font-size="16" fill="#b3261e" text-anchor="middle" dominant-baseline="central" font-weight="600">Karantina</text>
+<text x="469.0" y="311.5" font-size="13" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">data rusak + alasan</text>
+<text x="570" y="302" font-size="14" fill="#5b6270" text-anchor="start" dominant-baseline="central" font-weight="400">diperiksa manusia, bukan dibuang</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" width="860" height="380" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>Relasional dan dokumen</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="860" height="380" rx="12" fill="#ffffff"/>
+<text x="215" y="24" font-size="17" fill="#3f51b5" text-anchor="middle" dominant-baseline="central" font-weight="600">Relasional: dua tabel</text>
+<text x="660" y="24" font-size="17" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">Dokumen: satu kesatuan</text>
+<text x="40" y="60" font-size="14" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">posko</text>
+<rect x="40" y="74" width="60" height="34" rx="0" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1"/>
+<text x="70.0" y="91" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">id</text>
+<rect x="100" y="74" width="150" height="34" rx="0" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1"/>
+<text x="175.0" y="91" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">nama</text>
+<rect x="250" y="74" width="120" height="34" rx="0" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1"/>
+<text x="310.0" y="91" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">kabupaten</text>
+<rect x="40" y="108" width="60" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="70.0" y="125" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">1</text>
+<rect x="100" y="108" width="150" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="175.0" y="125" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">Posko Sayung</text>
+<rect x="250" y="108" width="120" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="310.0" y="125" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">Demak</text>
+<text x="40" y="202" font-size="14" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">stok</text>
+<rect x="40" y="216" width="110" height="34" rx="0" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1"/>
+<text x="95.0" y="233" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">posko_id</text>
+<rect x="150" y="216" width="110" height="34" rx="0" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1"/>
+<text x="205.0" y="233" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">barang</text>
+<rect x="260" y="216" width="110" height="34" rx="0" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1"/>
+<text x="315.0" y="233" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="600">jumlah</text>
+<rect x="40" y="250" width="110" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="95.0" y="267" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">1</text>
+<rect x="150" y="250" width="110" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="205.0" y="267" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">air</text>
+<rect x="260" y="250" width="110" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="315.0" y="267" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">70</text>
+<rect x="40" y="284" width="110" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="95.0" y="301" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">1</text>
+<rect x="150" y="284" width="110" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="205.0" y="301" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">selimut</text>
+<rect x="260" y="284" width="110" height="34" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="315.0" y="301" font-size="14" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">30</text>
+<path d="M39 284L26 284L26 125L38 125" fill="none" stroke="#5b6270" stroke-width="2" marker-end="url(#m)"/>
+<text x="215" y="348" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">posko_id menunjuk ke id pada tabel posko</text>
+<path d="M445 16L445 364" stroke="#c9cdd6" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="480" y="50" width="360" height="274" rx="10" fill="#ffe6c9" stroke="#b85c00" stroke-width="1.5"/>
+<text x="504" y="78" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">{</text>
+<text x="522" y="109" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">&quot;nama&quot;: &quot;Posko Sayung&quot;,</text>
+<text x="522" y="140" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">&quot;stok&quot;: {</text>
+<text x="540" y="171" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">&quot;air&quot;: 70,</text>
+<text x="540" y="202" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">&quot;selimut&quot;: 30</text>
+<text x="522" y="233" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">},</text>
+<text x="522" y="264" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">&quot;relawan&quot;: [&quot;Ani&quot;, &quot;Budi&quot;]</text>
+<text x="504" y="295" font-size="16" fill="#2b2f38" font-family="ui-monospace,Consolas,monospace" dominant-baseline="central">}</text>
+<text x="660" y="348" font-size="14" fill="#5b6270" text-anchor="middle" dominant-baseline="central" font-weight="400">satu kali baca, semua didapat</text>
+</svg>

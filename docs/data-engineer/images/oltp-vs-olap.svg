@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" role="img" font-family="system-ui,Segoe UI,Roboto,Arial,sans-serif"><title>OLTP dan OLAP</title><defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b6270"/></marker></defs><rect width="820" height="400" rx="12" fill="#ffffff"/>
+<rect x="16" y="16" width="384" height="368" rx="10" fill="#dbe7ff" stroke="#3f51b5" stroke-width="1.5"/>
+<path transform="translate(46.0 38.0) scale(2.0)" fill="#3f51b5" d="M17 19H7V5h10m0-4H7c-1.11 0-2 .89-2 2v18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2"/>
+<text x="110" y="48" font-size="20" fill="#3f51b5" text-anchor="start" dominant-baseline="central" font-weight="600">OLTP</text>
+<text x="110" y="76" font-size="14.5" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="400">menjalankan aplikasi</text>
+<text x="208" y="116" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">banyak operasi kecil</text>
+<text x="208" y="140" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">“simpan laporan ini”</text>
+<rect x="63" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="121" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="179" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="237" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="295" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="63" y="206" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="121" y="206" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="179" y="206" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="237" y="206" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="295" y="206" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="63" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="121" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="179" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="237" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="295" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="63" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="121" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="179" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="237" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="295" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="208" y="344" font-size="15" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">membaca satu baris penuh</text>
+<rect x="420" y="16" width="384" height="368" rx="10" fill="#d9f0dc" stroke="#2e7d32" stroke-width="1.5"/>
+<path transform="translate(450.0 38.0) scale(2.0)" fill="#2e7d32" d="M22 21H2V3h2v16h2v-9h4v9h2V6h4v13h2v-5h4z"/>
+<text x="514" y="48" font-size="20" fill="#2e7d32" text-anchor="start" dominant-baseline="central" font-weight="600">OLAP</text>
+<text x="514" y="76" font-size="14.5" fill="#2b2f38" text-anchor="start" dominant-baseline="central" font-weight="400">menjawab pertanyaan</text>
+<text x="612" y="116" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">sedikit kueri besar</text>
+<text x="612" y="140" font-size="15" fill="#2b2f38" text-anchor="middle" dominant-baseline="central" font-weight="400">“rata-rata tinggi air”</text>
+<rect x="467" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="525" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="583" y="170" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="641" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="699" y="170" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="467" y="206" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="525" y="206" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="583" y="206" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="641" y="206" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="699" y="206" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="467" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="525" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="583" y="242" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="641" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="699" y="242" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="467" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="525" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="583" y="278" width="58" height="36" rx="0" fill="#ffe6c9" stroke="#b85c00" stroke-width="1"/>
+<rect x="641" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<rect x="699" y="278" width="58" height="36" rx="0" fill="#ffffff" stroke="#4a5160" stroke-width="1"/>
+<text x="612" y="344" font-size="15" fill="#b85c00" text-anchor="middle" dominant-baseline="central" font-weight="600">membaca satu kolom saja</text>
+</svg>

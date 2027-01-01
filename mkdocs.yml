@@ -94,6 +94,16 @@ nav:
     - "Memakai Keluaran BERT": bert-research/06-memakai-keluaran-bert.md
     - "Keluarga BERT": bert-research/07-keluarga-bert.md
 
+  - Data Engineer:
+    - "Intro": data-engineer/index.md
+    - "Data dan Data Engineer": data-engineer/01-data-dan-data-engineer.md
+    - "Data Lake dan Data Warehouse": data-engineer/02-data-lake-dan-warehouse.md
+    - "Pipeline ETL": data-engineer/03-pipeline-etl.md
+    - "Jenis Database": data-engineer/04-jenis-database.md
+    - "Hadoop dan Spark": data-engineer/05-hadoop-dan-spark.md
+    - "Kafka dan Stream Processing": data-engineer/06-kafka-dan-stream.md
+    - "Proyek Mini": data-engineer/07-proyek-mini-pipeline.md
+
   - English:
     - Beginner:
       - "Lesson 1: Nice to Meet You": english/beginner/leasson-1.md
